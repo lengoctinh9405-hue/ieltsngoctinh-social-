@@ -18,6 +18,7 @@ CHORD = {  # chord tones (root in octave 3)
     "G7": ["G2", "B2", "D3", "F3"], "Cmaj7": ["C3", "E3", "G3", "B3"], "Am7": ["A2", "C3", "E3", "G3"],
     "Bb": ["A#2", "D3", "F3"], "Dm": ["D3", "F3", "A3"],
     "A": ["A2", "C#3", "E3"], "Bm": ["B2", "D3", "F#3"],
+    "E": ["E2", "G#2", "B2"], "F#m": ["F#2", "A2", "C#3"],
 }
 
 
@@ -419,8 +420,46 @@ SONG7 = dict(
     },
 )
 
+
+# ---------- Bài 8: "Gió mùa" – guitar nylon quạt chả + huýt sáo + glockenspiel (A, 120 bpm) ----------
+def acc_strum(s, bar, c, sec):
+    b = bar * 4
+    tones = [n(x) + 12 for x in CHORD[c]]
+    pat = [(0, 82), (1, 60), (1.5, 70), (2.5, 66), (3, 74), (3.5, 58)] if sec != "end" else [(0, 90)]
+    for st, v in pat:
+        for k, p in enumerate(tones):  # quạt chả lệch nhẹ như gảy đàn thật
+            s.note(1, b + st + k * 0.02, 0.45 if sec != "end" else 2, p, v)
+    root = broot(c)
+    for st, off in ([(0, 0), (1, 7), (2, 12), (2.5, 7), (3, 0), (3.5, 4)] if sec != "end" else [(0, 0)]):
+        s.note(2, b + st, 0.45 if sec != "end" else 2, root + off, 92)
+    if sec == "B":  # glockenspiel lấp lánh
+        for i, p in enumerate([tones[2] + 12, tones[1] + 12, tones[0] + 24, tones[1] + 12]):
+            s.note(3, b + i + 0.5, 0.3, p, 58)
+
+
+SONG8 = dict(
+    seed=88, bpm=120, tonic="A", drums="pop", prog=["A", "E", "F#m", "D"],
+    programs={0: 78, 1: 24, 2: 32, 3: 9, 4: 12},
+    lead=(0, 4, 96), double=(4, 16, 50), accomp=acc_strum,  # giai điệu viết ở F, dịch lên A
+    plan=["intro", "A", "B", "A", "B", "end"],
+    melodies={
+        "A": [
+            [(0, .5, "C5"), (.5, .5, "F5"), (1, .5, "A5"), (1.5, .5, "G5"), (2, 1, "F5"), (3, .5, "A5"), (3.5, .5, "C6")],
+            [(0, 1, "G5"), (1, .5, "E5"), (1.5, .5, "G5"), (2, 1.5, "C5"), (3.5, .5, "E5")],
+            [(0, .5, "F5"), (.5, .5, "A5"), (1, .5, "D6"), (1.5, .5, "C6"), (2, 1, "A5"), (3, 1, "F5")],
+            [(0, .5, "D5"), (.5, .5, "F5"), (1, 1, "Bb5"), (2, .5, "A5"), (2.5, .5, "G5"), (3, 1, "C5")],
+        ],
+        "B": [
+            [(0, .25, "A5"), (.25, .25, "A5"), (.5, .5, "C6"), (1, 1, "F6"), (2, .5, "E6"), (2.5, .5, "C6"), (3, 1, "A5")],
+            [(0, .25, "G5"), (.25, .25, "G5"), (.5, .5, "C6"), (1, 1, "E6"), (2, .5, "D6"), (2.5, .5, "C6"), (3, 1, "G5")],
+            [(0, .5, "F5"), (.5, .5, "A5"), (1, 1, "D6"), (2, .5, "C6"), (2.5, .5, "A5"), (3, 1, "F5")],
+            [(0, .5, "D6"), (.5, .5, "C6"), (1, .5, "Bb5"), (1.5, .5, "A5"), (2, 2, "F5")],
+        ],
+    },
+)
+
 if __name__ == "__main__":
     out = sys.argv[1]
-    for name, spec in [("nang-som", SONG1), ("dao-pho", SONG2), ("groove", SONG3), ("quiz-time", SONG4), ("ngay-hoi", SONG5), ("tung-bung", SONG6), ("pho-hoi", SONG7)]:
+    for name, spec in [("nang-som", SONG1), ("dao-pho", SONG2), ("groove", SONG3), ("quiz-time", SONG4), ("ngay-hoi", SONG5), ("tung-bung", SONG6), ("pho-hoi", SONG7), ("gio-mua", SONG8)]:
         build(spec, f"{out}/{name}.mid")
         print("ok", name)

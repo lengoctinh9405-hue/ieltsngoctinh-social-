@@ -1873,3 +1873,217 @@ export const REEL_TU_VUNG_HOMETOWN: ReelTuVungProps = {
     },
   ],
 };
+
+// ===== Tuần 30/11–06/12/2026 =====
+export const REEL_NANG_BAND_TRANSPORT: ReelNangBandProps = {
+  nhan: "WRITING TASK 2 · TRANSPORT",
+  hook: ["Viết Transport", "mà vẫn sai", "ngữ pháp cơ bản?"],
+  hookPhu: "3 câu viết lại – chú ý phần tô cam",
+  nhac: "nhac-goc/groove.mp3",
+  nhanTruoc: "BAND 4.5",
+  nhanSau: "BAND 6",
+  cta: ["Lưu lại & viết thử 1 câu!", "Theo dõi page để nhận bài mẫu Writing"],
+  items: [
+    {
+      b5: "Public transport is cheap, people should use it.",
+      b7: "Public transport is cheap, so more people should use it.",
+      hl: ["so more people should use it"],
+    },
+    {
+      b5: "Traffic jam is a big problem in my city.",
+      b7: "Traffic congestion has become a serious problem in many large cities.",
+      hl: ["Traffic congestion", "has become a serious problem"],
+    },
+    {
+      b5: "If the government build more bus, people will not drive car.",
+      b7: "If the government builds more bus routes, fewer people will drive.",
+      hl: ["builds more bus routes", "fewer people will drive"],
+    },
+  ],
+};
+
+export const REEL_SAI_DUNG_WRITING_4: ReelSaiDungProps = {
+  nhan: "WRITING · SAI HAY ĐÚNG?",
+  hook: ["4 lỗi Writing", "band 6 vẫn mắc", "mà không biết!"],
+  hookPhu: "Tự đoán trước khi xem đáp án nhé",
+  nhac: "nhac-goc/nang-som.mp3",
+  cta: ["Bạn bắt được mấy lỗi?", "Comment số lỗi & lưu lại để soát bài Writing"],
+  items: [
+    {
+      sai: "People are more concerned about environment now.",
+      dung: "People are more concerned about the environment now.",
+      hl: ["the environment"],
+      giaiThich: "Môi trường tự nhiên: the environment",
+    },
+    {
+      sai: "Technology has many benefits, however it also has drawbacks.",
+      dung: "Technology has many benefits; however, it also has drawbacks.",
+      hl: ["; however,"],
+      giaiThich: "Trước however dùng ; hoặc dấu chấm, không dùng phẩy",
+    },
+    {
+      sai: "Children who exposed to violent games may become aggressive.",
+      dung: "Children exposed to violent games may become aggressive.",
+      hl: ["Children exposed to"],
+      giaiThich: "who are exposed → exposed (rút gọn)",
+    },
+    {
+      sai: "This policy will have a huge impact to the economy.",
+      dung: "This policy will have a huge impact on the economy.",
+      hl: ["impact on"],
+      giaiThich: "have an impact on – không dùng \"to\"",
+    },
+  ],
+};
+
+export const REEL_TU_VUNG_WORK: ReelTuVungProps = {
+  nhan: "TỪ VỰNG IELTS · WORK",
+  hook: ["Nói về Work", "mà chỉ biết", "\"good job\"?"],
+  hookPhu: "5 cụm từ chính xác cho Writing & Speaking",
+  nhac: "nhac-goc/dao-pho.mp3",
+  cta: ["Lưu lại để ôn trước ngày thi!", "Theo dõi page để nhận từ vựng mỗi tuần"],
+  items: [
+    {
+      en: "overqualified for",
+      vi: "có trình độ vượt yêu cầu công việc",
+      vd: "Many graduates are overqualified for their first jobs.",
+    },
+    {
+      en: "to strike a work-life balance",
+      vi: "cân bằng công việc – cuộc sống",
+      vd: "It is hard to strike a work-life balance in big cities.",
+    },
+    {
+      en: "to climb the career ladder",
+      vi: "thăng tiến trong sự nghiệp",
+      vd: "Ambitious employees often work overtime to climb the career ladder.",
+    },
+    {
+      en: "to lay off staff",
+      vi: "cắt giảm nhân sự",
+      vd: "Many firms had to lay off staff during the pandemic.",
+    },
+    {
+      en: "job satisfaction",
+      vi: "sự hài lòng với công việc",
+      vd: "Flexible hours can greatly improve job satisfaction.",
+    },
+  ],
+};
+
+export const REEL_PARAPHRASE_SCIENCE: ReelNangBandProps = {
+  nhan: "WRITING TASK 2 · PARAPHRASE",
+  hook: ["Mở bài Science", "chép y đề bài?", "Xem cách đổi!"],
+  hookPhu: "3 cách viết lại đề – giữ nguyên nghĩa",
+  nhac: "nhac-goc/tung-bung.mp3",
+  nhanTruoc: "ĐỀ BÀI",
+  nhanSau: "MỞ BÀI",
+  cta: ["Lưu lại & thử paraphrase 1 đề!", "Comment câu mở bài của bạn nhé"],
+  items: [
+    {
+      b5: "Some people think that artificial intelligence will replace teachers in the future.",
+      b7: "There is a view that AI will one day take over from teachers.",
+      hl: ["There is a view that", "take over from"],
+    },
+    {
+      b5: "Governments spend a lot of money on space exploration.",
+      b7: "Considerable public funds are devoted to space exploration.",
+      hl: ["Considerable public funds", "are devoted to"],
+    },
+    {
+      b5: "Scientific research should be paid for by governments, not private companies.",
+      b7: "Scientific research should be state-funded rather than financed by private firms.",
+      hl: ["state-funded", "rather than financed by"],
+    },
+  ],
+};
+
+export const REEL_NANG_BAND_SPEAKING_SHOPPING: ReelNangBandProps = {
+  nhan: "SPEAKING PART 3 · SHOPPING",
+  hook: ["Part 3 band 6.5", "nghe vẫn", "\"sách vở\"?"],
+  hookPhu: "3 câu tự nhiên hơn – chú ý phần tô cam",
+  nhac: "nhac-goc/pho-hoi.mp3",
+  nhanTruoc: "BAND 6.5",
+  nhanSau: "BAND 8",
+  cta: ["Lưu lại & tập nói theo ngay!", "Theo dõi page để nhận mẹo Speaking"],
+  items: [
+    {
+      b5: "I think advertising makes people buy things they don't need.",
+      b7: "I'd argue that advertising often creates needs people never had.",
+      hl: ["I'd argue that", "creates needs people never had"],
+    },
+    {
+      b5: "Online shopping is good but sometimes people buy too much.",
+      b7: "It's convenient, but it does make impulse buying easier.",
+      hl: ["it does make", "impulse buying"],
+    },
+    {
+      b5: "Maybe in the future, people will not go to shops anymore.",
+      b7: "I doubt shops will vanish entirely; if anything, they'll adapt.",
+      hl: ["I doubt", "vanish entirely", "if anything"],
+    },
+  ],
+};
+
+export const REEL_QUIZ_TREND: ReelQuizProps = {
+  nhan: "QUIZ CUỐI TUẦN · TASK 1",
+  hook: ["Mô tả xu hướng", "3 câu dễ", "mà hay chọn sai!"],
+  hookPhu: "Bạn có 3 giây cho mỗi câu – thử ngay nhé",
+  nhac: "nhac-goc/quiz-time.mp3",
+  cta: ["Bạn đúng mấy câu?", "Comment số câu đúng & lưu lại để ôn nhé"],
+  items: [
+    {
+      cau: "Sales rose ___ 20% to 35%.",
+      dapAn: ["since", "from", "between"],
+      dung: 1,
+      giaiThich: "rise from X to Y = tăng từ X lên Y",
+    },
+    {
+      cau: "There was a ___ increase in sales.",
+      dapAn: ["dramatic", "dramatically", "drama"],
+      dung: 0,
+      giaiThich: "Trước danh từ dùng tính từ: dramatic",
+    },
+    {
+      cau: "The price rose ___ $5, from $10 to $15.",
+      dapAn: ["with", "at", "by"],
+      dung: 2,
+      giaiThich: "by + phần tăng thêm (thêm $5)",
+    },
+  ],
+};
+
+export const REEL_TU_VUNG_WEATHER: ReelTuVungProps = {
+  nhan: "SPEAKING · NÓI VỀ THỜI TIẾT",
+  hook: ["Nói về thời tiết", "mà chỉ biết", "\"very hot\"?"],
+  hookPhu: "5 cụm tự nhiên cho Speaking – không dùng idioms trong Writing Task 2",
+  nhac: "nhac-goc/gio-mua.mp3",
+  cta: ["Lưu lại để nói tự nhiên hơn!", "Comment: thời tiết chỗ bạn hôm nay?"],
+  items: [
+    {
+      en: "boiling hot",
+      vi: "nóng như đổ lửa",
+      vd: "Saigon is boiling hot in April.",
+    },
+    {
+      en: "pouring with rain",
+      vi: "mưa như trút nước",
+      vd: "It was pouring with rain all day.",
+    },
+    {
+      en: "soaked to the skin",
+      vi: "ướt sũng, ướt như chuột lột",
+      vd: "I got soaked to the skin yesterday.",
+    },
+    {
+      en: "a cold snap",
+      vi: "đợt rét đột ngột",
+      vd: "Hanoi gets a cold snap every winter.",
+    },
+    {
+      en: "to brighten up",
+      vi: "trời hửng nắng, sáng sủa lên",
+      vd: "It should brighten up soon.",
+    },
+  ],
+};

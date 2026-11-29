@@ -13,6 +13,8 @@ import {
   REEL_NANG_BAND_SPEAKING_TEACHERS, REEL_QUIZ_TU_DE_NHAM, REEL_TU_VUNG_IDIOMS_WEEKEND,
   REEL_NANG_BAND_TASK1_ENERGY, REEL_SAI_DUNG_WRITING_3, REEL_TU_VUNG_FAMILY, REEL_PARAPHRASE_HEALTH,
   REEL_SAI_DUNG_SPEAKING_3, REEL_QUIZ_GIOI_TU, REEL_TU_VUNG_HOMETOWN,
+  REEL_NANG_BAND_TRANSPORT, REEL_SAI_DUNG_WRITING_4, REEL_TU_VUNG_WORK, REEL_PARAPHRASE_SCIENCE,
+  REEL_NANG_BAND_SPEAKING_SHOPPING, REEL_QUIZ_TREND, REEL_TU_VUNG_WEATHER,
 } from "./ReelsFanpage/ReelsFanpage";
 export const RemotionRoot: React.FC = () => (
   <>
@@ -51,5 +53,12 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Reel-SaiDung-Speaking-3" component={ReelSaiDung} durationInFrames={tongKhungSaiDung(REEL_SAI_DUNG_SPEAKING_3)} fps={FPS_REEL} width={1080} height={1920} defaultProps={REEL_SAI_DUNG_SPEAKING_3} />
     <Composition id="Reel-Quiz-GioiTu" component={ReelQuiz} durationInFrames={tongKhungQuiz(REEL_QUIZ_GIOI_TU)} fps={FPS_REEL} width={1080} height={1920} defaultProps={REEL_QUIZ_GIOI_TU} />
     <Composition id="Reel-TuVung-Hometown" component={ReelTuVung} durationInFrames={tongKhungTuVung(REEL_TU_VUNG_HOMETOWN)} fps={FPS_REEL} width={1080} height={1920} defaultProps={REEL_TU_VUNG_HOMETOWN} />
+    <Composition id="Reel-NangBand-Transport" component={ReelNangBand} durationInFrames={tongKhungNangBand(REEL_NANG_BAND_TRANSPORT)} fps={FPS_REEL} width={1080} height={1920} defaultProps={REEL_NANG_BAND_TRANSPORT} />
+    <Composition id="Reel-SaiDung-Writing-4" component={ReelSaiDung} durationInFrames={tongKhungSaiDung(REEL_SAI_DUNG_WRITING_4)} fps={FPS_REEL} width={1080} height={1920} defaultProps={REEL_SAI_DUNG_WRITING_4} />
+    <Composition id="Reel-TuVung-Work" component={ReelTuVung} durationInFrames={tongKhungTuVung(REEL_TU_VUNG_WORK)} fps={FPS_REEL} width={1080} height={1920} defaultProps={REEL_TU_VUNG_WORK} />
+    <Composition id="Reel-Paraphrase-Science" component={ReelNangBand} durationInFrames={tongKhungNangBand(REEL_PARAPHRASE_SCIENCE)} fps={FPS_REEL} width={1080} height={1920} defaultProps={REEL_PARAPHRASE_SCIENCE} />
+    <Composition id="Reel-NangBand-Speaking-Shopping" component={ReelNangBand} durationInFrames={tongKhungNangBand(REEL_NANG_BAND_SPEAKING_SHOPPING)} fps={FPS_REEL} width={1080} height={1920} defaultProps={REEL_NANG_BAND_SPEAKING_SHOPPING} />
+    <Composition id="Reel-Quiz-Trend" component={ReelQuiz} durationInFrames={tongKhungQuiz(REEL_QUIZ_TREND)} fps={FPS_REEL} width={1080} height={1920} defaultProps={REEL_QUIZ_TREND} />
+    <Composition id="Reel-TuVung-Weather" component={ReelTuVung} durationInFrames={tongKhungTuVung(REEL_TU_VUNG_WEATHER)} fps={FPS_REEL} width={1080} height={1920} defaultProps={REEL_TU_VUNG_WEATHER} />
   </>
 );
