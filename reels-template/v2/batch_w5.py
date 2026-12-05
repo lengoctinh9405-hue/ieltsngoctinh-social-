@@ -310,7 +310,7 @@ REELS = [
                  {"t": "invest more in", "label": "Collocation", "vi": "đầu tư nhiều hơn vào"},
                  {"t": ", as this would", "label": "Liên từ lý do", "vi": "as = because; “this” thay cho cả ý phía trước"},
                  {"t": "both traffic congestion and air pollution", "label": "Cấu trúc song song", "vi": "both A and B: nêu 2 lợi ích gọn gàng"},
-             ]},
+             ], "final": "Ghép lại = câu Band 7 rõ ràng ✨"},
             {"type": "dissect", "n": "2/2", "label": "WRITING TASK 1",
              "sentence": "Coal remained the dominant source of electricity throughout the period.",
              "chunks": [
