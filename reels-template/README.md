@@ -28,3 +28,11 @@ Nhạc nền (trường `nhac`, đường dẫn tính từ `public/audio/`). Đ�
 Nhạc trong `nhac-goc/` do Claude tự sáng tác bằng code (`music-gen/gen.py`, render FluidSynth + soundfont FluidR3_GM giấy phép MIT), là nhạc gốc nên không cần credit.
 Muốn thêm bài mới: thêm một SONG trong `music-gen/gen.py` (apt-get install fluidsynth fluid-soundfont-gm; pip install mido), render rồi chuẩn hoá về -12 LUFS như các bài đang có.
 Hiệu ứng (sfx/): Pixabay 382717 (whoosh) + pop tự tạo. BẮT BUỘC: anh Tỉnh thích Reel có sound effect hơn chỉ có nhạc – mọi Reel giữ nhạc vui tươi + SFX khớp từng nhịp (whoosh chuyển cảnh, pop khi hiện đáp án/thẻ quan trọng). Loại Reel mới cũng phải gắn SFX như vậy; được thêm SFX mới (tick, ding, buzz…) tự tạo hoặc từ Pixabay.
+
+## Reels v2 (từ 07/12/2026) – nhạc khớp beat, nền đổi theo cảnh
+- Một composition chung `ReelV2` (src/ReelsV2/). Nội dung mỗi Reel là dict Python trong `v2/batch_*.py` (danh sách cảnh).
+- `python3 v2/publish.py <batch> [id…]`: sinh props `v2-data/<id>.json` + nhạc/SFX khớp phách `public/v2/<id>.mp3` (music-gen/beat.py, -14 LUFS), render `out/<id>.mp4`, chép sang `videos/YYYY-MM/<ngày>_reel-<slug>.mp4` + `.txt` (caption, bình luận đầu tiên) và ghi `posts-log.csv`.
+- Loại cảnh: hook, chat (Vietlish), emoji (đoán, 4–5 giây), chart/sentence (Task 1 line/bar tự vẽ), recap, cta, pov, swap, myth, dissect, evidence (Reading passage / Listening transcript), family (word family), choice (This or That), scale (thang sắc thái), card (từ vựng theo mùa), mission (thử thách).
+- Bảng màu/nền trong src/ReelsV2/theme.tsx (navy, cream, sunset, mint, grape, ocean, chalk, lemon, blush, neon, xmas, tet, sky); mỗi Reel 2–4 bảng màu, nền đổi theo cảnh bằng wipe tròn.
+- Kiểu nhạc beat.py: pop, dance, latin, afro, funk, chip, house, future, trap, xmas, tet. Anh Tỉnh thích funk/afro/latin/pop vui tươi nhất; SFX khớp từng nhịp (bắt buộc).
+- Anh Tỉnh duyệt (06/12/2026): đoán 4–5 giây, Reel 30–40 giây, có cảnh tóm tắt để người xem kịp tiêu hoá, đa dạng nền và nhạc.
