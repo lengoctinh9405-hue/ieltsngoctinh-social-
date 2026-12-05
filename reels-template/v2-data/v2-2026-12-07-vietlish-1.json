@@ -1,0 +1,114 @@
+{
+ "id": "v2-2026-12-07-vietlish-1",
+ "series": "vietlish",
+ "bpm": 124,
+ "style": "pop",
+ "key": "A",
+ "seed": 11,
+ "theme": "chat",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Bạn có đang nói",
+    "“Vietlish”",
+    "không? 😳"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "4 câu người Việt hay nói sai",
+   "start": 0.0,
+   "beats": 4,
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0
+  },
+  {
+   "type": "chat",
+   "n": "1/4",
+   "bad": "Can you open the light?",
+   "good": "Can you turn on the light?",
+   "hl": [
+    "turn on"
+   ],
+   "note": "open/close: cửa, sách • turn on/off: đèn, TV, quạt",
+   "start": 4.0,
+   "beats": 9,
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "noteAt": 5.5
+  },
+  {
+   "type": "chat",
+   "n": "2/4",
+   "bad": "I have an appointment with my friends tonight.",
+   "good": "I'm meeting up with my friends tonight.",
+   "hl": [
+    "meeting up with"
+   ],
+   "note": "appointment: hẹn bác sĩ, hẹn công việc",
+   "start": 13.0,
+   "beats": 9,
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "noteAt": 5.5
+  },
+  {
+   "type": "chat",
+   "n": "3/4",
+   "bad": "The trip was very funny!",
+   "good": "The trip was really fun!",
+   "hl": [
+    "fun"
+   ],
+   "note": "funny = buồn cười • fun = vui",
+   "start": 22.0,
+   "beats": 9,
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "noteAt": 5.5
+  },
+  {
+   "type": "chat",
+   "n": "4/4",
+   "bad": "We discussed about the problem.",
+   "good": "We discussed the problem.",
+   "hl": [
+    "discussed the"
+   ],
+   "note": "discuss + tân ngữ, KHÔNG có “about”",
+   "start": 31.0,
+   "beats": 9,
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "noteAt": 5.5
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn từng nói câu nào?",
+    "👇 Comment số câu cho thầy biết nhé!"
+   ],
+   "start": 40.0,
+   "beats": 6,
+   "lineAt": [
+    0,
+    0.75
+   ]
+  }
+ ],
+ "totalBeats": 46.0,
+ "audio": "v2/v2-2026-12-07-vietlish-1.mp3"
+}

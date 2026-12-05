@@ -1,0 +1,140 @@
+{
+ "id": "v2-2026-12-09-task1-chart-1",
+ "series": "task1chart",
+ "bpm": 112,
+ "style": "future",
+ "key": "F",
+ "seed": 31,
+ "theme": "chart",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Line graph này",
+    "viết Band 8",
+    "thế nào? 📈"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "3 câu, xem xong là dùng được",
+   "start": 0.0,
+   "beats": 4,
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0
+  },
+  {
+   "type": "chart",
+   "title": "Smartphone ownership (% of adults)",
+   "x": [
+    "2010",
+    "2015",
+    "2020",
+    "2025"
+   ],
+   "yMax": 100,
+   "unit": "%",
+   "series": [
+    {
+     "name": "Country A",
+     "color": "#FB8F2C",
+     "values": [
+      20,
+      45,
+      70,
+      85
+     ]
+    },
+    {
+     "name": "Country B",
+     "color": "#5AD1FF",
+     "values": [
+      35,
+      50,
+      60,
+      62
+     ]
+    },
+    {
+     "name": "Country C",
+     "color": "#FF5C8A",
+     "values": [
+      5,
+      10,
+      30,
+      75
+     ]
+    }
+   ],
+   "note": "Số liệu minh hoạ",
+   "start": 4.0,
+   "beats": 8,
+   "axesAt": 0,
+   "drawFrom": 1,
+   "drawTo": 6
+  },
+  {
+   "type": "sentence",
+   "label": "OVERVIEW",
+   "focus": "all",
+   "text": "Overall, smartphone ownership rose in all three countries, with Country C recording by far the most dramatic growth.",
+   "hl": [
+    "by far the most dramatic growth"
+   ],
+   "start": 12.0,
+   "beats": 9,
+   "focusAt": 0,
+   "textAt": 0.5,
+   "hlAt": 3.5
+  },
+  {
+   "type": "sentence",
+   "label": "CHI TIẾT 1",
+   "focus": 2,
+   "text": "Country C's figure, which stood at a mere 5% in 2010, soared to 75% by 2025.",
+   "hl": [
+    "a mere",
+    "soared to"
+   ],
+   "start": 21.0,
+   "beats": 9,
+   "focusAt": 0,
+   "textAt": 0.5,
+   "hlAt": 3.5
+  },
+  {
+   "type": "sentence",
+   "label": "CHI TIẾT 2",
+   "focus": 0,
+   "text": "Country A overtook Country B shortly after 2015, while Country B levelled off at just over 60%.",
+   "hl": [
+    "overtook",
+    "levelled off at"
+   ],
+   "start": 30.0,
+   "beats": 9,
+   "focusAt": 0,
+   "textAt": 0.5,
+   "hlAt": 3.5
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại để viết Task 1",
+    "📌 Comment câu overview của bạn nhé!"
+   ],
+   "start": 39.0,
+   "beats": 6,
+   "lineAt": [
+    0,
+    0.75
+   ]
+  }
+ ],
+ "totalBeats": 45.0,
+ "audio": "v2/v2-2026-12-09-task1-chart-1.mp3"
+}

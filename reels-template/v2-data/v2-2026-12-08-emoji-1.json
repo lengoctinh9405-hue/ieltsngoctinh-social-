@@ -1,0 +1,133 @@
+{
+ "id": "v2-2026-12-08-emoji-1",
+ "series": "emoji",
+ "bpm": 128,
+ "style": "latin",
+ "key": "D",
+ "seed": 21,
+ "theme": "emoji",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Đoán cụm từ",
+    "qua EMOJI 🤔",
+    "trong 3 giây!"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "4 cụm nói tự nhiên cho Speaking",
+   "start": 0.0,
+   "beats": 4,
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0
+  },
+  {
+   "type": "emoji",
+   "n": "1/4",
+   "emojis": [
+    "🔨",
+    "🧊"
+   ],
+   "answer": "break the ice",
+   "vi": "phá vỡ sự ngượng ngùng ban đầu",
+   "ex": "Joining a club helped me break the ice with new classmates.",
+   "start": 4.0,
+   "beats": 12,
+   "emojiAt": [
+    0.0,
+    0.5
+   ],
+   "thinkAt": 2,
+   "revealAt": 6,
+   "meaningAt": 7,
+   "exAt": 8
+  },
+  {
+   "type": "emoji",
+   "n": "2/4",
+   "emojis": [
+    "💙",
+    "🌕"
+   ],
+   "answer": "once in a blue moon",
+   "vi": "rất hiếm khi",
+   "ex": "I only eat fast food once in a blue moon.",
+   "start": 16.0,
+   "beats": 12,
+   "emojiAt": [
+    0.0,
+    0.5
+   ],
+   "thinkAt": 2,
+   "revealAt": 6,
+   "meaningAt": 7,
+   "exAt": 8
+  },
+  {
+   "type": "emoji",
+   "n": "3/4",
+   "emojis": [
+    "🔔",
+    "❓"
+   ],
+   "answer": "ring a bell",
+   "exHl": "rings a bell",
+   "vi": "nghe quen quen",
+   "ex": "Her name rings a bell, but I can't remember where we met.",
+   "start": 28.0,
+   "beats": 12,
+   "emojiAt": [
+    0.0,
+    0.5
+   ],
+   "thinkAt": 2,
+   "revealAt": 6,
+   "meaningAt": 7,
+   "exAt": 8
+  },
+  {
+   "type": "emoji",
+   "n": "4/4",
+   "emojis": [
+    "👁️",
+    "🤝",
+    "👁️"
+   ],
+   "answer": "see eye to eye",
+   "vi": "đồng quan điểm",
+   "ex": "My brother and I don't always see eye to eye on money.",
+   "start": 40.0,
+   "beats": 12,
+   "emojiAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "thinkAt": 2,
+   "revealAt": 6,
+   "meaningAt": 7,
+   "exAt": 8
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đoán đúng mấy câu?",
+    "👇 Comment số câu bạn đoán đúng nhé!"
+   ],
+   "start": 52.0,
+   "beats": 6,
+   "lineAt": [
+    0,
+    0.75
+   ]
+  }
+ ],
+ "totalBeats": 58.0,
+ "audio": "v2/v2-2026-12-08-emoji-1.mp3"
+}

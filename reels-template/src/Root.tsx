@@ -1,4 +1,6 @@
 import { Composition } from "remotion";
+import { ReelV2, calcV2, FPS_V2, ReelV2Props } from "./ReelsV2/ReelV2";
+import V2_MAU from "../v2-data/v2-2026-12-07-vietlish-1.json";
 import {
   FPS_REEL, ReelTuVung, ReelNangBand, REEL_TU_VUNG_ENVIRONMENT, REEL_NANG_BAND_WRITING,
   tongKhungTuVung, tongKhungNangBand,
@@ -60,5 +62,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Reel-NangBand-Speaking-Shopping" component={ReelNangBand} durationInFrames={tongKhungNangBand(REEL_NANG_BAND_SPEAKING_SHOPPING)} fps={FPS_REEL} width={1080} height={1920} defaultProps={REEL_NANG_BAND_SPEAKING_SHOPPING} />
     <Composition id="Reel-Quiz-Trend" component={ReelQuiz} durationInFrames={tongKhungQuiz(REEL_QUIZ_TREND)} fps={FPS_REEL} width={1080} height={1920} defaultProps={REEL_QUIZ_TREND} />
     <Composition id="Reel-TuVung-Weather" component={ReelTuVung} durationInFrames={tongKhungTuVung(REEL_TU_VUNG_WEATHER)} fps={FPS_REEL} width={1080} height={1920} defaultProps={REEL_TU_VUNG_WEATHER} />
+      {/* Reels v2: render bằng --props=v2-data/<id>.json */}
+    <Composition id="ReelV2" component={ReelV2} calculateMetadata={calcV2} durationInFrames={600} fps={FPS_V2} width={1080} height={1920} defaultProps={V2_MAU as unknown as ReelV2Props} />
   </>
 );
