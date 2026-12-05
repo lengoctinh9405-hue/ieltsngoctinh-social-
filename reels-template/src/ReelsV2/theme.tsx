@@ -151,7 +151,7 @@ export const Bg: React.FC<{ p: Pal; f: number; beat: number }> = ({ p, f, beat }
           {Array.from({ length: 16 }, (_, i) => (
             <div key={i} style={{
               position: "absolute", left: R(i, 1) * 1080 + Math.sin(f / 20 + i) * 40, top: ((R(i, 2) * 2000 + f * (1.6 + R(i, 3) * 2)) % 2000) - 80,
-              fontSize: 40 + R(i, 4) * 30, transform: `rotate(${f * 2 + i * 30}deg)`, opacity: 0.85,
+              fontSize: 34 + R(i, 4) * 22, transform: `rotate(${f * 2 + i * 30}deg)`, opacity: 0.4,
             }}>🌼</div>
           ))}
         </>
