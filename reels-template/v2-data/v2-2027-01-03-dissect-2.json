@@ -1,0 +1,157 @@
+{
+ "id": "v2-2027-01-03-dissect-2",
+ "date": "2027-01-03",
+ "slug": "mo-xe-cau-band8-2",
+ "series": "dissect",
+ "level": "Mind Master",
+ "title": "Mổ xẻ câu Band 8 – Task 1 almost doubled… / Speaking It's not so much… as…",
+ "bpm": 110,
+ "style": "pop",
+ "key": "E",
+ "seed": 74,
+ "palettes": [
+  "navy",
+  "sky",
+  "chalk",
+  "cream"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🔬",
+   "lines": [
+    "Soi kỹ",
+    "2 câu Band 8",
+    "Task 1 & Speaking"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "Từng cụm một, dễ áp dụng",
+   "start": 0.0,
+   "pal": "navy",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "dissect",
+   "n": "1/2",
+   "label": "WRITING TASK 1",
+   "sentence": "The proportion of renewable energy almost doubled over the period, reaching roughly 40% by 2020.",
+   "chunks": [
+    {
+     "t": "The proportion of",
+     "label": "Chủ ngữ học thuật",
+     "vi": "Dùng “the proportion of” cho số liệu phần trăm"
+    },
+    {
+     "t": "almost doubled",
+     "label": "Xu hướng",
+     "vi": "gần như tăng gấp đôi"
+    },
+    {
+     "t": "over the period",
+     "label": "Cụm thời gian",
+     "vi": "trong suốt giai đoạn"
+    },
+    {
+     "t": "reaching roughly 40%",
+     "label": "Cụm V-ing",
+     "vi": "nối kết quả bằng V-ing → câu gọn, liền mạch"
+    }
+   ],
+   "start": 5.5,
+   "pal": "sky",
+   "chunkAt": [
+    2.5,
+    5.5,
+    8.5,
+    11.5
+   ],
+   "allAt": 14.5,
+   "beats": 18.0,
+   "flash": [
+    14.5
+   ]
+  },
+  {
+   "type": "dissect",
+   "n": "2/2",
+   "label": "SPEAKING PART 3",
+   "sentence": "It's not so much the price that matters as the convenience.",
+   "chunks": [
+    {
+     "t": "It's not so much",
+     "label": "Cấu trúc C1",
+     "vi": "Không hẳn là A…"
+    },
+    {
+     "t": "as the convenience",
+     "label": "…mà là B",
+     "vi": "nhấn mạnh yếu tố thật sự quan trọng"
+    }
+   ],
+   "final": "= Không hẳn là giá cả, mà là sự tiện lợi ✨",
+   "start": 23.5,
+   "pal": "chalk",
+   "chunkAt": [
+    2.5,
+    5.5
+   ],
+   "allAt": 8.5,
+   "beats": 12.0,
+   "flash": [
+    8.5
+   ]
+  },
+  {
+   "type": "recap",
+   "title": "Lưu lại để dùng",
+   "items": [
+    "The proportion of + danh từ",
+    "almost doubled over the period",
+    "…, reaching roughly + số",
+    "It's not so much A that matters as B"
+   ],
+   "hl": [
+    "The proportion of",
+    "almost doubled",
+    "reaching roughly",
+    "not so much"
+   ],
+   "start": 35.5,
+   "pal": "cream",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại để luyện viết",
+    "👇 Comment 1 câu “It's not so much…”"
+   ],
+   "start": 44.5,
+   "pal": "navy",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Soi kỹ 2 câu Band 8 🔬 1 câu Writing Task 1 mô tả số liệu gọn gàng, 1 câu Speaking Part 3 với cấu trúc “It's not so much… as…”.\nComment 1 câu của bạn với cấu trúc này để thầy xem nhé 👇",
+ "tags": "#IELTSWriting #IELTSSpeaking",
+ "comment": "✍️ 2 câu mẫu:\n1. The proportion of renewable energy almost doubled over the period, reaching roughly 40% by 2020.\n2. It's not so much the price that matters as the convenience.\n🔥 Thử thách: “Why do people shop online?” – trả lời bằng “It's not so much… as…”!",
+ "totalBeats": 50.5,
+ "audio": "v2/v2-2027-01-03-dissect-2.mp3"
+}

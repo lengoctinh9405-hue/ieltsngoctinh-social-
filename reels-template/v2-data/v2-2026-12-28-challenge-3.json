@@ -1,0 +1,151 @@
+{
+ "id": "v2-2026-12-28-challenge-3",
+ "date": "2026-12-28",
+ "slug": "thu-thach-ngay-3",
+ "series": "challenge",
+ "level": "Mind Boost",
+ "title": "Thử thách 5 ngày – Ngày 3: thay and / but / so",
+ "bpm": 122,
+ "style": "latin",
+ "key": "G",
+ "seed": 68,
+ "palettes": [
+  "ocean",
+  "cream",
+  "sunset",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🔥",
+   "lines": [
+    "THỬ THÁCH",
+    "NGÀY 3/5",
+    "cuối năm cùng thầy"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "Làm xong comment câu của bạn nhé!",
+   "start": 0.0,
+   "pal": "ocean",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "mission",
+   "n": "3/5",
+   "day": "NGÀY 3/5",
+   "task": "Viết 3 câu về điện thoại thông minh, dùng “However,” và “As a result,”",
+   "taskHl": [
+    "However,",
+    "As a result,"
+   ],
+   "example": "Smartphones keep us connected. However, they can be highly distracting. As a result, many students struggle to concentrate.",
+   "exHl": [
+    "However,",
+    "As a result,"
+   ],
+   "tip": "Từ nối đứng đầu câu → nhớ dấu phẩy phía sau",
+   "start": 5.5,
+   "pal": "cream",
+   "taskAt": 1.5,
+   "exAt": 4.5,
+   "tipAt": 8.0,
+   "beats": 12.0,
+   "flash": [
+    0
+   ]
+  },
+  {
+   "type": "swap",
+   "n": "3/5",
+   "title": "Thay and / but / so 👇",
+   "rows": [
+    {
+     "bad": "and",
+     "good": "In addition,",
+     "vi": "thêm vào đó"
+    },
+    {
+     "bad": "but",
+     "good": "However,",
+     "vi": "tuy nhiên"
+    },
+    {
+     "bad": "so",
+     "good": "As a result,",
+     "vi": "kết quả là"
+    }
+   ],
+   "start": 17.5,
+   "pal": "sunset",
+   "rowAt": [
+    1,
+    4,
+    7
+   ],
+   "goodAt": [
+    2,
+    5,
+    8
+   ],
+   "beats": 12,
+   "flash": [
+    2,
+    5,
+    8
+   ]
+  },
+  {
+   "type": "choice",
+   "n": "3/5",
+   "q": "Prices rose sharply. ___, many families cut back on spending.",
+   "options": [
+    "As a result",
+    "Because"
+   ],
+   "answer": 0,
+   "think": 4.5,
+   "explain": "Đứng đầu câu, chỉ kết quả → As a result, (Because phải đi với một mệnh đề)",
+   "start": 29.5,
+   "pal": "mint",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 13.0,
+   "explainAt": 14.5,
+   "beats": 18.0,
+   "flash": [
+    13.0
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Hẹn bạn ngày 4 nhé!",
+    "👇 Comment 3 câu của bạn"
+   ],
+   "start": 47.5,
+   "pal": "ocean",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "🔥 THỬ THÁCH 5 NGÀY CUỐI NĂM – NGÀY 3\nNhiệm vụ: viết 3 câu về điện thoại thông minh, dùng “However,” và “As a result,”. Comment bài của bạn để thầy sửa nhé!\nNgày 4 khó hơn đấy 👇",
+ "tags": "#IELTSWriting #ThuThach5Ngay",
+ "comment": "✅ Thay từ nối:\n• and → In addition,\n• but → However,\n• so → As a result,\nĐáp án câu hỏi: As a result\n✍️ Đến lượt bạn: viết 3 câu về điện thoại thông minh với However và As a result!",
+ "totalBeats": 53.5,
+ "audio": "v2/v2-2026-12-28-challenge-3.mp3"
+}

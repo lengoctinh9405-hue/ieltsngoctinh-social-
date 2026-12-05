@@ -1,0 +1,190 @@
+{
+ "id": "v2-2026-12-23-vietlish-4",
+ "date": "2026-12-23",
+ "slug": "vietlish-4",
+ "series": "vietlish",
+ "level": "Mind Boost",
+ "title": "Người Việt nói vs bản xứ nói – grab a coffee, have been to, It's hot, bored",
+ "bpm": 118,
+ "style": "afro",
+ "key": "D",
+ "seed": 63,
+ "palettes": [
+  "lemon",
+  "sky",
+  "blush",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "☕",
+   "lines": [
+    "“Let's go",
+    "to coffee”",
+    "nghe sai chỗ nào?"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "4 câu giao tiếp hằng ngày",
+   "start": 0.0,
+   "pal": "lemon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chat",
+   "n": "1/4",
+   "bad": "Let's go to coffee after class.",
+   "good": "Let's grab a coffee after class.",
+   "hl": [
+    "grab a coffee"
+   ],
+   "note": "đi cà phê = grab / get a coffee",
+   "ex": "Do you want to grab a coffee this weekend?",
+   "start": 5.5,
+   "pal": "sky",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "n": "2/4",
+   "bad": "I have ever been to Da Lat.",
+   "good": "I've been to Da Lat twice.",
+   "hl": [
+    "I've been to"
+   ],
+   "note": "“ever” dùng trong câu hỏi: Have you ever…?",
+   "ex": "Have you ever been to Hoi An?",
+   "exHl": [
+    "Have you ever been to"
+   ],
+   "start": 17.5,
+   "pal": "blush",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "n": "3/4",
+   "bad": "Today is very hot weather.",
+   "good": "It's really hot today.",
+   "hl": [
+    "It's really hot"
+   ],
+   "note": "Nói về thời tiết → chủ ngữ “It”",
+   "ex": "It's quite chilly this morning.",
+   "exHl": [
+    "It's quite chilly"
+   ],
+   "start": 29.5,
+   "pal": "mint",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "n": "4/4",
+   "bad": "I'm so boring at home.",
+   "good": "I'm so bored at home.",
+   "hl": [
+    "bored"
+   ],
+   "note": "bored = thấy chán • boring = gây chán",
+   "ex": "The film was so boring that I fell asleep.",
+   "exHl": [
+    "boring"
+   ],
+   "start": 41.5,
+   "pal": "sky",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "grab a coffee",
+    "I've been to… / Have you ever been to…?",
+    "It's really hot today.",
+    "I'm bored ≠ It's boring"
+   ],
+   "hl": [
+    "grab a coffee",
+    "I've been to",
+    "It's really hot",
+    "bored"
+   ],
+   "start": 53.5,
+   "pal": "mint",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Hẹn bạn “grab a coffee” nhé ☕",
+    "👇 Comment số câu bạn từng nói sai!"
+   ],
+   "start": 62.5,
+   "pal": "lemon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "“Let's go to coffee” – nghe quen mà sai chỗ nào? ☕ 4 câu giao tiếp hằng ngày người Việt hay nói và cách nói tự nhiên hơn.\nComment số câu bạn từng nói sai nhé 👇",
+ "tags": "#TiengAnhGiaoTiep #IELTSSpeaking",
+ "comment": "✅ Tóm tắt:\n1. go to coffee ❌ → grab a coffee ✅\n2. I have ever been to ❌ → I've been to… / Have you ever been to…? ✅\n3. Today is very hot weather ❌ → It's really hot today ✅\n4. I'm so boring ❌ → I'm so bored ✅\n🔥 Thử thách: “Have you ever been to Hanoi?” – trả lời bằng 2 câu!",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2026-12-23-vietlish-4.mp3"
+}

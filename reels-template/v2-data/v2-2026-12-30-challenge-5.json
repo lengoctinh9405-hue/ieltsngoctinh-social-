@@ -1,0 +1,139 @@
+{
+ "id": "v2-2026-12-30-challenge-5",
+ "date": "2026-12-30",
+ "slug": "thu-thach-ngay-5",
+ "series": "challenge",
+ "level": "Mind Solid",
+ "title": "Thử thách 5 ngày – Ngày 5: viết mục tiêu IELTS năm mới",
+ "bpm": 124,
+ "style": "dance",
+ "key": "C",
+ "seed": 70,
+ "palettes": [
+  "lemon",
+  "blush",
+  "grape",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🔥",
+   "lines": [
+    "THỬ THÁCH",
+    "NGÀY 5/5",
+    "cuối năm cùng thầy"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "Làm xong comment câu của bạn nhé!",
+   "start": 0.0,
+   "pal": "lemon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "mission",
+   "n": "5/5",
+   "day": "NGÀY 5/5",
+   "task": "Viết 1 mục tiêu học IELTS cho năm 2027 bằng “I'm going to…”",
+   "taskHl": [
+    "I'm going to…"
+   ],
+   "example": "I'm going to practise speaking for fifteen minutes every day.",
+   "exHl": [
+    "I'm going to practise"
+   ],
+   "tip": "Mục tiêu tốt: làm gì, bao lâu, bao nhiêu lần",
+   "start": 5.5,
+   "pal": "blush",
+   "taskAt": 1.5,
+   "exAt": 4.5,
+   "tipAt": 8.0,
+   "beats": 12.0,
+   "flash": [
+    0
+   ]
+  },
+  {
+   "type": "swap",
+   "n": "5/5",
+   "title": "Chung chung → cụ thể 👇",
+   "rows": [
+    {
+     "bad": "I will study hard.",
+     "good": "I'm going to do one Reading test every weekend."
+    },
+    {
+     "bad": "I want to improve my English.",
+     "good": "I'm going to learn ten new collocations a week."
+    }
+   ],
+   "start": 17.5,
+   "pal": "grape",
+   "rowAt": [
+    1,
+    4
+   ],
+   "goodAt": [
+    2,
+    5
+   ],
+   "beats": 9,
+   "flash": [
+    2,
+    5
+   ]
+  },
+  {
+   "type": "choice",
+   "n": "5/5",
+   "q": "Next year, I ___ take the IELTS test in June.",
+   "options": [
+    "am going to",
+    "going to"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "be going to + V nguyên mẫu: kế hoạch đã định → I am going to",
+   "start": 26.5,
+   "pal": "mint",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 12.5,
+   "explainAt": 14.0,
+   "beats": 17.5,
+   "flash": [
+    12.5
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Hoàn thành thử thách! 🎉",
+    "👇 Comment mục tiêu 2027 của bạn"
+   ],
+   "start": 44.0,
+   "pal": "lemon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "🎉 THỬ THÁCH 5 NGÀY CUỐI NĂM – NGÀY 5\nNhiệm vụ cuối: viết 1 mục tiêu học IELTS cho năm 2027 bằng “I'm going to…”. Càng cụ thể càng dễ làm được!\nComment mục tiêu của bạn – thầy và các bạn cùng giữ lời nhé 👇",
+ "tags": "#IELTS2027 #ThuThach5Ngay",
+ "comment": "✅ Mục tiêu cụ thể:\n• I'm going to do one Reading test every weekend.\n• I'm going to learn ten new collocations a week.\nĐáp án câu hỏi: am going to\n🎯 Comment mục tiêu 2027 của bạn bằng tiếng Anh!",
+ "totalBeats": 50.0,
+ "audio": "v2/v2-2026-12-30-challenge-5.mp3"
+}

@@ -13,7 +13,7 @@ import {
 import { FONT } from "../ReviewHocVien/fonts";
 import { Bg, PALS } from "./theme";
 import { EXTRA_SCENES } from "./scenes2";
-import { FPS_V2, TRANG, DO, Scene, ReelV2Props, SceneProps, clamp, Pop, shakeAt, breathe, Hl, Chip } from "./ui";
+import { FPS_V2, TRANG, DO, Scene, ReelV2Props, SceneProps, clamp, Pop, shakeAt, breathe, Hl, Chip, cardHl } from "./ui";
 import { Pal } from "./theme";
 export { FPS_V2 };
 export type { ReelV2Props };
@@ -322,7 +322,7 @@ const RecapScene: React.FC<SceneProps> = ({ s, fpb, lb, p }) => (
             color: p.cardFg, background: p.card, padding: "22px 28px", borderRadius: 26, boxShadow: "0 10px 28px rgba(0,0,0,0.18)",
             transform: `scale(${lb >= s.itemAt[i] && lb < s.itemAt[i] + 1 ? breathe(lb - s.itemAt[i], 0.03) : 1})`,
           }}>
-            <span style={{ color: p.accent }}>✔</span><span><Hl text={it} hl={s.hl?.[i] ? [s.hl[i]] : []} color={p.accent} /></span>
+            <span style={{ color: cardHl(p) }}>✔</span><span><Hl text={it} hl={s.hl?.[i] ? [s.hl[i]] : []} color={cardHl(p)} /></span>
           </div>
         </Pop>
       ))}

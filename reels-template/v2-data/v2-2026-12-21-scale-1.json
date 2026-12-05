@@ -1,0 +1,174 @@
+{
+ "id": "v2-2026-12-21-scale-1",
+ "date": "2026-12-21",
+ "slug": "thang-muc-do-thich",
+ "series": "scale",
+ "level": "Mind Boost",
+ "title": "Thích – ghét nhiều cỡ nào? Thang mức độ cho Speaking",
+ "bpm": 112,
+ "style": "funk",
+ "key": "E",
+ "seed": 61,
+ "palettes": [
+  "blush",
+  "cream",
+  "ocean",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "❤️",
+   "lines": [
+    "Đừng chỉ nói",
+    "“I like…”",
+    "cả bài Speaking!"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "Thang mức độ thích – ghét",
+   "start": 0.0,
+   "pal": "blush",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "scale",
+   "n": "1/3",
+   "title": "Thích nhiều cỡ nào?",
+   "low": "thích vừa",
+   "high": "mê mẩn",
+   "words": [
+    {
+     "w": "quite like",
+     "vi": "khá thích"
+    },
+    {
+     "w": "enjoy",
+     "vi": "thích, tận hưởng"
+    },
+    {
+     "w": "love",
+     "vi": "rất thích"
+    },
+    {
+     "w": "be really into",
+     "vi": "mê"
+    },
+    {
+     "w": "be passionate about",
+     "vi": "đam mê"
+    }
+   ],
+   "note": "Part 1: “I'm really into baking these days.”",
+   "noteHl": [
+    "I'm really into"
+   ],
+   "start": 5.5,
+   "pal": "cream",
+   "wordAt": [
+    1.5,
+    3.0,
+    4.5,
+    6.0,
+    7.5
+   ],
+   "noteAt": 9.5,
+   "beats": 14.5
+  },
+  {
+   "type": "scale",
+   "n": "2/3",
+   "title": "Không thích cỡ nào?",
+   "low": "nhẹ nhàng",
+   "high": "cực ghét",
+   "words": [
+    {
+     "w": "not a big fan of",
+     "vi": "không mê lắm"
+    },
+    {
+     "w": "dislike",
+     "vi": "không thích"
+    },
+    {
+     "w": "can't stand",
+     "vi": "không chịu nổi"
+    },
+    {
+     "w": "loathe",
+     "vi": "ghét cay ghét đắng"
+    }
+   ],
+   "note": "Lịch sự: “I'm not a big fan of horror films.”",
+   "noteHl": [
+    "I'm not a big fan of"
+   ],
+   "start": 20.0,
+   "pal": "ocean",
+   "wordAt": [
+    1.5,
+    3.0,
+    4.5,
+    6.0
+   ],
+   "noteAt": 8.0,
+   "beats": 13.0
+  },
+  {
+   "type": "choice",
+   "n": "3/3",
+   "q": "I ___ waiting in long queues – it drives me crazy!",
+   "options": [
+    "can't stand",
+    "am really into"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "“drives me crazy” → cảm xúc rất tiêu cực → can't stand",
+   "ex": "I can't stand people talking loudly on the bus.",
+   "exHl": [
+    "can't stand"
+   ],
+   "start": 33.0,
+   "pal": "mint",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 11.5,
+   "explainAt": 13.0,
+   "exAt": 15.0,
+   "beats": 18.5,
+   "flash": [
+    11.5
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn “really into” điều gì?",
+    "👇 Comment 1 câu nhé!"
+   ],
+   "start": 51.5,
+   "pal": "blush",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Cả bài Speaking chỉ có “I like…” và “I don't like…”? ❤️ Thang mức độ này giúp bạn nói chính xác mình thích – ghét đến đâu.\nComment 1 câu với “I'm really into…” để thầy xem nhé 👇",
+ "tags": "#IELTSSpeaking #TuVungIELTS",
+ "comment": "✅ Thích: quite like → enjoy → love → be really into → be passionate about\n❌ Không thích: not a big fan of → dislike → can't stand → loathe\nĐáp án câu hỏi: can't stand\n🔥 Thử thách: “What kind of music are you into?” – trả lời bằng 2 câu!",
+ "totalBeats": 57.5,
+ "audio": "v2/v2-2026-12-21-scale-1.mp3"
+}

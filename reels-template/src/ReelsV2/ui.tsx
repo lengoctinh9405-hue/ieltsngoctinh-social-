@@ -83,3 +83,6 @@ export const Chip: React.FC<{ p: Pal; children: React.ReactNode; size?: number }
   <div style={{ display: "inline-block", fontFamily: FONT, fontWeight: 800, fontSize: size, color: p.chipFg, background: p.chip, padding: "10px 28px", borderRadius: 40, letterSpacing: 1 }}>{children}</div>
 );
 
+
+// màu tô chữ trên thẻ trắng: tránh màu nhấn quá sáng (vàng, mint) trên nền trắng
+export const cardHl = (p: { card: string; accent: string }) => (p.card.toLowerCase() === "#161b45" ? p.accent : "#E8590C");

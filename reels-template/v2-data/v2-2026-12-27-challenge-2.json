@@ -1,0 +1,150 @@
+{
+ "id": "v2-2026-12-27-challenge-2",
+ "date": "2026-12-27",
+ "slug": "thu-thach-ngay-2",
+ "series": "challenge",
+ "level": "Mind Boost",
+ "title": "Thử thách 5 ngày – Ngày 2: kéo dài câu trả lời Speaking",
+ "bpm": 118,
+ "style": "afro",
+ "key": "E",
+ "seed": 67,
+ "palettes": [
+  "grape",
+  "lemon",
+  "blush",
+  "sky"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🔥",
+   "lines": [
+    "THỬ THÁCH",
+    "NGÀY 2/5",
+    "cuối năm cùng thầy"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "Làm xong comment câu của bạn nhé!",
+   "start": 0.0,
+   "pal": "grape",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "mission",
+   "n": "2/5",
+   "day": "NGÀY 2/5",
+   "task": "Trả lời “What did you do last weekend?” bằng 3 câu: việc làm → cảm xúc → chi tiết",
+   "taskHl": [
+    "3 câu"
+   ],
+   "example": "I went hiking with some friends. It was a great way to unwind after a hectic week. We even watched the sunrise from the top.",
+   "exHl": [
+    "a great way to unwind",
+    "hectic week"
+   ],
+   "tip": "Part 1: 2–3 câu là vừa đẹp, đừng dừng ở 1 câu!",
+   "start": 5.5,
+   "pal": "lemon",
+   "taskAt": 1.5,
+   "exAt": 4.5,
+   "tipAt": 8.0,
+   "beats": 12.0,
+   "flash": [
+    0
+   ]
+  },
+  {
+   "type": "swap",
+   "n": "2/5",
+   "title": "Nâng cấp cảm xúc 👇",
+   "rows": [
+    {
+     "bad": "It was fun.",
+     "good": "It was a great way to unwind.",
+     "vi": "cách tuyệt vời để thư giãn"
+    },
+    {
+     "bad": "I was tired.",
+     "good": "I was completely worn out.",
+     "vi": "mệt rã rời"
+    },
+    {
+     "bad": "It was nice.",
+     "good": "It was a really memorable day.",
+     "vi": "một ngày đáng nhớ"
+    }
+   ],
+   "start": 17.5,
+   "pal": "blush",
+   "rowAt": [
+    1,
+    4,
+    7
+   ],
+   "goodAt": [
+    2,
+    5,
+    8
+   ],
+   "beats": 12,
+   "flash": [
+    2,
+    5,
+    8
+   ]
+  },
+  {
+   "type": "choice",
+   "n": "2/5",
+   "q": "After a ___ week, I just want to relax.",
+   "options": [
+    "hectic",
+    "hectically"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "Trước danh từ “week” cần tính từ → hectic (bận rộn)",
+   "start": 29.5,
+   "pal": "sky",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 12.0,
+   "explainAt": 13.5,
+   "beats": 17.0,
+   "flash": [
+    12.0
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Hẹn bạn ngày 3 nhé!",
+    "👇 Comment câu trả lời 3 câu của bạn"
+   ],
+   "start": 46.5,
+   "pal": "grape",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "🔥 THỬ THÁCH 5 NGÀY CUỐI NĂM – NGÀY 2\nNhiệm vụ: trả lời “What did you do last weekend?” bằng 3 câu (việc làm → cảm xúc → chi tiết). Comment câu trả lời của bạn nhé!\nTheo dõi page để làm tiếp ngày 3 👇",
+ "tags": "#IELTSSpeaking #ThuThach5Ngay",
+ "comment": "✅ Nâng cấp cảm xúc:\n• It was fun → It was a great way to unwind.\n• I was tired → I was completely worn out.\n• It was nice → It was a really memorable day.\nĐáp án câu hỏi: hectic\n✍️ Đến lượt bạn: trả lời 3 câu “What did you do last weekend?”",
+ "totalBeats": 52.5,
+ "audio": "v2/v2-2026-12-27-challenge-2.mp3"
+}

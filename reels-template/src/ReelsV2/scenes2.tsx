@@ -1,7 +1,7 @@
 import React from "react";
 import { AbsoluteFill, interpolate } from "remotion";
 import { FONT } from "../ReviewHocVien/fonts";
-import { SceneProps, Pop, Hl, Chip, shakeAt, breathe, clamp, DO } from "./ui";
+import { SceneProps, Pop, Hl, Chip, shakeAt, breathe, clamp, DO, cardHl } from "./ui";
 import { Pal } from "./theme";
 
 // ===== Các loại cảnh bổ sung cho Reels v2 =====
@@ -75,7 +75,7 @@ const SwapScene: React.FC<SceneProps> = ({ s, fpb, lb, p }) => (
           <div key={i} style={{ display: "flex", flexDirection: "column", gap: 8 }}>
             <div style={{ display: "flex", alignItems: "center", gap: 18, flexWrap: "wrap" }}>
               <Pop at={s.rowAt[i]} fpb={fpb} dx={-80} from={0.9}>
-                <div style={{ ...txt(46, p.fg, 700), textDecoration: struck ? "line-through" : "none", textDecorationColor: DO, textDecorationThickness: 6, opacity: struck ? 0.6 : 1, background: "rgba(127,127,127,0.16)", padding: "10px 22px", borderRadius: 16 }}>{r.bad}</div>
+                <div style={{ ...txt(46, "#3A4660", 700), textDecoration: struck ? "line-through" : "none", textDecorationColor: DO, textDecorationThickness: 6, opacity: struck ? 0.75 : 1, background: "rgba(255,255,255,0.85)", padding: "10px 22px", borderRadius: 16 }}>{r.bad}</div>
               </Pop>
               <Pop at={s.goodAt[i]} fpb={fpb} from={2}>
                 <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
@@ -85,7 +85,7 @@ const SwapScene: React.FC<SceneProps> = ({ s, fpb, lb, p }) => (
               </Pop>
             </div>
             {r.vi && (
-              <Pop at={s.goodAt[i] + 0.5} fpb={fpb} dy={20}><div style={{ ...txt(36, p.muted, 600), paddingLeft: 8 }}>{r.vi}</div></Pop>
+              <Pop at={s.goodAt[i] + 0.5} fpb={fpb} dy={20}><div style={{ ...txt(36, p.fg, 600), paddingLeft: 8 }}>{r.vi}</div></Pop>
             )}
           </div>
         );
@@ -93,7 +93,7 @@ const SwapScene: React.FC<SceneProps> = ({ s, fpb, lb, p }) => (
     </div>
     {s.ex && (
       <Pop at={s.exAt} fpb={fpb} dy={40} style={{ marginTop: 40 }}>
-        <Card p={p}><div style={txt(44, p.cardFg, 600)}>🗣️ <Hl text={s.ex} hl={s.exHl ?? s.rows.map((r: any) => r.good)} color={p.accent} /></div></Card>
+        <Card p={p}><div style={txt(44, p.cardFg, 600)}>🗣️ <Hl text={s.ex} hl={s.exHl ?? s.rows.map((r: any) => r.good)} color={cardHl(p)} /></div></Card>
       </Pop>
     )}
   </AbsoluteFill>
@@ -348,7 +348,7 @@ const ScaleScene: React.FC<SceneProps> = ({ s, fpb, lb, p }) => {
       </div>
       {s.note && (
         <Pop at={s.noteAt} fpb={fpb} dy={30} style={{ marginTop: 34 }}>
-          <Card p={p}><div style={txt(42, p.cardFg, 600)}>💡 <Hl text={s.note} hl={s.noteHl ?? []} color={p.accent} /></div></Card>
+          <Card p={p}><div style={txt(42, p.cardFg, 600)}>💡 <Hl text={s.note} hl={s.noteHl ?? []} color={cardHl(p)} /></div></Card>
         </Pop>
       )}
     </AbsoluteFill>

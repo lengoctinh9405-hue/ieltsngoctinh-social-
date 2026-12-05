@@ -1,0 +1,160 @@
+{
+ "id": "v2-2026-12-29-challenge-4",
+ "date": "2026-12-29",
+ "slug": "thu-thach-ngay-4",
+ "series": "challenge",
+ "level": "Mind Master",
+ "title": "Thử thách 5 ngày – Ngày 4: viết thận trọng kiểu học thuật (hedging)",
+ "bpm": 116,
+ "style": "funk",
+ "key": "Bb",
+ "seed": 69,
+ "palettes": [
+  "neon",
+  "chalk",
+  "sky",
+  "cream"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🔥",
+   "lines": [
+    "THỬ THÁCH",
+    "NGÀY 4/5",
+    "cuối năm cùng thầy"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "Làm xong comment câu của bạn nhé!",
+   "start": 0.0,
+   "pal": "neon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "mission",
+   "n": "4/5",
+   "day": "NGÀY 4/5",
+   "task": "Viết lại câu “Social media is bad for teenagers.” cho học thuật và thận trọng hơn",
+   "taskHl": [
+    "Social media is bad for teenagers."
+   ],
+   "example": "Excessive use of social media can be harmful to some teenagers' mental health.",
+   "exHl": [
+    "Excessive use of",
+    "can be harmful to",
+    "some"
+   ],
+   "tip": "Band 7+: tránh khẳng định tuyệt đối khi chưa có bằng chứng",
+   "start": 5.5,
+   "pal": "chalk",
+   "taskAt": 1.5,
+   "exAt": 4.5,
+   "tipAt": 8.0,
+   "beats": 12.0,
+   "flash": [
+    0
+   ]
+  },
+  {
+   "type": "swap",
+   "n": "4/5",
+   "title": "Bớt tuyệt đối, thêm thuyết phục 👇",
+   "rows": [
+    {
+     "bad": "always",
+     "good": "tend to",
+     "vi": "có xu hướng"
+    },
+    {
+     "bad": "prove",
+     "good": "suggest",
+     "vi": "cho thấy"
+    },
+    {
+     "bad": "everyone",
+     "good": "many people",
+     "vi": "nhiều người"
+    },
+    {
+     "bad": "is bad for",
+     "good": "can be harmful to",
+     "vi": "có thể gây hại cho"
+    }
+   ],
+   "start": 17.5,
+   "pal": "sky",
+   "rowAt": [
+    1,
+    4,
+    7,
+    10
+   ],
+   "goodAt": [
+    2,
+    5,
+    8,
+    11
+   ],
+   "beats": 15,
+   "flash": [
+    2,
+    5,
+    8,
+    11
+   ]
+  },
+  {
+   "type": "choice",
+   "n": "4/5",
+   "label": "CÁCH VIẾT HỌC THUẬT HƠN",
+   "q": "Research ___ that sleep affects memory.",
+   "options": [
+    "proves",
+    "suggests"
+   ],
+   "answer": 1,
+   "think": 4.5,
+   "explain": "Văn học thuật thận trọng: research suggests / indicates that…",
+   "start": 32.5,
+   "pal": "cream",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 12.5,
+   "explainAt": 14.0,
+   "beats": 17.5,
+   "flash": [
+    12.5
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Còn 1 ngày cuối!",
+    "👇 Comment câu viết lại của bạn"
+   ],
+   "start": 50.0,
+   "pal": "neon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "🔥 THỬ THÁCH 5 NGÀY CUỐI NĂM – NGÀY 4 (khó nhất!)\nNhiệm vụ: viết lại câu “Social media is bad for teenagers.” sao cho học thuật và thận trọng hơn. Đây là kỹ năng hedging của bài Band 7+.\nComment câu của bạn nhé 👇",
+ "tags": "#IELTSWriting #ThuThach5Ngay",
+ "comment": "✅ Hedging:\n• always → tend to\n• prove → suggest\n• everyone → many people\n• is bad for → can be harmful to\nĐáp án câu hỏi: suggests\n✍️ Đến lượt bạn: viết lại “Fast food makes people fat.” theo cách thận trọng hơn!",
+ "totalBeats": 56.0,
+ "audio": "v2/v2-2026-12-29-challenge-4.mp3"
+}

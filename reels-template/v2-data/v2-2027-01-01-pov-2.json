@@ -1,0 +1,170 @@
+{
+ "id": "v2-2027-01-01-pov-2",
+ "date": "2027-01-01",
+ "slug": "pov-tri-hoan",
+ "series": "pov",
+ "level": "Mind Boost",
+ "title": "POV: hứa học IELTS từ 1/1… – từ vựng về trì hoãn",
+ "bpm": 116,
+ "style": "funk",
+ "key": "F",
+ "seed": 72,
+ "palettes": [
+  "sunset",
+  "neon",
+  "cream",
+  "blush"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "😅",
+   "lines": [
+    "POV:",
+    "ngày 1/1 hứa",
+    "học IELTS mỗi ngày"
+   ],
+   "hl": [
+    2
+   ],
+   "sub": "Và ngày 3/1 thì…",
+   "start": 0.0,
+   "pal": "sunset",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "pov",
+   "pov": "Ngày 3/1, bạn mở sách ra và…",
+   "emoji": "🙃",
+   "items": [
+    "Mai học bù 😌",
+    "Lướt điện thoại xíu thôi",
+    "Để tuần sau…",
+    "Học từ tháng 2 cho tròn"
+   ],
+   "punch": "Gọi tên: procrastination!",
+   "start": 5.5,
+   "pal": "neon",
+   "emojiAt": 1.5,
+   "itemAt": [
+    2.5,
+    3.25,
+    4.0,
+    4.75
+   ],
+   "punchAt": 6.5,
+   "beats": 10.0,
+   "flash": [
+    0
+   ]
+  },
+  {
+   "type": "swap",
+   "n": "1/2",
+   "title": "Gọi tên cho đúng 👇",
+   "rows": [
+    {
+     "bad": "để mai làm",
+     "good": "put it off",
+     "vi": "trì hoãn việc gì"
+    },
+    {
+     "bad": "lười quá",
+     "good": "can't be bothered",
+     "vi": "chẳng buồn làm"
+    },
+    {
+     "bad": "trì hoãn (thói quen)",
+     "good": "procrastinate",
+     "vi": "chần chừ, trì hoãn"
+    },
+    {
+     "bad": "quyết tâm",
+     "good": "be determined to",
+     "vi": "quyết tâm làm gì"
+    }
+   ],
+   "ex": "I tend to put off my homework until the last minute.",
+   "exHl": [
+    "put off"
+   ],
+   "start": 15.5,
+   "pal": "cream",
+   "rowAt": [
+    1,
+    4,
+    7,
+    10
+   ],
+   "goodAt": [
+    2,
+    5,
+    8,
+    11
+   ],
+   "exAt": 13.5,
+   "beats": 18,
+   "flash": [
+    2,
+    5,
+    8,
+    11
+   ]
+  },
+  {
+   "type": "choice",
+   "n": "2/2",
+   "q": "I keep ___ my essay until the night before.",
+   "options": [
+    "putting off",
+    "putting on"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "put off = trì hoãn • put on = mặc vào / bật lên",
+   "ex": "Stop putting it off – start today!",
+   "exHl": [
+    "putting it off"
+   ],
+   "start": 33.5,
+   "pal": "blush",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 11.5,
+   "explainAt": 13.0,
+   "exAt": 15.0,
+   "beats": 18.5,
+   "flash": [
+    11.5
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn có đang “put it off”? 😅",
+    "👇 Tag đứa bạn hay trì hoãn nhé!"
+   ],
+   "start": 52.0,
+   "pal": "sunset",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "POV: ngày 1/1 hứa học IELTS mỗi ngày, và ngày 3/1 thì… 😅 Gọi tên “bệnh” trì hoãn bằng tiếng Anh cho chuẩn nhé!\nTag đứa bạn hay “put it off” vào đây 👇",
+ "tags": "#IELTSSpeaking #TuVungIELTS",
+ "comment": "✅ Từ vựng:\n• put (it) off – trì hoãn\n• can't be bothered – chẳng buồn làm\n• procrastinate – chần chừ, trì hoãn\n• be determined to – quyết tâm\nĐáp án câu hỏi: putting off\n🔥 Thử thách: viết 1 câu với “be determined to” về mục tiêu 2027!",
+ "totalBeats": 58.0,
+ "audio": "v2/v2-2027-01-01-pov-2.mp3"
+}
