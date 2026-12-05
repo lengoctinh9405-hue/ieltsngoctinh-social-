@@ -1,0 +1,154 @@
+{
+ "id": "v2-2027-02-01-reading-4",
+ "date": "2027-02-01",
+ "slug": "reading-summary-1",
+ "series": "reading",
+ "level": "Mind Boost",
+ "title": "Giải nhanh Reading Summary Completion + TFNG – chủ đề loài ong",
+ "bpm": 124,
+ "style": "pop",
+ "key": "F",
+ "seed": 115,
+ "palettes": [
+  "lemon",
+  "cream",
+  "mint",
+  "sky"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🐝",
+   "lines": [
+    "1 đoạn văn",
+    "3 câu hỏi",
+    "giải trong 40 giây"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "Summary Completion + TFNG",
+   "start": 0.0,
+   "pal": "lemon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "evidence",
+   "n": "1/3",
+   "mode": "passage",
+   "passage": "Bees play a vital role in agriculture because they pollinate around a third of the crops we eat. However, their numbers have fallen sharply in recent decades, largely due to pesticide use and habitat loss.",
+   "label": "READING • SUMMARY",
+   "question": "Bees are important because they ___ many food crops.",
+   "options": [
+    "eat",
+    "pollinate",
+    "protect"
+   ],
+   "answer": 1,
+   "evidence": "they pollinate around a third of the crops we eat",
+   "explain": "Lấy đúng từ trong bài: pollinate (thụ phấn).",
+   "start": 5.5,
+   "pal": "cream",
+   "qAt": 3.5,
+   "optAt": [
+    4.25,
+    4.65,
+    5.05
+   ],
+   "thinkAt": 5.5,
+   "revealAt": 16.0,
+   "explainAt": 17.5,
+   "beats": 23.0,
+   "flash": [
+    16.0
+   ]
+  },
+  {
+   "type": "evidence",
+   "n": "2/3",
+   "mode": "passage",
+   "passage": "Bees play a vital role in agriculture because they pollinate around a third of the crops we eat. However, their numbers have fallen sharply in recent decades, largely due to pesticide use and habitat loss.",
+   "label": "READING • SUMMARY",
+   "question": "The decline is mainly caused by pesticides and ___.",
+   "options": [
+    "climate change",
+    "habitat loss",
+    "disease"
+   ],
+   "answer": 1,
+   "evidence": "largely due to pesticide use and habitat loss",
+   "explain": "Paraphrase: largely due to = mainly caused by.",
+   "start": 28.5,
+   "pal": "mint",
+   "qAt": 3.5,
+   "optAt": [
+    4.25,
+    4.65,
+    5.05
+   ],
+   "thinkAt": 5.5,
+   "revealAt": 16.0,
+   "explainAt": 17.5,
+   "beats": 23.0,
+   "flash": [
+    16.0
+   ]
+  },
+  {
+   "type": "evidence",
+   "n": "3/3",
+   "mode": "passage",
+   "passage": "Bees play a vital role in agriculture because they pollinate around a third of the crops we eat. However, their numbers have fallen sharply in recent decades, largely due to pesticide use and habitat loss.",
+   "label": "READING • TFNG",
+   "question": "Bee numbers have risen in recent decades.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": 1,
+   "evidence": "their numbers have fallen sharply",
+   "explain": "Bài nói ngược lại: fallen sharply → FALSE.",
+   "start": 51.5,
+   "pal": "sky",
+   "qAt": 3.5,
+   "optAt": [
+    4.25,
+    4.65,
+    5.05
+   ],
+   "thinkAt": 5.5,
+   "revealAt": 16.0,
+   "explainAt": 17.5,
+   "beats": 23.0,
+   "flash": [
+    16.0
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đúng mấy câu?",
+    "👇 Comment 1/3, 2/3 hay 3/3 nhé!"
+   ],
+   "start": 74.5,
+   "pal": "lemon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "1 đoạn văn – 3 câu hỏi – giải trong 40 giây 🐝 Summary Completion và True/False/Not Given cùng chủ đề loài ong.\nBạn đúng mấy câu? Comment nhé 👇",
+ "tags": "#IELTSReading #HocIELTS",
+ "comment": "✅ Đáp án: 1. pollinate • 2. habitat loss • 3. FALSE\n💡 Summary Completion: từ điền thường nằm trong bài, đề paraphrase phần xung quanh (largely due to = mainly caused by).\n📚 Comment “SUMMARY” để nhận tài liệu PDF Summary Completion nhé!",
+ "totalBeats": 80.5,
+ "audio": "v2/v2-2027-02-01-reading-4.mp3"
+}

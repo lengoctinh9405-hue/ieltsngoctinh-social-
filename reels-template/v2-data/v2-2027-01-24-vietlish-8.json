@@ -1,0 +1,193 @@
+{
+ "id": "v2-2027-01-24-vietlish-8",
+ "date": "2027-01-24",
+ "slug": "vietlish-8",
+ "series": "vietlish",
+ "level": "Mind Solid",
+ "title": "Người Việt nói vs bản xứ nói – I agree, doesn't, There are, I'm studying",
+ "bpm": 120,
+ "style": "afro",
+ "key": "E",
+ "seed": 107,
+ "palettes": [
+  "lemon",
+  "ocean",
+  "cream",
+  "blush"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "😅",
+   "lines": [
+    "4 lỗi",
+    "“cơ bản mà khó bỏ”",
+    "của người Việt"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "Sửa 1 lần, nhớ mãi",
+   "start": 0.0,
+   "pal": "lemon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chat",
+   "n": "1/4",
+   "bad": "I'm agree with you.",
+   "good": "I agree with you.",
+   "hl": [
+    "I agree"
+   ],
+   "note": "agree là động từ → không thêm “am”",
+   "ex": "I completely agree with you.",
+   "exHl": [
+    "completely agree"
+   ],
+   "start": 5.5,
+   "pal": "ocean",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "n": "2/4",
+   "bad": "She don't like coffee.",
+   "good": "She doesn't like coffee.",
+   "hl": [
+    "doesn't"
+   ],
+   "note": "He / She / It → doesn't",
+   "ex": "My brother doesn't like spicy food.",
+   "exHl": [
+    "doesn't"
+   ],
+   "start": 17.5,
+   "pal": "cream",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "n": "3/4",
+   "bad": "There have many people in the park.",
+   "good": "There are many people in the park.",
+   "hl": [
+    "There are"
+   ],
+   "note": "“có” (tồn tại) → There is / There are",
+   "ex": "There are a lot of cafés near my house.",
+   "exHl": [
+    "There are"
+   ],
+   "start": 29.5,
+   "pal": "blush",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "n": "4/4",
+   "bad": "I'm study English.",
+   "good": "I'm studying English.",
+   "hl": [
+    "I'm studying"
+   ],
+   "note": "am + V-ing (đang) hoặc I study (thói quen)",
+   "ex": "I'm studying for my IELTS exam at the moment.",
+   "exHl": [
+    "I'm studying"
+   ],
+   "start": 41.5,
+   "pal": "ocean",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "I agree with you",
+    "She doesn't like…",
+    "There are many people…",
+    "I'm studying / I study"
+   ],
+   "hl": [
+    "I agree",
+    "doesn't",
+    "There are",
+    "I'm studying"
+   ],
+   "start": 53.5,
+   "pal": "blush",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn còn mắc lỗi nào?",
+    "👇 Comment số câu cho thầy biết!"
+   ],
+   "start": 62.5,
+   "pal": "lemon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "4 lỗi “cơ bản mà khó bỏ” của người Việt khi nói tiếng Anh 😅 Sửa 1 lần, nhớ mãi!\nBạn còn mắc lỗi nào? Comment số câu 👇",
+ "comment": "✅ Tóm tắt:\n1. I'm agree ❌ → I agree ✅\n2. She don't ❌ → She doesn't ✅\n3. There have ❌ → There are ✅\n4. I'm study ❌ → I'm studying ✅\n🔥 Thử thách: sửa câu “My mother don't have many free time.”",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-01-24-vietlish-8.mp3"
+}

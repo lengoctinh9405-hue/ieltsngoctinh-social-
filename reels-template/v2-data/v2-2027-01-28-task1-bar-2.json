@@ -1,0 +1,214 @@
+{
+ "id": "v2-2027-01-28-task1-bar-2",
+ "date": "2027-01-28",
+ "slug": "task1-bar-chart-2",
+ "series": "task1chart",
+ "level": "Mind Master",
+ "title": "Task 1 Bar chart – chi tiêu hộ gia đình, 3 câu Band 8",
+ "bpm": 120,
+ "style": "dance",
+ "key": "A",
+ "seed": 111,
+ "palettes": [
+  "neon",
+  "chalk",
+  "sky"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "💰",
+   "lines": [
+    "Bar chart",
+    "Band 8",
+    "viết khác gì Band 6?"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "3 câu mẫu + giải thích",
+   "start": 0.0,
+   "pal": "neon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chart",
+   "kind": "bar",
+   "title": "Household spending (% of budget)",
+   "x": [
+    "Housing",
+    "Food",
+    "Transport",
+    "Leisure"
+   ],
+   "yMax": 40,
+   "ticks": [
+    0,
+    10,
+    20,
+    30,
+    40
+   ],
+   "unit": "%",
+   "series": [
+    {
+     "name": "2005",
+     "color": "#2BA8E0",
+     "values": [
+      25,
+      35,
+      15,
+      10
+     ]
+    },
+    {
+     "name": "2025",
+     "color": "#FB8F2C",
+     "values": [
+      35,
+      22,
+      18,
+      14
+     ]
+    }
+   ],
+   "note": "Số liệu minh hoạ",
+   "start": 5.5,
+   "pal": "chalk",
+   "beats": 8,
+   "axesAt": 0,
+   "drawFrom": 1,
+   "drawTo": 6
+  },
+  {
+   "type": "sentence",
+   "label": "OVERVIEW",
+   "focus": "all",
+   "text": "Overall, housing overtook food as the largest expense, while spending on leisure rose modestly.",
+   "hl": [
+    "overtook food as the largest expense",
+    "rose modestly"
+   ],
+   "explain": [
+    "overtake A as … = vượt A để trở thành…"
+   ],
+   "start": 13.5,
+   "pal": "sky",
+   "focusAt": 0,
+   "textAt": 0.5,
+   "hlAt": 4.5,
+   "explainAt": [
+    6.0
+   ],
+   "beats": 10.0,
+   "flash": [
+    4.5
+   ]
+  },
+  {
+   "type": "sentence",
+   "label": "CHI TIẾT 1",
+   "focus": "all",
+   "text": "The share of the budget devoted to food fell markedly, from 35% to just 22%.",
+   "hl": [
+    "The share of the budget devoted to",
+    "fell markedly"
+   ],
+   "explain": [
+    "devoted to = dành cho",
+    "markedly = rõ rệt"
+   ],
+   "start": 23.5,
+   "pal": "chalk",
+   "focusAt": 0,
+   "textAt": 0.5,
+   "hlAt": 4.5,
+   "explainAt": [
+    6.0,
+    7.5
+   ],
+   "beats": 11.5,
+   "flash": [
+    4.5
+   ]
+  },
+  {
+   "type": "sentence",
+   "label": "CHI TIẾT 2",
+   "focus": 1,
+   "text": "Transport, by comparison, remained relatively stable, edging up from 15% to 18%.",
+   "hl": [
+    "remained relatively stable",
+    "edging up"
+   ],
+   "explain": [
+    "edge up = nhích lên"
+   ],
+   "start": 35.0,
+   "pal": "sky",
+   "focusAt": 0,
+   "textAt": 0.5,
+   "hlAt": 4.5,
+   "explainAt": [
+    6.0
+   ],
+   "beats": 10.0,
+   "flash": [
+    4.5
+   ]
+  },
+  {
+   "type": "recap",
+   "title": "5 cụm ăn điểm",
+   "items": [
+    "overtake A as the largest expense",
+    "rise modestly",
+    "the share of the budget devoted to",
+    "fall markedly",
+    "edge up from A to B"
+   ],
+   "hl": [
+    "overtake",
+    "modestly",
+    "the share of",
+    "markedly",
+    "edge up"
+   ],
+   "start": 45.0,
+   "pal": "sky",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5,
+    5.5
+   ],
+   "beats": 10.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại để viết Bar chart",
+    "👇 Comment 1 câu về Leisure nhé!"
+   ],
+   "start": 55.0,
+   "pal": "neon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Bar chart Band 8 viết khác gì Band 6? 💰 Xem biểu đồ tự vẽ và 3 câu mẫu với overtake, markedly, edge up.\nThử viết 1 câu về Leisure (10% → 14%) trong phần bình luận nhé 👇",
+ "tags": "#IELTSWriting #WritingTask1",
+ "comment": "✍️ 3 câu mẫu (số liệu minh hoạ):\n1. Overall, housing overtook food as the largest expense, while spending on leisure rose modestly.\n2. The share of the budget devoted to food fell markedly, from 35% to just 22%.\n3. Transport, by comparison, remained relatively stable, edging up from 15% to 18%.\n🔥 Thử thách: viết 1 câu về Leisure (10% → 14%)!",
+ "totalBeats": 61.0,
+ "audio": "v2/v2-2027-01-28-task1-bar-2.mp3"
+}

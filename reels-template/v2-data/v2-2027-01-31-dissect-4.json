@@ -1,0 +1,154 @@
+{
+ "id": "v2-2027-01-31-dissect-4",
+ "date": "2027-01-31",
+ "slug": "mo-xe-cau-band8-4",
+ "series": "dissect",
+ "level": "Mind Boost",
+ "title": "Mổ xẻ câu Band 7 – invest more in…, as this would… / remained the dominant source",
+ "bpm": 112,
+ "style": "afro",
+ "key": "B",
+ "seed": 114,
+ "palettes": [
+  "sky",
+  "chalk",
+  "cream",
+  "navy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🔍",
+   "lines": [
+    "2 câu",
+    "Band 7",
+    "dễ học, dễ dùng"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "Task 2 & Task 1",
+   "start": 0.0,
+   "pal": "sky",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "dissect",
+   "n": "1/2",
+   "label": "WRITING TASK 2",
+   "sentence": "Governments should invest more in public transport, as this would reduce both traffic congestion and air pollution.",
+   "chunks": [
+    {
+     "t": "invest more in",
+     "label": "Collocation",
+     "vi": "đầu tư nhiều hơn vào"
+    },
+    {
+     "t": ", as this would",
+     "label": "Liên từ lý do",
+     "vi": "as = because; “this” thay cho cả ý phía trước"
+    },
+    {
+     "t": "both traffic congestion and air pollution",
+     "label": "Cấu trúc song song",
+     "vi": "both A and B: nêu 2 lợi ích gọn gàng"
+    }
+   ],
+   "start": 5.5,
+   "pal": "chalk",
+   "chunkAt": [
+    2.5,
+    5.5,
+    8.5
+   ],
+   "allAt": 11.5,
+   "beats": 15.0,
+   "flash": [
+    11.5
+   ]
+  },
+  {
+   "type": "dissect",
+   "n": "2/2",
+   "label": "WRITING TASK 1",
+   "sentence": "Coal remained the dominant source of electricity throughout the period.",
+   "chunks": [
+    {
+     "t": "remained the dominant source",
+     "label": "Mô tả ổn định",
+     "vi": "vẫn là nguồn chiếm ưu thế"
+    },
+    {
+     "t": "throughout the period",
+     "label": "Cụm thời gian",
+     "vi": "suốt cả giai đoạn"
+    }
+   ],
+   "final": "= Than đá vẫn là nguồn điện chính suốt giai đoạn ✨",
+   "start": 20.5,
+   "pal": "cream",
+   "chunkAt": [
+    2.5,
+    5.5
+   ],
+   "allAt": 8.5,
+   "beats": 12.0,
+   "flash": [
+    8.5
+   ]
+  },
+  {
+   "type": "recap",
+   "title": "Lưu lại để dùng",
+   "items": [
+    "invest more in + N",
+    ", as this would + V",
+    "both A and B",
+    "remain the dominant source of",
+    "throughout the period"
+   ],
+   "hl": [
+    "invest more in",
+    "as this would",
+    "both A and B",
+    "dominant source",
+    "throughout the period"
+   ],
+   "start": 32.5,
+   "pal": "navy",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5,
+    5.5
+   ],
+   "beats": 10.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại cho Writing",
+    "👇 Comment 1 câu với “both A and B”"
+   ],
+   "start": 42.5,
+   "pal": "sky",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "2 câu Band 7 dễ học, dễ dùng 🔍 1 câu Task 2 đưa giải pháp + lý do, 1 câu Task 1 mô tả sự ổn định.\nComment 1 câu với “both A and B” để thầy xem nhé 👇",
+ "tags": "#IELTSWriting #HocIELTS",
+ "comment": "✍️ 2 câu mẫu:\n1. Governments should invest more in public transport, as this would reduce both traffic congestion and air pollution.\n2. Coal remained the dominant source of electricity throughout the period.\n🔥 Thử thách: viết 1 câu về giáo dục với “invest more in…, as this would…”!",
+ "totalBeats": 48.5,
+ "audio": "v2/v2-2027-01-31-dissect-4.mp3"
+}

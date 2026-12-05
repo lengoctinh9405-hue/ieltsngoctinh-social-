@@ -1,0 +1,158 @@
+{
+ "id": "v2-2027-02-04-tet-speaking",
+ "date": "2027-02-04",
+ "slug": "tet-speaking-festival",
+ "series": "seasonal",
+ "level": "Mind Boost",
+ "title": "Speaking Part 1 chủ đề Festivals – nói về Tết thật “mượt”",
+ "bpm": 118,
+ "style": "tet",
+ "key": "F",
+ "seed": 118,
+ "palettes": [
+  "tet",
+  "cream",
+  "tet",
+  "sunset"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🎆",
+   "lines": [
+    "“What's the most",
+    "important festival",
+    "in your country?”"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "Speaking Part 1 – Festivals",
+   "start": 0.0,
+   "pal": "tet",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "card",
+   "n": "1/4",
+   "label": "SPEAKING PART 1",
+   "emoji": "🏮",
+   "term": "by far the most important festival",
+   "vi": "lễ hội quan trọng nhất (hơn hẳn)",
+   "ex": "Tet is by far the most important festival in Vietnam.",
+   "start": 5.5,
+   "pal": "cream",
+   "termAt": 0.75,
+   "viAt": 2,
+   "exAt": 3.5,
+   "beats": 9,
+   "flash": [
+    0.75
+   ]
+  },
+  {
+   "type": "card",
+   "n": "2/4",
+   "label": "SPEAKING PART 1",
+   "emoji": "🍚",
+   "term": "traditional dishes",
+   "vi": "món ăn truyền thống",
+   "ex": "We prepare traditional dishes like banh chung and pickled onions.",
+   "start": 14.5,
+   "pal": "tet",
+   "termAt": 0.75,
+   "viAt": 2,
+   "exAt": 3.5,
+   "beats": 9,
+   "flash": [
+    0.75
+   ]
+  },
+  {
+   "type": "card",
+   "n": "3/4",
+   "label": "SPEAKING PART 1",
+   "emoji": "🙏",
+   "term": "pay our respects to",
+   "vi": "tỏ lòng thành kính với",
+   "ex": "On New Year's Eve, we pay our respects to our ancestors.",
+   "start": 23.5,
+   "pal": "sunset",
+   "termAt": 0.75,
+   "viAt": 2,
+   "exAt": 3.5,
+   "beats": 9,
+   "flash": [
+    0.75
+   ]
+  },
+  {
+   "type": "card",
+   "n": "4/4",
+   "label": "SPEAKING PART 1",
+   "emoji": "✨",
+   "term": "a fresh start",
+   "vi": "khởi đầu mới",
+   "ex": "For me, Tet is a chance for a fresh start.",
+   "start": 32.5,
+   "pal": "cream",
+   "termAt": 0.75,
+   "viAt": 2,
+   "exAt": 3.5,
+   "beats": 9,
+   "flash": [
+    0.75
+   ]
+  },
+  {
+   "type": "recap",
+   "title": "Ghép thành câu trả lời 🎆",
+   "items": [
+    "Tet is by far the most important festival…",
+    "We prepare traditional dishes like…",
+    "We pay our respects to our ancestors.",
+    "It's a chance for a fresh start."
+   ],
+   "hl": [
+    "by far the most important festival",
+    "traditional dishes",
+    "pay our respects to",
+    "a fresh start"
+   ],
+   "start": 41.5,
+   "pal": "sunset",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Chúc mừng năm mới! 🧧",
+    "👇 Comment câu trả lời của bạn"
+   ],
+   "start": 50.5,
+   "pal": "tet",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "“What's the most important festival in your country?” 🎆 4 cụm giúp bạn trả lời câu Speaking Part 1 về Tết thật mượt – ghép lại là thành câu trả lời hoàn chỉnh.\nChúc cả nhà một năm mới nhiều niềm vui! Comment câu trả lời của bạn nhé 👇",
+ "tags": "#IELTSSpeaking #Tet",
+ "comment": "🧧 Câu trả lời mẫu:\nTet is by far the most important festival in Vietnam. We prepare traditional dishes like banh chung and pay our respects to our ancestors. For me, it's a chance for a fresh start.\n🔥 Thử thách: trả lời “What do you like most about Tet?” bằng 2 câu!",
+ "totalBeats": 56.5,
+ "audio": "v2/v2-2027-02-04-tet-speaking.mp3"
+}

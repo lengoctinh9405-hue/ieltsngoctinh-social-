@@ -1,0 +1,172 @@
+{
+ "id": "v2-2027-02-02-listening-4",
+ "date": "2027-02-02",
+ "slug": "listening-bay-4",
+ "series": "listening",
+ "level": "Mind Master",
+ "title": "Bẫy Listening: đổi địa điểm & minimum / up to",
+ "bpm": 118,
+ "style": "funk",
+ "key": "D",
+ "seed": 116,
+ "palettes": [
+  "navy",
+  "cream",
+  "blush",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🎧",
+   "lines": [
+    "Nghe được số",
+    "vẫn chọn sai",
+    "vì sao?"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "2 bẫy cuối series Listening",
+   "start": 0.0,
+   "pal": "navy",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "evidence",
+   "n": "1/2",
+   "mode": "transcript",
+   "label": "LISTENING • ĐỔI ĐỊA ĐIỂM",
+   "lines": [
+    {
+     "who": "A",
+     "name": "Manager",
+     "text": "We were going to hold the meeting in Room 12, but it's too small."
+    },
+    {
+     "who": "A",
+     "name": "Manager",
+     "text": "So we'll use the main hall instead."
+    }
+   ],
+   "question": "Where will the meeting be held?",
+   "options": [
+    "Room 12",
+    "Main hall"
+   ],
+   "answer": 1,
+   "evidence": "we'll use the main hall instead",
+   "trap": "Room 12",
+   "explain": "“were going to… but… instead” → kế hoạch đã thay đổi.",
+   "start": 5.5,
+   "pal": "cream",
+   "lineAt": [
+    0.5,
+    1.75
+   ],
+   "qAt": 3.5,
+   "optAt": [
+    4.25,
+    4.65
+   ],
+   "thinkAt": 5.5,
+   "revealAt": 15.5,
+   "explainAt": 17.0,
+   "beats": 22.5,
+   "flash": [
+    15.5
+   ]
+  },
+  {
+   "type": "evidence",
+   "n": "2/2",
+   "mode": "transcript",
+   "label": "LISTENING • MIN / MAX",
+   "lines": [
+    {
+     "who": "A",
+     "name": "Lecturer",
+     "text": "The essay should be about 2,000 words. That's the minimum, by the way."
+    },
+    {
+     "who": "A",
+     "name": "Lecturer",
+     "text": "You can write up to 2,500 if you need to."
+    }
+   ],
+   "question": "What is the minimum length?",
+   "options": [
+    "1,500 words",
+    "2,000 words",
+    "2,500 words"
+   ],
+   "answer": 1,
+   "evidence": "That's the minimum",
+   "trap": "up to 2,500",
+   "explain": "minimum = tối thiểu 2,000 • up to 2,500 = tối đa.",
+   "start": 28.0,
+   "pal": "blush",
+   "lineAt": [
+    0.5,
+    1.75
+   ],
+   "qAt": 3.5,
+   "optAt": [
+    4.25,
+    4.65,
+    5.05
+   ],
+   "thinkAt": 5.5,
+   "revealAt": 15.5,
+   "explainAt": 17.0,
+   "beats": 22.5,
+   "flash": [
+    15.5
+   ]
+  },
+  {
+   "type": "recap",
+   "title": "Nhớ 2 bẫy này",
+   "items": [
+    "were going to… but… instead → kế hoạch bị đổi",
+    "minimum ≠ up to (tối thiểu ≠ tối đa)"
+   ],
+   "hl": [
+    "instead",
+    "minimum ≠ up to"
+   ],
+   "start": 50.5,
+   "pal": "mint",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn có bị “lừa” không?",
+    "👇 Comment đáp án 2 câu nhé!"
+   ],
+   "start": 57.5,
+   "pal": "navy",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Nghe được đúng con số mà vẫn chọn sai? 🎧 2 bẫy cuối của series Listening: kế hoạch bị đổi và nhầm tối thiểu – tối đa.\nĐọc lời thoại rồi comment đáp án nhé 👇",
+ "comment": "✅ Đáp án: 1. Main hall • 2. 2,000 words\n💡 were going to… but… instead → chọn thông tin MỚI. minimum = tối thiểu, up to / maximum = tối đa.\n🔥 Bạn muốn thầy làm tiếp series nào: Listening hay Reading?",
+ "tags": "#IELTSListening #HocIELTS",
+ "totalBeats": 63.5,
+ "audio": "v2/v2-2027-02-02-listening-4.mp3"
+}

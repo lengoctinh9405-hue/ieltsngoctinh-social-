@@ -41,9 +41,9 @@ const PovScene: React.FC<SceneProps> = ({ s, fpb, lb, p }) => {
       <Pop at={s.emojiAt} fpb={fpb} from={0.1} style={{ marginTop: 24 }}>
         <div style={{ fontSize: 190, transform: `rotate(${Math.sin(lb * 4) * 10}deg) scale(${breathe(lb, 0.08)})` }}>{s.emoji}</div>
       </Pop>
-      <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "22px 26px", width: 940, marginTop: 10 }}>
+      <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "30px 26px", width: 940, marginTop: 10 }}>
         {(s.items ?? []).map((it: string, i: number) => {
-          const ang = ((i * 37) % 14) - 7;
+          const ang = (((i * 37) % 14) - 7) * (it.length > 18 ? 0.3 : 1);
           return (
             <Pop key={i} at={s.itemAt[i]} fpb={fpb} from={2.5}>
               <div style={{ ...txt(44, "#FFFFFF", 800), background: i % 2 ? DO : "#FF7A30", padding: "12px 24px", borderRadius: 18, transform: `rotate(${ang}deg)`, boxShadow: "0 8px 20px rgba(0,0,0,0.25)", maxWidth: 900 }}>{it}</div>
@@ -130,7 +130,7 @@ const MythScene: React.FC<SceneProps> = ({ s, fpb, lb, p, bpm }) => {
         </div>
       )}
       {rev && (
-        <div style={{ display: "flex", flexDirection: "column", gap: 20, marginTop: 90, width: "100%" }}>
+        <div style={{ display: "flex", flexDirection: "column", gap: 20, marginTop: 120, width: "100%" }}>
           {s.explain.map((e: string, i: number) => (
             <Pop key={i} at={s.explainAt[i]} fpb={fpb} dx={-80} from={0.9}>
               <div style={{ ...txt(46, p.fg, 600), background: "rgba(127,127,127,0.16)", borderLeft: `10px solid ${p.accent}`, borderRadius: 18, padding: "16px 26px" }}>{e}</div>
@@ -289,7 +289,7 @@ const ChoiceScene: React.FC<SceneProps> = ({ s, fpb, lb, p, bpm }) => {
             <Pop key={i} at={s.optAt[i]} fpb={fpb} from={1.8}>
               <div style={{
                 ...txt(longOpt ? 44 : 58, ok ? "#FFFFFF" : bad ? "#FFFFFF" : p.onAccent, longOpt ? 800 : 900), background: ok ? XANH : bad ? DO : p.accent, opacity: bad ? 0.55 : 1,
-                padding: longOpt ? "18px 30px" : "18px 44px", borderRadius: 28, minWidth: 260, textAlign: longOpt ? "left" : "center", boxShadow: "0 10px 24px rgba(0,0,0,0.2)",
+                padding: longOpt ? "18px 30px" : "18px 44px", borderRadius: 28, minWidth: 300, whiteSpace: longOpt ? "normal" : "nowrap", textAlign: longOpt ? "left" : "center", boxShadow: "0 10px 24px rgba(0,0,0,0.2)",
                 transform: `scale(${ok ? breathe(lb - s.revealAt, 0.08) : 1}) rotate(${bad ? -4 : 0}deg)`,
               }}>{String.fromCharCode(65 + i)}. {o}</div>
             </Pop>

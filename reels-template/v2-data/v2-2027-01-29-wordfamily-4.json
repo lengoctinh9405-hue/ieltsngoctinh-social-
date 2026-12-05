@@ -1,0 +1,161 @@
+{
+ "id": "v2-2027-01-29-wordfamily-4",
+ "date": "2027-01-29",
+ "slug": "word-family-create",
+ "series": "wordfamily",
+ "level": "Mind Solid",
+ "title": "Một từ – bốn dạng: create / creation / creative / creativity",
+ "bpm": 122,
+ "style": "chip",
+ "key": "C",
+ "seed": 112,
+ "palettes": [
+  "blush",
+  "neon",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🎨",
+   "lines": [
+    "creative",
+    "hay creativity?",
+    "đừng nhầm nữa!"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "Word family – 4 dạng từ",
+   "start": 0.0,
+   "pal": "blush",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "family",
+   "n": "create",
+   "root": "create",
+   "rootVi": "tạo ra, sáng tạo",
+   "forms": [
+    {
+     "pos": "Động từ",
+     "word": "create",
+     "vi": "tạo ra",
+     "ex": "The new factory will create hundreds of jobs."
+    },
+    {
+     "pos": "Danh từ",
+     "word": "creation",
+     "vi": "sự tạo ra",
+     "ex": "Tourism leads to the creation of new jobs."
+    },
+    {
+     "pos": "Tính từ",
+     "word": "creative",
+     "vi": "sáng tạo",
+     "ex": "She is a very creative designer."
+    },
+    {
+     "pos": "Danh từ",
+     "word": "creativity",
+     "vi": "sự sáng tạo",
+     "ex": "Art classes encourage creativity."
+    }
+   ],
+   "start": 5.5,
+   "pal": "neon",
+   "formAt": [
+    1.5,
+    3.25,
+    5.0,
+    6.75
+   ],
+   "beats": 11.5
+  },
+  {
+   "type": "choice",
+   "n": "1/2",
+   "label": "CHỌN DẠNG ĐÚNG",
+   "q": "Schools should encourage ___ in children.",
+   "options": [
+    "creative",
+    "creativity"
+   ],
+   "answer": 1,
+   "explain": "Sau động từ “encourage” cần DANH TỪ → creativity",
+   "ex": "Music can boost children's creativity.",
+   "exHl": [
+    "creativity"
+   ],
+   "start": 17.0,
+   "pal": "mint",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 13.0,
+   "explainAt": 14.5,
+   "exAt": 16.5,
+   "beats": 20.0,
+   "flash": [
+    13.0
+   ]
+  },
+  {
+   "type": "choice",
+   "n": "2/2",
+   "label": "CHỌN DẠNG ĐÚNG",
+   "q": "My sister is very ___.",
+   "options": [
+    "creativity",
+    "creative"
+   ],
+   "answer": 1,
+   "explain": "Sau “is very” cần TÍNH TỪ → creative",
+   "ex": "We need some creative ideas for the poster.",
+   "exHl": [
+    "creative ideas"
+   ],
+   "start": 37.0,
+   "pal": "neon",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 13.0,
+   "explainAt": 14.5,
+   "exAt": 16.5,
+   "beats": 20.0,
+   "flash": [
+    13.0
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại để ôn word form",
+    "👇 Comment 1 câu với “creativity”"
+   ],
+   "start": 57.0,
+   "pal": "blush",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "creative hay creativity? 🎨 4 dạng từ của “create” và cách dùng đúng trong câu.\nComment 1 câu dùng “creativity” để thầy xem nhé 👇",
+ "comment": "✅ Đáp án: 1. creativity • 2. creative\n📌 create (v) • creation (n) • creative (adj) • creativity (n)\n🔥 Thử thách: điền dạng đúng – “Social media allows people to ___ their own content.”",
+ "tags": "#IELTSWriting #TuVungIELTS",
+ "totalBeats": 63.0,
+ "audio": "v2/v2-2027-01-29-wordfamily-4.mp3"
+}

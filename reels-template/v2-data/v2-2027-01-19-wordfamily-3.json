@@ -1,0 +1,161 @@
+{
+ "id": "v2-2027-01-19-wordfamily-3",
+ "date": "2027-01-19",
+ "slug": "word-family-decide",
+ "series": "wordfamily",
+ "level": "Mind Solid",
+ "title": "Một từ – bốn dạng: decide / decision / decisive / decisively",
+ "bpm": 122,
+ "style": "chip",
+ "key": "G",
+ "seed": 102,
+ "palettes": [
+  "sunset",
+  "mint",
+  "neon"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🤔",
+   "lines": [
+    "decide",
+    "hay decision?",
+    "chọn đúng ngay!"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "Word family – 4 dạng từ",
+   "start": 0.0,
+   "pal": "sunset",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "family",
+   "n": "decide",
+   "root": "decide",
+   "rootVi": "quyết định",
+   "forms": [
+    {
+     "pos": "Động từ",
+     "word": "decide",
+     "vi": "quyết định",
+     "ex": "I decided to study abroad."
+    },
+    {
+     "pos": "Danh từ",
+     "word": "decision",
+     "vi": "sự quyết định",
+     "ex": "It was a difficult decision."
+    },
+    {
+     "pos": "Tính từ",
+     "word": "decisive",
+     "vi": "quyết đoán",
+     "ex": "A good leader needs to be decisive."
+    },
+    {
+     "pos": "Trạng từ",
+     "word": "decisively",
+     "vi": "một cách dứt khoát",
+     "ex": "The team acted decisively."
+    }
+   ],
+   "start": 5.5,
+   "pal": "mint",
+   "formAt": [
+    1.5,
+    3.25,
+    5.0,
+    6.75
+   ],
+   "beats": 11.5
+  },
+  {
+   "type": "choice",
+   "n": "1/2",
+   "label": "CHỌN DẠNG ĐÚNG",
+   "q": "Choosing a university is a big ___.",
+   "options": [
+    "decide",
+    "decision"
+   ],
+   "answer": 1,
+   "explain": "Sau “a big” cần DANH TỪ → decision",
+   "ex": "We need to make a decision soon.",
+   "exHl": [
+    "make a decision"
+   ],
+   "start": 17.0,
+   "pal": "neon",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 13.0,
+   "explainAt": 14.5,
+   "exAt": 16.5,
+   "beats": 20.0,
+   "flash": [
+    13.0
+   ]
+  },
+  {
+   "type": "choice",
+   "n": "2/2",
+   "label": "CHỌN DẠNG ĐÚNG",
+   "q": "Last year, she ___ to take a gap year.",
+   "options": [
+    "decided",
+    "decision"
+   ],
+   "answer": 0,
+   "explain": "Câu cần ĐỘNG TỪ (quá khứ) → decided",
+   "ex": "I decided to join an English club.",
+   "exHl": [
+    "decided to"
+   ],
+   "start": 37.0,
+   "pal": "mint",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 13.0,
+   "explainAt": 14.5,
+   "exAt": 16.5,
+   "beats": 20.0,
+   "flash": [
+    13.0
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại để ôn word form",
+    "👇 Comment 1 câu với “make a decision”"
+   ],
+   "start": 57.0,
+   "pal": "sunset",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "decide hay decision? 🤔 4 dạng từ của “decide” và cách dùng đúng – kèm 2 câu chọn nhanh.\nComment 1 câu với “make a decision” nhé 👇",
+ "comment": "✅ Đáp án: 1. decision • 2. decided\n📌 decide (v) • decision (n) – make a decision • decisive (adj) • decisively (adv)\n🔥 Thử thách: điền dạng đúng – “She is a very ___ person.”",
+ "tags": "#IELTSWriting #TuVungIELTS",
+ "totalBeats": 63.0,
+ "audio": "v2/v2-2027-01-19-wordfamily-3.mp3"
+}

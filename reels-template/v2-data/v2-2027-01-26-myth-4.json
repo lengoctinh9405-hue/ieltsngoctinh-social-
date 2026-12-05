@@ -1,0 +1,133 @@
+{
+ "id": "v2-2027-01-26-myth-4",
+ "date": "2027-01-26",
+ "slug": "myth-fact-4",
+ "series": "myth",
+ "level": "Mind Boost",
+ "title": "Myth hay Fact: Listening chỉ nghe 1 lần? Sai chính tả vẫn được điểm?",
+ "bpm": 118,
+ "style": "afro",
+ "key": "C",
+ "seed": 109,
+ "palettes": [
+  "blush",
+  "navy",
+  "mint",
+  "lemon"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🎧",
+   "lines": [
+    "2 câu hỏi",
+    "về Listening",
+    "ai cũng thắc mắc"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "MYTH hay FACT?",
+   "start": 0.0,
+   "pal": "blush",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "myth",
+   "n": "1/2",
+   "claim": "Trong bài thi Listening, mỗi đoạn ghi âm chỉ được nghe 1 lần.",
+   "answer": "FACT",
+   "explain": [
+    "Mỗi đoạn ghi âm chỉ phát một lần.",
+    "Đọc trước câu hỏi, đoán loại thông tin cần điền.",
+    "Luyện ghi chú nhanh từ khoá khi nghe."
+   ],
+   "source": "ielts.org – Listening test format",
+   "start": 5.5,
+   "pal": "navy",
+   "btnAt": 2,
+   "thinkAt": 2.5,
+   "revealAt": 12.5,
+   "explainAt": [
+    14.0,
+    15.5,
+    17.0
+   ],
+   "sourceAt": 18.5,
+   "beats": 22.0,
+   "flash": [
+    12.5
+   ]
+  },
+  {
+   "type": "myth",
+   "n": "2/2",
+   "claim": "Nghe đúng nhưng viết sai chính tả vẫn được tính điểm.",
+   "answer": "MYTH",
+   "explain": [
+    "Đáp án sai chính tả bị tính là sai.",
+    "Chú ý số ít / số nhiều và giới hạn số từ.",
+    "Luyện chính tả từ hay gặp: accommodation, environment…"
+   ],
+   "source": "ielts.org – Listening",
+   "start": 27.5,
+   "pal": "mint",
+   "btnAt": 2,
+   "thinkAt": 2.5,
+   "revealAt": 12.5,
+   "explainAt": [
+    14.0,
+    15.5,
+    17.0
+   ],
+   "sourceAt": 18.5,
+   "beats": 22.0,
+   "flash": [
+    12.5
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Chỉ nghe 1 lần → đọc câu hỏi trước",
+    "Sai chính tả = sai đáp án"
+   ],
+   "hl": [
+    "đọc câu hỏi trước",
+    "sai đáp án"
+   ],
+   "start": 49.5,
+   "pal": "lemon",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đoán đúng cả 2 không?",
+    "👇 Comment MYTH/FACT của bạn!"
+   ],
+   "start": 56.5,
+   "pal": "blush",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "2 câu hỏi về Listening mà bạn nào cũng thắc mắc 🎧 Được nghe mấy lần? Sai chính tả có được điểm không?\nĐoán MYTH hay FACT rồi comment nhé 👇",
+ "tags": "#IELTSListening #HocIELTS",
+ "comment": "✅ Đáp án:\n1. Chỉ được nghe 1 lần → FACT.\n2. Sai chính tả vẫn được điểm → MYTH – sai chính tả là sai đáp án.\n🔥 Viết đúng chính tả từ này nhé: ac_o_modation (điền chữ còn thiếu)!",
+ "totalBeats": 62.5,
+ "audio": "v2/v2-2027-01-26-myth-4.mp3"
+}

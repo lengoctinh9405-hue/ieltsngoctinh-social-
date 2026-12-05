@@ -1,0 +1,160 @@
+{
+ "id": "v2-2027-01-27-tet-vocab",
+ "date": "2027-01-27",
+ "slug": "tet-tu-vung",
+ "series": "seasonal",
+ "level": "Mind Boost",
+ "title": "Tết: 4 cụm nói về Tết cho Speaking",
+ "bpm": 116,
+ "style": "tet",
+ "key": "D",
+ "seed": 110,
+ "palettes": [
+  "tet",
+  "cream",
+  "tet",
+  "sunset"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🧧",
+   "lines": [
+    "Tết sắp về!",
+    "nói về Tết",
+    "bằng tiếng Anh"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "4 cụm cho Speaking Part 1",
+   "start": 0.0,
+   "pal": "tet",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "card",
+   "n": "1/4",
+   "label": "TẾT",
+   "emoji": "🧧",
+   "term": "lucky money",
+   "vi": "tiền lì xì",
+   "ex": "Children receive lucky money in red envelopes.",
+   "start": 5.5,
+   "pal": "cream",
+   "termAt": 0.75,
+   "viAt": 2,
+   "exAt": 3.5,
+   "beats": 9,
+   "flash": [
+    0.75
+   ]
+  },
+  {
+   "type": "card",
+   "n": "2/4",
+   "label": "TẾT",
+   "emoji": "👨‍👩‍👧",
+   "term": "family reunion",
+   "vi": "sum họp gia đình",
+   "ex": "Tet is a time for family reunions.",
+   "exHl": "family reunions",
+   "start": 14.5,
+   "pal": "tet",
+   "termAt": 0.75,
+   "viAt": 2,
+   "exAt": 3.5,
+   "beats": 9,
+   "flash": [
+    0.75
+   ]
+  },
+  {
+   "type": "card",
+   "n": "3/4",
+   "label": "TẾT",
+   "emoji": "🧹",
+   "term": "give the house a thorough clean",
+   "vi": "dọn dẹp nhà cửa kỹ lưỡng",
+   "ex": "We always give the house a thorough clean before Tet.",
+   "start": 23.5,
+   "pal": "sunset",
+   "termAt": 0.75,
+   "viAt": 2,
+   "exAt": 3.5,
+   "beats": 9,
+   "flash": [
+    0.75
+   ]
+  },
+  {
+   "type": "card",
+   "n": "4/4",
+   "label": "TẾT",
+   "emoji": "🌸",
+   "term": "peach blossoms",
+   "vi": "hoa đào",
+   "ex": "Peach blossoms are a symbol of Tet in the north.",
+   "exHl": "Peach blossoms",
+   "start": 32.5,
+   "pal": "cream",
+   "termAt": 0.75,
+   "viAt": 2,
+   "exAt": 3.5,
+   "beats": 9,
+   "flash": [
+    0.75
+   ]
+  },
+  {
+   "type": "recap",
+   "title": "Lưu lại 4 cụm 🧧",
+   "items": [
+    "lucky money (in red envelopes)",
+    "a family reunion",
+    "give the house a thorough clean",
+    "peach / apricot blossoms"
+   ],
+   "hl": [
+    "lucky money",
+    "family reunion",
+    "a thorough clean",
+    "blossoms"
+   ],
+   "start": 41.5,
+   "pal": "sunset",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Tết của bạn thế nào? 🧧",
+    "👇 Comment bằng tiếng Anh nhé!"
+   ],
+   "start": 50.5,
+   "pal": "tet",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Tết sắp về rồi! 🧧 4 cụm giúp bạn kể về Tết bằng tiếng Anh tự nhiên hơn trong Speaking Part 1.\nTết nhà bạn thường làm gì? Comment bằng tiếng Anh nhé 👇",
+ "tags": "#IELTSSpeaking #Tet",
+ "comment": "🧧 4 cụm:\n• lucky money (in red envelopes) – tiền lì xì\n• a family reunion – sum họp gia đình\n• give the house a thorough clean – dọn dẹp kỹ lưỡng\n• peach blossoms / apricot blossoms – hoa đào / hoa mai\n🔥 Thử thách: “What do you usually do during Tet?” – trả lời 2 câu!",
+ "totalBeats": 56.5,
+ "audio": "v2/v2-2027-01-27-tet-vocab.mp3"
+}

@@ -1,0 +1,176 @@
+{
+ "id": "v2-2027-01-23-listening-3",
+ "date": "2027-01-23",
+ "slug": "listening-bay-3",
+ "series": "listening",
+ "level": "Mind Master",
+ "title": "Bẫy Listening Multiple Choice: “Most people…, but…” & “People assume… Actually…”",
+ "bpm": 118,
+ "style": "pop",
+ "key": "B",
+ "seed": 106,
+ "palettes": [
+  "sunset",
+  "cream",
+  "sky",
+  "lemon"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🎧",
+   "lines": [
+    "Multiple Choice",
+    "cả 2 đáp án",
+    "đều được nhắc tới!"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "Chọn cái nào?",
+   "start": 0.0,
+   "pal": "sunset",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "evidence",
+   "n": "1/2",
+   "mode": "transcript",
+   "label": "LISTENING • MULTIPLE CHOICE",
+   "lines": [
+    {
+     "who": "A",
+     "name": "Tutor",
+     "text": "Most students choose the evening classes, but I'd recommend the weekend course for you."
+    },
+    {
+     "who": "B",
+     "name": "Student",
+     "text": "Why's that?"
+    },
+    {
+     "who": "A",
+     "name": "Tutor",
+     "text": "It includes more speaking practice, which is exactly what you need."
+    }
+   ],
+   "question": "Which course does the tutor recommend?",
+   "options": [
+    "Evening classes",
+    "Weekend course"
+   ],
+   "answer": 1,
+   "evidence": "I'd recommend the weekend course",
+   "trap": "Most students choose the evening classes",
+   "explain": "“Most students choose…” chỉ là thông tin gây nhiễu; ý của tutor ở sau “but”.",
+   "start": 5.5,
+   "pal": "cream",
+   "lineAt": [
+    0.5,
+    1.75,
+    3.0
+   ],
+   "qAt": 4.75,
+   "optAt": [
+    5.5,
+    5.9
+   ],
+   "thinkAt": 6.75,
+   "revealAt": 16.75,
+   "explainAt": 18.25,
+   "beats": 23.75,
+   "flash": [
+    16.75
+   ]
+  },
+  {
+   "type": "evidence",
+   "n": "2/2",
+   "mode": "transcript",
+   "label": "LISTENING • MULTIPLE CHOICE",
+   "lines": [
+    {
+     "who": "A",
+     "name": "Guide",
+     "text": "People often assume the main attraction here is the dinosaur hall."
+    },
+    {
+     "who": "A",
+     "name": "Guide",
+     "text": "Actually, it's the space gallery that draws the biggest crowds."
+    }
+   ],
+   "question": "What attracts the most visitors?",
+   "options": [
+    "Dinosaur hall",
+    "Space gallery"
+   ],
+   "answer": 1,
+   "evidence": "it's the space gallery that draws the biggest crowds",
+   "trap": "the dinosaur hall",
+   "explain": "“People often assume… Actually” → đáp án nằm sau Actually.",
+   "start": 29.25,
+   "pal": "sky",
+   "lineAt": [
+    0.5,
+    1.75
+   ],
+   "qAt": 3.5,
+   "optAt": [
+    4.25,
+    4.65
+   ],
+   "thinkAt": 5.5,
+   "revealAt": 15.5,
+   "explainAt": 17.0,
+   "beats": 22.5,
+   "flash": [
+    15.5
+   ]
+  },
+  {
+   "type": "recap",
+   "title": "Nhớ 2 bẫy này",
+   "items": [
+    "Most people…, but… → ý chính sau “but”",
+    "People assume… Actually… → đáp án sau “Actually”"
+   ],
+   "hl": [
+    "but",
+    "Actually"
+   ],
+   "start": 51.75,
+   "pal": "lemon",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn có bị “lừa” không?",
+    "👇 Comment đáp án 2 câu nhé!"
+   ],
+   "start": 58.75,
+   "pal": "sunset",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Multiple Choice khó vì cả 2 đáp án đều được nhắc tới 🎧 Cùng thầy soi 2 bẫy “Most students…, but…” và “People assume… Actually…”.\nĐọc lời thoại rồi comment đáp án nhé 👇",
+ "comment": "✅ Đáp án: 1. Weekend course • 2. Space gallery\n💡 Nghe thấy but / however / actually → thông tin quan trọng thường nằm ngay sau.\n📚 Comment “MCQ” để nhận tài liệu Listening Multiple Choice nhé!",
+ "tags": "#IELTSListening #HocIELTS",
+ "totalBeats": 64.75,
+ "audio": "v2/v2-2027-01-23-listening-3.mp3"
+}

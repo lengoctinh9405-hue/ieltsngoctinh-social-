@@ -1,0 +1,142 @@
+{
+ "id": "v2-2027-01-20-reading-3",
+ "date": "2027-01-20",
+ "slug": "reading-headings-1",
+ "series": "reading",
+ "level": "Mind Boost",
+ "title": "Giải nhanh Reading Matching Headings – đừng chọn theo câu đầu",
+ "bpm": 124,
+ "style": "dance",
+ "key": "D",
+ "seed": 103,
+ "palettes": [
+  "ocean",
+  "cream",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🗂️",
+   "lines": [
+    "Matching",
+    "Headings",
+    "đừng chọn theo câu đầu!"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "2 đoạn – chọn heading đúng",
+   "start": 0.0,
+   "pal": "ocean",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "evidence",
+   "n": "1/2",
+   "label": "READING • HEADINGS",
+   "mode": "passage",
+   "passage": "Across Europe, city councils are investing heavily in cycle lanes. Their aim is to cut traffic congestion and air pollution, while encouraging residents to stay active. Several cities have already seen car journeys fall as a result.",
+   "question": "Chọn heading phù hợp nhất:",
+   "options": [
+    "A. A history of cycling",
+    "B. Why cities build bike lanes",
+    "C. The dangers of cycling"
+   ],
+   "answer": 1,
+   "evidence": "Their aim is to cut traffic congestion and air pollution",
+   "explain": "Đoạn văn nói về MỤC ĐÍCH xây làn xe đạp: “Their aim is to…”.",
+   "start": 5.5,
+   "pal": "cream",
+   "qAt": 3.5,
+   "optAt": [
+    4.25,
+    4.65,
+    5.05
+   ],
+   "thinkAt": 5.5,
+   "revealAt": 16.0,
+   "explainAt": 17.5,
+   "beats": 23.0,
+   "flash": [
+    16.0
+   ]
+  },
+  {
+   "type": "evidence",
+   "n": "2/2",
+   "label": "READING • HEADINGS",
+   "mode": "passage",
+   "passage": "Some workers worry that robots will take their jobs. In reality, many companies use automation to handle repetitive tasks, allowing staff to focus on more creative work. New roles, such as robot maintenance technicians, are also emerging.",
+   "question": "Chọn heading phù hợp nhất:",
+   "options": [
+    "A. Robots will replace all workers",
+    "B. How automation changes jobs",
+    "C. The cost of buying robots"
+   ],
+   "answer": 1,
+   "evidence": "allowing staff to focus on more creative work",
+   "trap": "Some workers worry that robots will take their jobs.",
+   "explain": "Câu đầu chỉ là nỗi lo của “some workers”; ý chính nằm sau “In reality”.",
+   "start": 28.5,
+   "pal": "mint",
+   "qAt": 3.5,
+   "optAt": [
+    4.25,
+    4.65,
+    5.05
+   ],
+   "thinkAt": 5.5,
+   "revealAt": 16.0,
+   "explainAt": 17.5,
+   "beats": 23.0,
+   "flash": [
+    16.0
+   ]
+  },
+  {
+   "type": "recap",
+   "title": "Mẹo làm Headings",
+   "items": [
+    "Tìm ý chính của CẢ đoạn, không chỉ câu đầu",
+    "Chú ý tín hiệu: In reality, However, The aim is…"
+   ],
+   "hl": [
+    "CẢ đoạn",
+    "In reality, However, The aim is"
+   ],
+   "start": 51.5,
+   "pal": "mint",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đúng mấy câu?",
+    "👇 Comment 1/2 hay 2/2 nhé!"
+   ],
+   "start": 58.5,
+   "pal": "ocean",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Matching Headings: đừng chọn heading chỉ dựa vào câu đầu! 🗂️ Cùng thầy giải 2 đoạn và soi tín hiệu “In reality”, “Their aim is…”.\nBạn đúng mấy câu? Comment nhé 👇",
+ "tags": "#IELTSReading #HocIELTS",
+ "comment": "✅ Đáp án: 1. B • 2. B\n💡 Heading phải bao quát Ý CHÍNH của cả đoạn. Câu đầu có thể chỉ là bối cảnh hoặc quan điểm của người khác.\n📚 Muốn luyện thêm? Comment “HEADINGS” để nhận tài liệu PDF nhé!",
+ "totalBeats": 64.5,
+ "audio": "v2/v2-2027-01-20-reading-3.mp3"
+}

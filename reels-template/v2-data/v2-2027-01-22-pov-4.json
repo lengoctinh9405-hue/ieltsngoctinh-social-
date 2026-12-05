@@ -1,0 +1,145 @@
+{
+ "id": "v2-2027-01-22-pov-4",
+ "date": "2027-01-22",
+ "slug": "pov-mo-bai-hoc-thuoc",
+ "series": "pov",
+ "level": "Mind Boost",
+ "title": "POV: mở bài Writing Task 2 bằng câu học thuộc lòng",
+ "bpm": 120,
+ "style": "latin",
+ "key": "E",
+ "seed": 105,
+ "palettes": [
+  "grape",
+  "cream",
+  "neon",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "😴",
+   "lines": [
+    "POV:",
+    "mở bài bằng",
+    "câu học thuộc lòng"
+   ],
+   "hl": [
+    2
+   ],
+   "sub": "Giám khảo đã đọc 1000 lần",
+   "start": 0.0,
+   "pal": "grape",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "pov",
+   "pov": "Mở bài “an toàn” của bạn:",
+   "emoji": "😴",
+   "items": [
+    "Nowadays, with the development of society…",
+    "Every coin has two sides.",
+    "In this modern world…",
+    "There are many opinions…"
+   ],
+   "punch": "Giám khảo: lại nữa à 😴",
+   "start": 5.5,
+   "pal": "cream",
+   "emojiAt": 1.5,
+   "itemAt": [
+    2.5,
+    3.25,
+    4.0,
+    4.75
+   ],
+   "punchAt": 6.5,
+   "beats": 10.0,
+   "flash": [
+    0
+   ]
+  },
+  {
+   "type": "swap",
+   "n": "1/2",
+   "title": "Vào thẳng chủ đề 👇",
+   "rows": [
+    {
+     "bad": "Every coin has two sides.",
+     "good": "Remote work offers clear benefits, but it also has drawbacks.",
+     "vi": "nói rõ đang bàn về điều gì"
+    },
+    {
+     "bad": "There are many opinions about this.",
+     "good": "People disagree about whether remote work boosts productivity.",
+     "vi": "nêu cụ thể hai quan điểm"
+    }
+   ],
+   "start": 15.5,
+   "pal": "neon",
+   "rowAt": [
+    1,
+    4
+   ],
+   "goodAt": [
+    2,
+    5
+   ],
+   "beats": 9,
+   "flash": [
+    2,
+    5
+   ]
+  },
+  {
+   "type": "choice",
+   "n": "2/2",
+   "label": "CÂU MỞ BÀI NÀO TỐT HƠN?",
+   "q": "Đề bài về rác thải nhựa – chọn câu mở bài:",
+   "options": [
+    "In this modern world, pollution is a hot topic.",
+    "Plastic waste has become a serious threat to marine life."
+   ],
+   "answer": 1,
+   "think": 4.5,
+   "explain": "Mở bài tốt = vào thẳng chủ đề, cụ thể, không dùng câu sáo rỗng",
+   "start": 24.5,
+   "pal": "mint",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 13.0,
+   "explainAt": 14.5,
+   "beats": 18.0,
+   "flash": [
+    13.0
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bỏ câu học thuộc nhé!",
+    "👇 Comment câu mở bài của bạn"
+   ],
+   "start": 42.5,
+   "pal": "grape",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "POV: mở bài Writing Task 2 bằng câu học thuộc lòng 😴 Những câu này không sai ngữ pháp, nhưng chung chung và không cho thấy bạn hiểu đề.\nComment câu mở bài của bạn cho đề “rác thải nhựa” để thầy góp ý nhé 👇",
+ "tags": "#IELTSWriting #WritingTask2",
+ "comment": "✅ Câu mở bài tốt: vào thẳng chủ đề, cụ thể, paraphrase đề.\n• Every coin has two sides → Remote work offers clear benefits, but it also has drawbacks.\n• There are many opinions → People disagree about whether remote work boosts productivity.\nĐáp án câu hỏi: B\n📚 Comment “THESIS” để nhận tài liệu PDF mở bài Task 2 nhé!",
+ "totalBeats": 48.5,
+ "audio": "v2/v2-2027-01-22-pov-4.mp3"
+}

@@ -1,0 +1,157 @@
+{
+ "id": "v2-2027-01-18-dissect-3",
+ "date": "2027-01-18",
+ "slug": "mo-xe-cau-band8-3",
+ "series": "dissect",
+ "level": "Mind Master",
+ "title": "Mổ xẻ câu Band 8 – While…, undoubtedly / What worries me most is…",
+ "bpm": 110,
+ "style": "afro",
+ "key": "F",
+ "seed": 101,
+ "palettes": [
+  "navy",
+  "cream",
+  "chalk",
+  "sky"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🔍",
+   "lines": [
+    "Câu Band 8",
+    "chủ đề công nghệ",
+    "mổ xẻ từng cụm"
+   ],
+   "hl": [
+    0
+   ],
+   "sub": "Writing Task 2 & Speaking Part 3",
+   "start": 0.0,
+   "pal": "navy",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "dissect",
+   "n": "1/2",
+   "label": "WRITING TASK 2",
+   "sentence": "While technology has undoubtedly made information more accessible, it has also made it harder to distinguish fact from fiction.",
+   "chunks": [
+    {
+     "t": "While",
+     "label": "Liên từ đối lập",
+     "vi": "Mở câu bằng While → 2 ý tương phản trong 1 câu"
+    },
+    {
+     "t": "undoubtedly",
+     "label": "Trạng từ quan điểm",
+     "vi": "chắc chắn là – nhấn mạnh ý thừa nhận"
+    },
+    {
+     "t": "more accessible",
+     "label": "Tính từ học thuật",
+     "vi": "dễ tiếp cận hơn"
+    },
+    {
+     "t": "distinguish fact from fiction",
+     "label": "Collocation C1",
+     "vi": "phân biệt thật và giả"
+    }
+   ],
+   "start": 5.5,
+   "pal": "cream",
+   "chunkAt": [
+    2.5,
+    5.5,
+    8.5,
+    11.5
+   ],
+   "allAt": 14.5,
+   "beats": 18.0,
+   "flash": [
+    14.5
+   ]
+  },
+  {
+   "type": "dissect",
+   "n": "2/2",
+   "label": "SPEAKING PART 3",
+   "sentence": "What worries me most is the amount of time children spend online.",
+   "chunks": [
+    {
+     "t": "What worries me most is",
+     "label": "Câu chẻ với What",
+     "vi": "nhấn mạnh điều khiến mình lo nhất"
+    },
+    {
+     "t": "the amount of time",
+     "label": "Danh từ không đếm được",
+     "vi": "time không đếm được → the amount of"
+    }
+   ],
+   "final": "= Điều khiến tôi lo nhất là… ✨",
+   "start": 23.5,
+   "pal": "chalk",
+   "chunkAt": [
+    2.5,
+    5.5
+   ],
+   "allAt": 8.5,
+   "beats": 12.0,
+   "flash": [
+    8.5
+   ]
+  },
+  {
+   "type": "recap",
+   "title": "Lưu lại để dùng",
+   "items": [
+    "While A, B (2 ý tương phản)",
+    "undoubtedly",
+    "distinguish fact from fiction",
+    "What worries me most is…"
+   ],
+   "hl": [
+    "While",
+    "undoubtedly",
+    "distinguish fact from fiction",
+    "What worries me most"
+   ],
+   "start": 35.5,
+   "pal": "sky",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại cho Writing & Speaking",
+    "👇 Comment 1 câu “What … most is…”"
+   ],
+   "start": 44.5,
+   "pal": "navy",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Câu Band 8 chủ đề công nghệ 🔍 Thầy mổ xẻ từng cụm: câu tương phản với While, trạng từ quan điểm, collocation C1 và câu chẻ “What worries me most is…”.\nComment 1 câu theo mẫu “What … me most is…” nhé 👇",
+ "tags": "#IELTSWriting #IELTSSpeaking",
+ "comment": "✍️ 2 câu mẫu:\n1. While technology has undoubtedly made information more accessible, it has also made it harder to distinguish fact from fiction.\n2. What worries me most is the amount of time children spend online.\n🔥 Thử thách: “What I like most about my city is…” – hoàn thành câu!",
+ "totalBeats": 50.5,
+ "audio": "v2/v2-2027-01-18-dissect-3.mp3"
+}
