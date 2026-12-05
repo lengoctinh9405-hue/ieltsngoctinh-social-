@@ -1,0 +1,157 @@
+{
+ "id": "v2-2027-01-14-pov-3",
+ "date": "2027-01-14",
+ "slug": "pov-yes-i-like",
+ "series": "pov",
+ "level": "Mind Solid",
+ "title": "POV: Speaking Part 1 chỉ trả lời “Yes, I like.”",
+ "bpm": 118,
+ "style": "chip",
+ "key": "A",
+ "seed": 91,
+ "palettes": [
+  "lemon",
+  "neon",
+  "mint",
+  "sky"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "😶",
+   "lines": [
+    "POV:",
+    "“Do you like reading?”",
+    "và bạn trả lời…"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "Đừng để giám khảo phải hỏi lại",
+   "start": 0.0,
+   "pal": "lemon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "pov",
+   "pov": "Câu trả lời “ngắn gọn” của bạn:",
+   "emoji": "😶",
+   "items": [
+    "Yes.",
+    "Yes, I like.",
+    "Very much.",
+    "Not really."
+   ],
+   "punch": "Giám khảo: … 😐 (chờ thêm)",
+   "start": 5.5,
+   "pal": "neon",
+   "emojiAt": 1.5,
+   "itemAt": [
+    2.5,
+    3.25,
+    4.0,
+    4.75
+   ],
+   "punchAt": 6.5,
+   "beats": 10.0,
+   "flash": [
+    0
+   ]
+  },
+  {
+   "type": "swap",
+   "n": "1/2",
+   "title": "Kéo dài câu trả lời 👇",
+   "rows": [
+    {
+     "bad": "Yes, I like.",
+     "good": "Yes, I do – especially novels.",
+     "vi": "thêm chi tiết: thích loại nào"
+    },
+    {
+     "bad": "Very much.",
+     "good": "Absolutely, I read almost every night.",
+     "vi": "thêm tần suất"
+    },
+    {
+     "bad": "Not really.",
+     "good": "Not really, I prefer podcasts.",
+     "vi": "thêm lựa chọn khác"
+    }
+   ],
+   "start": 15.5,
+   "pal": "mint",
+   "rowAt": [
+    1,
+    4,
+    7
+   ],
+   "goodAt": [
+    2,
+    5,
+    8
+   ],
+   "beats": 12,
+   "flash": [
+    2,
+    5,
+    8
+   ]
+  },
+  {
+   "type": "choice",
+   "n": "2/2",
+   "q": "Do you like reading? – Yes, ___.",
+   "options": [
+    "I like",
+    "I really enjoy it"
+   ],
+   "answer": 1,
+   "think": 4,
+   "explain": "like / enjoy cần tân ngữ: I like it / I really enjoy it",
+   "ex": "Yes, I really enjoy it, especially before bed.",
+   "exHl": [
+    "I really enjoy it"
+   ],
+   "start": 27.5,
+   "pal": "sky",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 12.0,
+   "explainAt": 13.5,
+   "exAt": 15.5,
+   "beats": 19.0,
+   "flash": [
+    12.0
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Đừng dừng ở 1 câu nhé!",
+    "👇 Comment câu trả lời của bạn"
+   ],
+   "start": 46.5,
+   "pal": "lemon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "POV: giám khảo hỏi “Do you like reading?” và bạn chỉ trả lời “Yes, I like.” 😶 Thêm 1 chi tiết là câu trả lời tự nhiên và trọn vẹn hơn hẳn.\nComment câu trả lời của bạn để thầy góp ý nhé 👇",
+ "tags": "#IELTSSpeaking #SpeakingPart1",
+ "comment": "✅ Kéo dài câu trả lời:\n• Yes, I like ❌ → Yes, I do – especially novels.\n• Very much → Absolutely, I read almost every night.\n• Not really → Not really, I prefer podcasts.\nĐáp án câu hỏi: I really enjoy it\n🔥 Thử thách: “Do you like cooking?” – trả lời 2 câu!",
+ "totalBeats": 52.5,
+ "audio": "v2/v2-2027-01-14-pov-3.mp3"
+}

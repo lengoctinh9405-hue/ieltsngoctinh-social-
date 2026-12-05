@@ -1,0 +1,178 @@
+{
+ "id": "v2-2027-01-11-listening-2",
+ "date": "2027-01-11",
+ "slug": "listening-bay-2",
+ "series": "listening",
+ "level": "Mind Boost",
+ "title": "Bẫy Listening: người nói sửa lại số & giờ",
+ "bpm": 118,
+ "style": "pop",
+ "key": "C",
+ "seed": 88,
+ "palettes": [
+  "sunset",
+  "cream",
+  "mint",
+  "lemon"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "📞",
+   "lines": [
+    "Ghi số",
+    "nhanh quá",
+    "nên ghi sai?"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "2 bẫy Form Completion hay gặp",
+   "start": 0.0,
+   "pal": "sunset",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "evidence",
+   "n": "1/2",
+   "label": "LISTENING • SỬA SỐ",
+   "mode": "transcript",
+   "lines": [
+    {
+     "who": "A",
+     "name": "Agent",
+     "text": "So your phone number is 0912 345 678?"
+    },
+    {
+     "who": "B",
+     "name": "Customer",
+     "text": "Almost – it's 0912 345 687. The last two digits are the other way round."
+    }
+   ],
+   "question": "What is the correct number?",
+   "options": [
+    "…345 678",
+    "…345 687"
+   ],
+   "answer": 1,
+   "evidence": "0912 345 687",
+   "trap": "0912 345 678",
+   "explain": "“Almost… the other way round” → người nói sửa lại: 687.",
+   "start": 5.5,
+   "pal": "cream",
+   "lineAt": [
+    0.5,
+    1.75
+   ],
+   "qAt": 3.5,
+   "optAt": [
+    4.25,
+    4.65
+   ],
+   "thinkAt": 5.5,
+   "revealAt": 15.5,
+   "explainAt": 17.0,
+   "beats": 22.5,
+   "flash": [
+    15.5
+   ]
+  },
+  {
+   "type": "evidence",
+   "n": "2/2",
+   "label": "LISTENING • TÍNH GIỜ",
+   "mode": "transcript",
+   "lines": [
+    {
+     "who": "A",
+     "name": "Guide",
+     "text": "The tour starts at 9:15."
+    },
+    {
+     "who": "B",
+     "name": "Tourist",
+     "text": "Is that when the bus leaves?"
+    },
+    {
+     "who": "A",
+     "name": "Guide",
+     "text": "No, the bus leaves at 8:45, so please arrive fifteen minutes earlier."
+    }
+   ],
+   "question": "What time should the tourist arrive?",
+   "options": [
+    "9:15",
+    "8:45",
+    "8:30"
+   ],
+   "answer": 2,
+   "evidence": "please arrive fifteen minutes earlier",
+   "trap": "9:15",
+   "explain": "Xe chạy lúc 8:45, đến sớm 15 phút → 8:30.",
+   "start": 28.0,
+   "pal": "mint",
+   "lineAt": [
+    0.5,
+    1.75,
+    3.0
+   ],
+   "qAt": 4.75,
+   "optAt": [
+    5.5,
+    5.9,
+    6.3
+   ],
+   "thinkAt": 6.75,
+   "revealAt": 16.75,
+   "explainAt": 18.25,
+   "beats": 23.75,
+   "flash": [
+    16.75
+   ]
+  },
+  {
+   "type": "recap",
+   "title": "Nhớ 2 bẫy này",
+   "items": [
+    "Almost / Actually / the other way round → đáp án bị sửa",
+    "earlier / later / half an hour → phải tính lại giờ"
+   ],
+   "hl": [
+    "Almost / Actually / the other way round",
+    "earlier / later / half an hour"
+   ],
+   "start": 51.75,
+   "pal": "lemon",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn có ghi đúng không?",
+    "👇 Comment đáp án 2 câu nhé!"
+   ],
+   "start": 58.75,
+   "pal": "sunset",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Ghi số nhanh quá nên ghi sai? 📞 2 bẫy Form Completion rất hay gặp: người nói sửa lại số và giờ phải tính lại.\nĐọc lời thoại, đoán rồi comment đáp án nhé 👇",
+ "tags": "#IELTSListening #HocIELTS",
+ "comment": "✅ Đáp án: 1. 0912 345 687 • 2. 8:30\n💡 Nghe thấy Almost / Actually / Sorry, I mean… → chờ con số mới. Nghe earlier / later → tính lại!\n📚 Muốn luyện thêm Form Completion? Comment “FORM” để nhận tài liệu PDF nhé!",
+ "totalBeats": 64.75,
+ "audio": "v2/v2-2027-01-11-listening-2.mp3"
+}

@@ -1,0 +1,193 @@
+{
+ "id": "v2-2027-01-10-vietlish-6",
+ "date": "2027-01-10",
+ "slug": "vietlish-6",
+ "series": "vietlish",
+ "level": "Mind Boost",
+ "title": "Người Việt nói vs bản xứ nói – used to + V-ing, the first time, explain to, suggest",
+ "bpm": 118,
+ "style": "afro",
+ "key": "B",
+ "seed": 87,
+ "palettes": [
+  "ocean",
+  "cream",
+  "blush",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "😬",
+   "lines": [
+    "4 lỗi",
+    "“sai mà tưởng đúng”",
+    "của band 6"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "Speaking & Writing đều gặp",
+   "start": 0.0,
+   "pal": "ocean",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chat",
+   "n": "1/4",
+   "bad": "I'm used to wake up early.",
+   "good": "I'm used to waking up early.",
+   "hl": [
+    "used to waking"
+   ],
+   "note": "be used to + V-ing = đã quen với",
+   "ex": "I'm used to living in a big city.",
+   "exHl": [
+    "used to living"
+   ],
+   "start": 5.5,
+   "pal": "cream",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "n": "2/4",
+   "bad": "This is the first time I go abroad.",
+   "good": "This is the first time I've been abroad.",
+   "hl": [
+    "I've been"
+   ],
+   "note": "This is the first time + hiện tại hoàn thành",
+   "ex": "It's the first time I've tried Korean food.",
+   "exHl": [
+    "the first time I've tried"
+   ],
+   "start": 17.5,
+   "pal": "blush",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "n": "3/4",
+   "bad": "Can you explain me this word?",
+   "good": "Can you explain this word to me?",
+   "hl": [
+    "explain this word to me"
+   ],
+   "note": "explain something TO someone",
+   "ex": "Could you explain the rules to me?",
+   "exHl": [
+    "explain the rules to me"
+   ],
+   "start": 29.5,
+   "pal": "mint",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "n": "4/4",
+   "bad": "I suggest you to read more.",
+   "good": "I suggest reading more books.",
+   "hl": [
+    "suggest reading"
+   ],
+   "note": "suggest + V-ing / suggest that + S + V",
+   "ex": "My teacher suggested practising with a partner.",
+   "exHl": [
+    "suggested practising"
+   ],
+   "start": 41.5,
+   "pal": "cream",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "be used to + V-ing",
+    "the first time I've + V3",
+    "explain something to someone",
+    "suggest + V-ing"
+   ],
+   "hl": [
+    "V-ing",
+    "I've",
+    "to someone",
+    "suggest"
+   ],
+   "start": 53.5,
+   "pal": "mint",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn từng mắc lỗi nào?",
+    "👇 Comment số câu cho thầy biết!"
+   ],
+   "start": 62.5,
+   "pal": "ocean",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "4 lỗi “sai mà tưởng đúng” rất hay gặp ở band 6 😬 Cả Speaking lẫn Writing đều dễ mắc.\nBạn từng mắc lỗi nào? Comment số câu 👇",
+ "comment": "✅ Tóm tắt:\n1. used to wake ❌ → used to waking ✅\n2. the first time I go ❌ → the first time I've been ✅\n3. explain me this word ❌ → explain this word to me ✅\n4. suggest you to read ❌ → suggest reading ✅\n🔥 Thử thách: sửa câu “I look forward to hear from you.”",
+ "tags": "#IELTSSpeaking #IELTSWriting",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-01-10-vietlish-6.mp3"
+}

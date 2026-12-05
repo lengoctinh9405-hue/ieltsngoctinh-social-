@@ -1,0 +1,218 @@
+{
+ "id": "v2-2027-01-12-task1-line-2",
+ "date": "2027-01-12",
+ "slug": "task1-line-graph-2",
+ "series": "task1chart",
+ "level": "Mind Boost",
+ "title": "Task 1 Line graph – lượng khách du lịch, 3 câu mẫu",
+ "bpm": 122,
+ "style": "dance",
+ "key": "Bb",
+ "seed": 89,
+ "palettes": [
+  "grape",
+  "sky",
+  "cream"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "✈️",
+   "lines": [
+    "Tăng rồi",
+    "giảm mạnh",
+    "viết sao cho hay?"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "Line graph – 3 câu mẫu",
+   "start": 0.0,
+   "pal": "grape",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chart",
+   "title": "International tourist arrivals (millions)",
+   "x": [
+    "2000",
+    "2005",
+    "2010",
+    "2015",
+    "2020"
+   ],
+   "yMax": 40,
+   "ticks": [
+    0,
+    10,
+    20,
+    30,
+    40
+   ],
+   "unit": "m",
+   "series": [
+    {
+     "name": "Country X",
+     "color": "#FB8F2C",
+     "values": [
+      10,
+      14,
+      22,
+      30,
+      12
+     ]
+    },
+    {
+     "name": "Country Y",
+     "color": "#2BA8E0",
+     "values": [
+      8,
+      9,
+      10,
+      12,
+      5
+     ]
+    }
+   ],
+   "note": "Số liệu minh hoạ",
+   "start": 5.5,
+   "pal": "sky",
+   "beats": 8,
+   "axesAt": 0,
+   "drawFrom": 1,
+   "drawTo": 6
+  },
+  {
+   "type": "sentence",
+   "label": "OVERVIEW",
+   "focus": "all",
+   "text": "Overall, tourist numbers in both countries grew steadily until 2015 before plummeting in 2020.",
+   "hl": [
+    "grew steadily",
+    "before plummeting"
+   ],
+   "explain": [
+    "plummet = giảm mạnh, đột ngột"
+   ],
+   "start": 13.5,
+   "pal": "cream",
+   "focusAt": 0,
+   "textAt": 0.5,
+   "hlAt": 4.5,
+   "explainAt": [
+    6.0
+   ],
+   "beats": 10.0,
+   "flash": [
+    4.5
+   ]
+  },
+  {
+   "type": "sentence",
+   "label": "CHI TIẾT 1",
+   "focus": 0,
+   "text": "Country X's arrivals tripled between 2000 and 2015, peaking at 30 million.",
+   "hl": [
+    "tripled",
+    "peaking at"
+   ],
+   "explain": [
+    "triple = tăng gấp ba",
+    "peak at = đạt đỉnh ở mức"
+   ],
+   "start": 23.5,
+   "pal": "sky",
+   "focusAt": 0,
+   "textAt": 0.5,
+   "hlAt": 4.5,
+   "explainAt": [
+    6.0,
+    7.5
+   ],
+   "beats": 11.5,
+   "flash": [
+    4.5
+   ]
+  },
+  {
+   "type": "sentence",
+   "label": "CHI TIẾT 2",
+   "focus": 1,
+   "text": "Country Y, in contrast, saw only modest growth, rising from 8 to 12 million.",
+   "hl": [
+    "in contrast",
+    "modest growth"
+   ],
+   "explain": [
+    "modest growth = tăng nhẹ",
+    "in contrast = ngược lại"
+   ],
+   "start": 35.0,
+   "pal": "cream",
+   "focusAt": 0,
+   "textAt": 0.5,
+   "hlAt": 4.5,
+   "explainAt": [
+    6.0,
+    7.5
+   ],
+   "beats": 11.5,
+   "flash": [
+    4.5
+   ]
+  },
+  {
+   "type": "recap",
+   "title": "5 cụm ăn điểm",
+   "items": [
+    "grow steadily",
+    "before plummeting in 2020",
+    "triple / peak at",
+    "in contrast",
+    "modest growth"
+   ],
+   "hl": [
+    "grow steadily",
+    "plummeting",
+    "triple",
+    "in contrast",
+    "modest growth"
+   ],
+   "start": 46.5,
+   "pal": "cream",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5,
+    5.5
+   ],
+   "beats": 10.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại để viết Line graph",
+    "👇 Comment 1 câu về năm 2020 nhé!"
+   ],
+   "start": 56.5,
+   "pal": "grape",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Số liệu tăng rồi giảm mạnh – viết sao cho hay? ✈️ Xem biểu đồ tự vẽ và 3 câu mẫu với triple, peak at, plummet, modest growth.\nThử viết 1 câu về năm 2020 trong phần bình luận nhé 👇",
+ "tags": "#IELTSWriting #WritingTask1",
+ "comment": "✍️ 3 câu mẫu (số liệu minh hoạ):\n1. Overall, tourist numbers in both countries grew steadily until 2015 before plummeting in 2020.\n2. Country X's arrivals tripled between 2000 and 2015, peaking at 30 million.\n3. Country Y, in contrast, saw only modest growth, rising from 8 to 12 million.\n🔥 Thử thách: mô tả cú giảm của Country X năm 2020 (30 → 12 triệu)!",
+ "totalBeats": 62.5,
+ "audio": "v2/v2-2027-01-12-task1-line-2.mp3"
+}

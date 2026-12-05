@@ -1,0 +1,195 @@
+{
+ "id": "v2-2027-01-04-vietlish-5",
+ "date": "2027-01-04",
+ "slug": "vietlish-5",
+ "series": "vietlish",
+ "level": "Mind Solid",
+ "title": "Người Việt nói vs bản xứ nói – on foot, for five years, advice, How do you say",
+ "bpm": 120,
+ "style": "latin",
+ "key": "G",
+ "seed": 81,
+ "palettes": [
+  "sunset",
+  "mint",
+  "cream",
+  "sky"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🤭",
+   "lines": [
+    "4 câu",
+    "“dịch từng chữ”",
+    "từ tiếng Việt"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "Sửa ngay cho tự nhiên",
+   "start": 0.0,
+   "pal": "sunset",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chat",
+   "n": "1/4",
+   "bad": "I go to school by foot.",
+   "good": "I go to school on foot.",
+   "hl": [
+    "on foot"
+   ],
+   "note": "đi bộ: on foot (hoặc I walk to school)",
+   "ex": "It only takes ten minutes to walk to school.",
+   "exHl": [
+    "walk to school"
+   ],
+   "start": 5.5,
+   "pal": "mint",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "n": "2/4",
+   "bad": "I learn English 5 years.",
+   "good": "I've been learning English for five years.",
+   "hl": [
+    "I've been learning",
+    "for five years"
+   ],
+   "note": "khoảng thời gian → for + hiện tại hoàn thành (tiếp diễn)",
+   "ex": "I've been living in this city for three years.",
+   "exHl": [
+    "I've been living",
+    "for three years"
+   ],
+   "start": 17.5,
+   "pal": "cream",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "n": "3/4",
+   "bad": "Please give me some advices.",
+   "good": "Could you give me some advice?",
+   "hl": [
+    "some advice"
+   ],
+   "note": "advice không đếm được → không thêm “s”",
+   "ex": "My teacher gave me a useful piece of advice.",
+   "exHl": [
+    "a useful piece of advice"
+   ],
+   "start": 29.5,
+   "pal": "sky",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "n": "4/4",
+   "bad": "How to say this in English?",
+   "good": "How do you say this in English?",
+   "hl": [
+    "How do you say"
+   ],
+   "note": "câu hỏi cần trợ động từ “do”",
+   "ex": "How do you pronounce this word?",
+   "exHl": [
+    "How do you pronounce"
+   ],
+   "start": 41.5,
+   "pal": "mint",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "go to school on foot",
+    "I've been learning English for five years",
+    "some advice / a piece of advice",
+    "How do you say…?"
+   ],
+   "hl": [
+    "on foot",
+    "for five years",
+    "advice",
+    "How do you say"
+   ],
+   "start": 53.5,
+   "pal": "sky",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn từng “dịch từng chữ” câu nào?",
+    "👇 Comment số câu nhé!"
+   ],
+   "start": 62.5,
+   "pal": "sunset",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "4 câu “dịch từng chữ” từ tiếng Việt mà rất nhiều bạn vẫn nói 🤭 Sửa ngay để nói tự nhiên hơn!\nBạn từng nói câu nào? Comment số câu 👇",
+ "comment": "✅ Tóm tắt:\n1. by foot ❌ → on foot ✅\n2. I learn English 5 years ❌ → I've been learning English for five years ✅\n3. some advices ❌ → some advice ✅\n4. How to say…? ❌ → How do you say…? ✅\n🔥 Thử thách: sửa câu “I have many homeworks.”",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-01-04-vietlish-5.mp3"
+}

@@ -1,0 +1,161 @@
+{
+ "id": "v2-2027-01-07-wordfamily-2",
+ "date": "2027-01-07",
+ "slug": "word-family-succeed",
+ "series": "wordfamily",
+ "level": "Mind Boost",
+ "title": "Một từ – bốn dạng: succeed / success / successful / successfully",
+ "bpm": 124,
+ "style": "chip",
+ "key": "E",
+ "seed": 84,
+ "palettes": [
+  "lemon",
+  "neon",
+  "blush"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🏆",
+   "lines": [
+    "success",
+    "hay successful?",
+    "đừng nhầm nữa!"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "Word family – 4 dạng từ",
+   "start": 0.0,
+   "pal": "lemon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "family",
+   "n": "succeed",
+   "root": "succeed",
+   "rootVi": "thành công",
+   "forms": [
+    {
+     "pos": "Động từ",
+     "word": "succeed",
+     "vi": "thành công",
+     "ex": "She succeeded in getting a scholarship."
+    },
+    {
+     "pos": "Danh từ",
+     "word": "success",
+     "vi": "sự thành công",
+     "ex": "Hard work is the key to success."
+    },
+    {
+     "pos": "Tính từ",
+     "word": "successful",
+     "vi": "thành công",
+     "ex": "He runs a successful online business."
+    },
+    {
+     "pos": "Trạng từ",
+     "word": "successfully",
+     "vi": "một cách thành công",
+     "ex": "The project was successfully completed."
+    }
+   ],
+   "start": 5.5,
+   "pal": "neon",
+   "formAt": [
+    1.5,
+    3.25,
+    5.0,
+    6.75
+   ],
+   "beats": 11.5
+  },
+  {
+   "type": "choice",
+   "n": "1/2",
+   "label": "CHỌN DẠNG ĐÚNG",
+   "q": "Many young people want to be ___ in their careers.",
+   "options": [
+    "success",
+    "successful"
+   ],
+   "answer": 1,
+   "explain": "Sau “be” cần TÍNH TỪ → successful",
+   "ex": "Her first book was hugely successful.",
+   "exHl": [
+    "successful"
+   ],
+   "start": 17.0,
+   "pal": "blush",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 13.5,
+   "explainAt": 15.0,
+   "exAt": 17.0,
+   "beats": 20.5,
+   "flash": [
+    13.5
+   ]
+  },
+  {
+   "type": "choice",
+   "n": "2/2",
+   "label": "CHỌN DẠNG ĐÚNG",
+   "q": "She finally ___ in passing the test.",
+   "options": [
+    "succeeded",
+    "successful"
+   ],
+   "answer": 0,
+   "explain": "Câu cần ĐỘNG TỪ: succeed in + V-ing",
+   "ex": "He succeeded in finding a part-time job.",
+   "exHl": [
+    "succeeded in finding"
+   ],
+   "start": 37.5,
+   "pal": "neon",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 13.5,
+   "explainAt": 15.0,
+   "exAt": 17.0,
+   "beats": 20.5,
+   "flash": [
+    13.5
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại để ôn word form",
+    "👇 Comment 1 câu với “successfully”"
+   ],
+   "start": 58.0,
+   "pal": "lemon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "success hay successful? 🏆 4 dạng của “succeed” và cách dùng đúng trong câu – lỗi word form rất hay gặp ở Writing.\nComment 1 câu dùng “successfully” để thầy xem nhé 👇",
+ "tags": "#IELTSWriting #TuVungIELTS",
+ "comment": "✅ Đáp án: 1. successful • 2. succeeded\n📌 succeed (v) – succeed in + V-ing • success (n) • successful (adj) • successfully (adv)\n🔥 Thử thách: điền dạng đúng – “The event was a huge ___.”",
+ "totalBeats": 64.0,
+ "audio": "v2/v2-2027-01-07-wordfamily-2.mp3"
+}

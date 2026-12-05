@@ -41,17 +41,13 @@ const PovScene: React.FC<SceneProps> = ({ s, fpb, lb, p }) => {
       <Pop at={s.emojiAt} fpb={fpb} from={0.1} style={{ marginTop: 24 }}>
         <div style={{ fontSize: 190, transform: `rotate(${Math.sin(lb * 4) * 10}deg) scale(${breathe(lb, 0.08)})` }}>{s.emoji}</div>
       </Pop>
-      <div style={{ position: "relative", width: 920, height: 380, marginTop: 10 }}>
+      <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "22px 26px", width: 940, marginTop: 10 }}>
         {(s.items ?? []).map((it: string, i: number) => {
-          const ang = ((i * 37) % 22) - 11;
-          const x = (i % 2) * 440 + ((i * 53) % 60);
-          const y = Math.floor(i / 2) * 115;
+          const ang = ((i * 37) % 14) - 7;
           return (
-            <div key={i} style={{ position: "absolute", left: x, top: y }}>
-              <Pop at={s.itemAt[i]} fpb={fpb} from={2.5}>
-                <div style={{ ...txt(46, "#FFFFFF", 800), background: i % 2 ? DO : "#FF7A30", padding: "14px 26px", borderRadius: 18, transform: `rotate(${ang}deg)`, boxShadow: "0 8px 20px rgba(0,0,0,0.25)" }}>{it}</div>
-              </Pop>
-            </div>
+            <Pop key={i} at={s.itemAt[i]} fpb={fpb} from={2.5}>
+              <div style={{ ...txt(44, "#FFFFFF", 800), background: i % 2 ? DO : "#FF7A30", padding: "12px 24px", borderRadius: 18, transform: `rotate(${ang}deg)`, boxShadow: "0 8px 20px rgba(0,0,0,0.25)", maxWidth: 900 }}>{it}</div>
+            </Pop>
           );
         })}
       </div>
@@ -111,7 +107,7 @@ const MythScene: React.FC<SceneProps> = ({ s, fpb, lb, p, bpm }) => {
           <div style={{ ...txt(32, p.accent, 900), marginBottom: 10 }}>BẠN TỪNG NGHE…</div>
           <div style={{ ...txt(58, p.cardFg, 800), textWrap: "balance" }}>“{s.claim}”</div>
           {rev && (
-            <div style={{ position: "absolute", right: -10, bottom: -50 }}>
+            <div style={{ position: "absolute", right: -16, bottom: -86 }}>
               <Pop at={s.revealAt} fpb={fpb} from={3}>
                 <div style={{ ...txt(76, isMyth ? DO : XANH, 900), border: `8px solid ${isMyth ? DO : XANH}`, borderRadius: 18, padding: "4px 26px", transform: "rotate(-10deg)", background: "rgba(255,255,255,0.92)" }}>
                   {isMyth ? "MYTH ❌" : "FACT ✅"}

@@ -1,0 +1,193 @@
+{
+ "id": "v2-2027-01-17-vietlish-7",
+ "date": "2027-01-17",
+ "slug": "vietlish-7",
+ "series": "vietlish",
+ "level": "Mind Boost",
+ "title": "Người Việt nói vs bản xứ nói – went, what his name is, prefer… to, no use + V-ing",
+ "bpm": 116,
+ "style": "funk",
+ "key": "C",
+ "seed": 94,
+ "palettes": [
+  "mint",
+  "blush",
+  "cream",
+  "sky"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🧐",
+   "lines": [
+    "Câu nào",
+    "người bản xứ",
+    "không bao giờ nói?"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "4 lỗi ngữ pháp “ẩn” rất hay gặp",
+   "start": 0.0,
+   "pal": "mint",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chat",
+   "n": "1/4",
+   "bad": "Last week I go to Vung Tau.",
+   "good": "Last week I went to Vung Tau.",
+   "hl": [
+    "went"
+   ],
+   "note": "Last week → thì quá khứ đơn",
+   "ex": "Last summer, I visited my grandparents in Hue.",
+   "exHl": [
+    "visited"
+   ],
+   "start": 5.5,
+   "pal": "blush",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "n": "2/4",
+   "bad": "I don't know what is his name.",
+   "good": "I don't know what his name is.",
+   "hl": [
+    "what his name is"
+   ],
+   "note": "câu hỏi gián tiếp: KHÔNG đảo trợ động từ",
+   "ex": "Can you tell me where the station is?",
+   "exHl": [
+    "where the station is"
+   ],
+   "start": 17.5,
+   "pal": "cream",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "n": "3/4",
+   "bad": "I prefer tea than coffee.",
+   "good": "I prefer tea to coffee.",
+   "hl": [
+    "prefer tea to"
+   ],
+   "note": "prefer A TO B",
+   "ex": "I prefer walking to taking the bus.",
+   "exHl": [
+    "prefer walking to"
+   ],
+   "start": 29.5,
+   "pal": "sky",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "n": "4/4",
+   "bad": "It's no use to worry about it.",
+   "good": "It's no use worrying about it.",
+   "hl": [
+    "no use worrying"
+   ],
+   "note": "It's no use + V-ing",
+   "ex": "It's no use complaining – let's find a solution.",
+   "exHl": [
+    "no use complaining"
+   ],
+   "start": 41.5,
+   "pal": "blush",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Last week I went…",
+    "I don't know what his name is",
+    "prefer A to B",
+    "It's no use + V-ing"
+   ],
+   "hl": [
+    "went",
+    "what his name is",
+    "prefer A to B",
+    "no use"
+   ],
+   "start": 53.5,
+   "pal": "sky",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn sai mấy câu?",
+    "👇 Comment cho thầy biết nhé!"
+   ],
+   "start": 62.5,
+   "pal": "mint",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Câu nào người bản xứ không bao giờ nói? 🧐 4 lỗi ngữ pháp “ẩn” rất hay gặp khi nói nhanh.\nBạn sai mấy câu? Comment nhé 👇",
+ "comment": "✅ Tóm tắt:\n1. Last week I go ❌ → Last week I went ✅\n2. what is his name ❌ → what his name is ✅\n3. prefer tea than coffee ❌ → prefer tea to coffee ✅\n4. no use to worry ❌ → no use worrying ✅\n🔥 Thử thách: sửa câu “Do you know where does she live?”",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-01-17-vietlish-7.mp3"
+}

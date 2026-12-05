@@ -1,0 +1,133 @@
+{
+ "id": "v2-2027-01-13-myth-3",
+ "date": "2027-01-13",
+ "slug": "myth-fact-3",
+ "series": "myth",
+ "level": "Mind Master",
+ "title": "Myth hay Fact: idioms trong Writing Task 2? Speaking phải nói thật 100%?",
+ "bpm": 116,
+ "style": "funk",
+ "key": "G",
+ "seed": 90,
+ "palettes": [
+  "neon",
+  "cream",
+  "blush",
+  "chalk"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🤨",
+   "lines": [
+    "2 lời khuyên",
+    "nghe rất “chuẩn”",
+    "nhưng có đúng?"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "MYTH hay FACT? Đoán trước nhé",
+   "start": 0.0,
+   "pal": "neon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "myth",
+   "n": "1/2",
+   "claim": "Dùng nhiều idioms trong Writing Task 2 sẽ được điểm từ vựng cao.",
+   "answer": "MYTH",
+   "explain": [
+    "Idioms thường quá thân mật cho văn học thuật.",
+    "Lexical Resource chấm độ chính xác và phù hợp văn phong.",
+    "Thay bằng collocation học thuật: pose a threat to, a growing concern."
+   ],
+   "source": "IELTS Writing band descriptors",
+   "start": 5.5,
+   "pal": "cream",
+   "btnAt": 2,
+   "thinkAt": 2.5,
+   "revealAt": 12.0,
+   "explainAt": [
+    13.5,
+    15.0,
+    16.5
+   ],
+   "sourceAt": 18.0,
+   "beats": 21.5,
+   "flash": [
+    12.0
+   ]
+  },
+  {
+   "type": "myth",
+   "n": "2/2",
+   "claim": "Trong Speaking, mọi câu trả lời phải đúng sự thật 100%.",
+   "answer": "MYTH",
+   "explain": [
+    "Giám khảo chấm ngôn ngữ, không kiểm tra thông tin của bạn.",
+    "Bí ý? Có thể kể một ví dụ hợp lý, miễn trả lời đúng trọng tâm.",
+    "Quan trọng: trôi chảy, mạch lạc, dùng từ chính xác."
+   ],
+   "source": "IELTS Speaking band descriptors",
+   "start": 27.0,
+   "pal": "blush",
+   "btnAt": 2,
+   "thinkAt": 2.5,
+   "revealAt": 12.0,
+   "explainAt": [
+    13.5,
+    15.0,
+    16.5
+   ],
+   "sourceAt": 18.0,
+   "beats": 21.5,
+   "flash": [
+    12.0
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Writing Task 2: collocation học thuật > idioms",
+    "Speaking: chấm ngôn ngữ, không chấm “sự thật”"
+   ],
+   "hl": [
+    "collocation học thuật",
+    "chấm ngôn ngữ"
+   ],
+   "start": 48.5,
+   "pal": "chalk",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn tin lời khuyên nào?",
+    "👇 Comment để thầy giải đáp tiếp!"
+   ],
+   "start": 55.5,
+   "pal": "neon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "2 lời khuyên nghe rất “chuẩn” nhưng có thật đúng không? 🤨 Idioms trong Writing Task 2 và chuyện “phải nói thật 100%” trong Speaking.\nĐoán MYTH hay FACT rồi comment nhé 👇",
+ "tags": "#IELTSWriting #IELTSSpeaking",
+ "comment": "✅ Đáp án: cả 2 đều là MYTH.\n1. Writing Task 2 cần văn phong học thuật → ưu tiên collocation như pose a threat to, a growing concern.\n2. Speaking chấm ngôn ngữ: trôi chảy, mạch lạc, từ vựng, ngữ pháp, phát âm.\n🔥 Thay idiom “a piece of cake” bằng 1 cụm học thuật hơn!",
+ "totalBeats": 61.5,
+ "audio": "v2/v2-2027-01-13-myth-3.mp3"
+}

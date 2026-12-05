@@ -1,0 +1,168 @@
+{
+ "id": "v2-2027-01-09-emoji-6",
+ "date": "2027-01-09",
+ "slug": "emoji-cam-xuc",
+ "series": "emoji",
+ "level": "Mind Solid",
+ "title": "Đoán cụm từ qua emoji – cảm xúc: butterflies in my stomach, on cloud nine, cry over spilt milk",
+ "bpm": 122,
+ "style": "latin",
+ "key": "F",
+ "seed": 86,
+ "palettes": [
+  "blush",
+  "ocean",
+  "lemon",
+  "grape"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🥰",
+   "lines": [
+    "Đoán cụm từ",
+    "qua EMOJI",
+    "chủ đề cảm xúc"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "3 cụm nói tự nhiên",
+   "start": 0.0,
+   "pal": "blush",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "emoji",
+   "n": "1/3",
+   "emojis": [
+    "🦋",
+    "🦋",
+    "😬"
+   ],
+   "answer": "butterflies in my stomach",
+   "hint": "have … (4 từ)",
+   "think": 4.5,
+   "vi": "hồi hộp, bồn chồn",
+   "ex": "I always get butterflies in my stomach before a test.",
+   "start": 5.5,
+   "pal": "ocean",
+   "emojiAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "thinkAt": 2,
+   "revealAt": 12.0,
+   "meaningAt": 13.5,
+   "exAt": 15.0,
+   "beats": 21.0,
+   "flash": [
+    12.0
+   ]
+  },
+  {
+   "type": "emoji",
+   "n": "2/3",
+   "emojis": [
+    "☁️",
+    "9️⃣"
+   ],
+   "answer": "on cloud nine",
+   "hint": "3 từ",
+   "think": 4,
+   "vi": "vui sướng tột cùng",
+   "ex": "I was on cloud nine when I got my results.",
+   "start": 26.5,
+   "pal": "lemon",
+   "emojiAt": [
+    0.0,
+    0.5
+   ],
+   "thinkAt": 2,
+   "revealAt": 11.0,
+   "meaningAt": 12.5,
+   "exAt": 14.0,
+   "beats": 20.0,
+   "flash": [
+    11.0
+   ]
+  },
+  {
+   "type": "emoji",
+   "n": "3/3",
+   "emojis": [
+    "😭",
+    "🥛"
+   ],
+   "answer": "cry over spilt milk",
+   "hint": "4 từ",
+   "think": 4.5,
+   "vi": "tiếc nuối chuyện đã rồi",
+   "ex": "There's no use crying over spilt milk.",
+   "exHl": "crying over spilt milk",
+   "start": 46.5,
+   "pal": "grape",
+   "emojiAt": [
+    0.0,
+    0.5
+   ],
+   "thinkAt": 2,
+   "revealAt": 12.0,
+   "meaningAt": 13.5,
+   "exAt": 15.0,
+   "beats": 21.0,
+   "flash": [
+    12.0
+   ]
+  },
+  {
+   "type": "recap",
+   "title": "Lưu lại 3 cụm",
+   "sub": "Dùng cho Speaking, tránh Writing Task 2",
+   "items": [
+    "butterflies in my stomach = hồi hộp, bồn chồn",
+    "on cloud nine = vui sướng tột cùng",
+    "cry over spilt milk = tiếc nuối chuyện đã rồi"
+   ],
+   "hl": [
+    "butterflies in my stomach",
+    "on cloud nine",
+    "cry over spilt milk"
+   ],
+   "start": 67.5,
+   "pal": "grape",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5
+   ],
+   "beats": 8.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Hôm nay bạn “on cloud nine” chứ?",
+    "👇 Comment số câu đoán đúng nhé!"
+   ],
+   "start": 75.5,
+   "pal": "blush",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Đoán cụm từ qua EMOJI – chủ đề cảm xúc 🥰 3 cụm giúp bạn kể chuyện sinh động hơn trong Speaking Part 2.\nComment số câu bạn đoán đúng nhé 👇 (Dùng cho Speaking, tránh Writing Task 2.)",
+ "comment": "✅ Đáp án:\n🦋🦋😬 (have) butterflies in my stomach – hồi hộp\n☁️9️⃣ on cloud nine – vui sướng tột cùng\n😭🥛 cry over spilt milk – tiếc nuối chuyện đã rồi\n🔥 Thử thách: kể 1 lần bạn “on cloud nine” bằng 2 câu!",
+ "tags": "#IELTSSpeaking #Idioms",
+ "totalBeats": 81.5,
+ "audio": "v2/v2-2027-01-09-emoji-6.mp3"
+}
