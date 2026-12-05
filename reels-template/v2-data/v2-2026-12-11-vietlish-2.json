@@ -1,0 +1,187 @@
+{
+ "id": "v2-2026-12-11-vietlish-2",
+ "date": "2026-12-11",
+ "slug": "vietlish-2",
+ "series": "vietlish",
+ "level": "Mind Boost",
+ "title": "Người Việt nói vs bản xứ nói – interested in, has changed, agree with, a lot",
+ "bpm": 120,
+ "style": "latin",
+ "key": "A",
+ "seed": 42,
+ "palettes": [
+  "ocean",
+  "sky",
+  "blush",
+  "cream"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🙊",
+   "lines": [
+    "4 câu nghe",
+    "“rất Việt”",
+    "giám khảo nghe là biết"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "Sửa ngay cho Speaking",
+   "start": 0.0,
+   "pal": "ocean",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chat",
+   "n": "1/4",
+   "bad": "I'm very interested about music.",
+   "good": "I'm really interested in music.",
+   "hl": [
+    "interested in"
+   ],
+   "note": "interested IN, không phải “about”",
+   "ex": "I've always been interested in photography.",
+   "start": 5.5,
+   "pal": "sky",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "n": "2/4",
+   "bad": "My hometown has many changes.",
+   "good": "My hometown has changed a lot.",
+   "hl": [
+    "has changed a lot"
+   ],
+   "note": "Dùng động từ “change” cho tự nhiên",
+   "ex": "The city centre has changed a lot in recent years.",
+   "start": 17.5,
+   "pal": "blush",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "n": "3/4",
+   "bad": "I don't agree this idea.",
+   "good": "I don't agree with this idea.",
+   "hl": [
+    "agree with"
+   ],
+   "note": "agree WITH ai / ý kiến nào đó",
+   "ex": "I partly agree with this statement.",
+   "exHl": [
+    "agree with"
+   ],
+   "start": 29.5,
+   "pal": "cream",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "n": "4/4",
+   "bad": "Nowadays, people use phone very much.",
+   "good": "These days, people use their phones a lot.",
+   "hl": [
+    "their phones a lot"
+   ],
+   "note": "“phone” cần their/số nhiều • dùng “a lot” cho tự nhiên",
+   "ex": "Teenagers spend a lot of time on their phones.",
+   "exHl": [
+    "a lot of time on their phones"
+   ],
+   "start": 41.5,
+   "pal": "sky",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "be interested in something",
+    "has changed a lot",
+    "agree with somebody / an idea",
+    "use their phones a lot"
+   ],
+   "hl": [
+    "interested in",
+    "changed a lot",
+    "agree with",
+    "a lot"
+   ],
+   "start": 53.5,
+   "pal": "cream",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn hay nói sai câu nào?",
+    "👇 Comment số câu nhé!"
+   ],
+   "start": 62.5,
+   "pal": "ocean",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "4 câu nghe “rất Việt” mà giám khảo nghe là nhận ra ngay 🙊 Sửa liền để phần Speaking tự nhiên hơn nhé!\nBạn từng nói câu nào? Comment số câu 👇",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "comment": "✅ Tóm tắt:\n1. interested about ❌ → interested in ✅\n2. has many changes ❌ → has changed a lot ✅\n3. agree this idea ❌ → agree with this idea ✅\n4. use phone very much ❌ → use their phones a lot ✅\n🔥 Thử thách: sửa câu “I'm worry about the exam.” – comment đáp án nhé!",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2026-12-11-vietlish-2.mp3"
+}

@@ -1,0 +1,133 @@
+{
+ "id": "v2-2026-12-10-myth-1",
+ "date": "2026-12-10",
+ "slug": "myth-fact-1",
+ "series": "myth",
+ "level": "Mind Solid",
+ "title": "Myth hay Fact: viết dài điểm cao? Phải nói giọng Anh/Mỹ?",
+ "bpm": 120,
+ "style": "pop",
+ "key": "C",
+ "seed": 41,
+ "palettes": [
+  "lemon",
+  "navy",
+  "blush",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🧐",
+   "lines": [
+    "2 lời đồn",
+    "về IELTS",
+    "bạn tin cái nào?"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "MYTH hay FACT? Đoán trước nhé",
+   "start": 0.0,
+   "pal": "lemon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "myth",
+   "n": "1/2",
+   "claim": "Viết càng dài thì điểm Writing càng cao.",
+   "answer": "MYTH",
+   "explain": [
+    "Task 1 cần tối thiểu 150 từ, Task 2 tối thiểu 250 từ – thiếu thì bị trừ điểm.",
+    "Viết dài mà lan man, sai nhiều thì điểm có thể còn thấp hơn.",
+    "Nên nhắm 260–290 từ cho Task 2 và chừa thời gian soát lỗi."
+   ],
+   "source": "ielts.org – Writing test format",
+   "start": 5.5,
+   "pal": "navy",
+   "btnAt": 2,
+   "thinkAt": 2.5,
+   "revealAt": 12.5,
+   "explainAt": [
+    14.0,
+    15.5,
+    17.0
+   ],
+   "sourceAt": 18.5,
+   "beats": 22.0,
+   "flash": [
+    12.5
+   ]
+  },
+  {
+   "type": "myth",
+   "n": "2/2",
+   "claim": "Phải nói giọng Anh hoặc giọng Mỹ mới được điểm Speaking cao.",
+   "answer": "MYTH",
+   "explain": [
+    "Pronunciation chấm độ rõ ràng, dễ hiểu – không chấm bạn theo giọng nào.",
+    "Quan trọng: phát âm đúng âm cuối, trọng âm, ngữ điệu tự nhiên.",
+    "Giữ giọng Việt nhưng nói rõ ràng vẫn đạt điểm cao được."
+   ],
+   "source": "ielts.org – Speaking band descriptors",
+   "start": 27.5,
+   "pal": "blush",
+   "btnAt": 2,
+   "thinkAt": 2.5,
+   "revealAt": 12.5,
+   "explainAt": [
+    14.0,
+    15.5,
+    17.0
+   ],
+   "sourceAt": 18.5,
+   "beats": 22.0,
+   "flash": [
+    12.5
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Đủ số từ + rõ ý > viết thật dài",
+    "Phát âm rõ, dễ hiểu > bắt chước giọng"
+   ],
+   "hl": [
+    "rõ ý",
+    "dễ hiểu"
+   ],
+   "start": 49.5,
+   "pal": "mint",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn từng tin lời đồn nào?",
+    "👇 Comment để thầy giải đáp tiếp nhé!"
+   ],
+   "start": 56.5,
+   "pal": "lemon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "2 lời đồn về IELTS mà rất nhiều bạn vẫn tin 🧐 Bạn đoán MYTH hay FACT trước khi xem đáp án nhé!\nCòn lời đồn nào bạn muốn thầy giải đáp? Comment bên dưới 👇",
+ "tags": "#HocIELTS #IELTSWriting #IELTSSpeaking",
+ "comment": "✅ Đáp án:\n1. “Viết càng dài điểm càng cao” → MYTH. Task 1 ≥ 150 từ, Task 2 ≥ 250 từ; quan trọng là đủ ý, rõ ràng, ít lỗi.\n2. “Phải nói giọng Anh/Mỹ” → MYTH. Pronunciation chấm độ dễ hiểu, không chấm theo giọng.\n🔥 Bạn muốn thầy làm Myth hay Fact về chủ đề gì tiếp theo?",
+ "totalBeats": 62.5,
+ "audio": "v2/v2-2026-12-10-myth-1.mp3"
+}

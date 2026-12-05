@@ -1,0 +1,161 @@
+{
+ "id": "v2-2026-12-12-wordfamily-1",
+ "date": "2026-12-12",
+ "slug": "word-family-compete",
+ "series": "wordfamily",
+ "level": "Mind Boost",
+ "title": "Một từ – bốn dạng: compete / competition / competitive / competitor",
+ "bpm": 124,
+ "style": "chip",
+ "key": "D",
+ "seed": 43,
+ "palettes": [
+  "neon",
+  "mint",
+  "sunset"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🧩",
+   "lines": [
+    "1 từ gốc",
+    "4 dạng từ",
+    "bạn dùng đúng hết?"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "Word form – lỗi mất điểm rất hay gặp",
+   "start": 0.0,
+   "pal": "neon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "family",
+   "n": "compete",
+   "root": "compete",
+   "rootVi": "cạnh tranh, thi đấu",
+   "forms": [
+    {
+     "pos": "Động từ",
+     "word": "compete",
+     "vi": "cạnh tranh",
+     "ex": "Small shops cannot compete with online retailers."
+    },
+    {
+     "pos": "Danh từ",
+     "word": "competition",
+     "vi": "sự cạnh tranh / cuộc thi",
+     "ex": "Competition for university places is fierce."
+    },
+    {
+     "pos": "Tính từ",
+     "word": "competitive",
+     "vi": "có tính cạnh tranh",
+     "ex": "The job market is highly competitive."
+    },
+    {
+     "pos": "Danh từ",
+     "word": "competitor",
+     "vi": "đối thủ",
+     "ex": "Our main competitor has lowered its prices."
+    }
+   ],
+   "start": 5.5,
+   "pal": "mint",
+   "formAt": [
+    1.5,
+    3.25,
+    5.0,
+    6.75
+   ],
+   "beats": 11.5
+  },
+  {
+   "type": "choice",
+   "n": "1/2",
+   "label": "CHỌN DẠNG ĐÚNG",
+   "q": "The tech industry is extremely ___.",
+   "options": [
+    "competition",
+    "competitive"
+   ],
+   "answer": 1,
+   "explain": "Sau “is extremely” cần TÍNH TỪ → competitive",
+   "ex": "Prices are very competitive this year.",
+   "exHl": [
+    "competitive"
+   ],
+   "start": 17.0,
+   "pal": "sunset",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 13.5,
+   "explainAt": 15.0,
+   "exAt": 17.0,
+   "beats": 20.5,
+   "flash": [
+    13.5
+   ]
+  },
+  {
+   "type": "choice",
+   "n": "2/2",
+   "label": "CHỌN DẠNG ĐÚNG",
+   "q": "Students face intense ___ for scholarships.",
+   "options": [
+    "competitive",
+    "competition"
+   ],
+   "answer": 1,
+   "explain": "Sau tính từ “intense” cần DANH TỪ → competition",
+   "ex": "There is fierce competition between the two brands.",
+   "exHl": [
+    "competition"
+   ],
+   "start": 37.5,
+   "pal": "mint",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 13.5,
+   "explainAt": 15.0,
+   "exAt": 17.0,
+   "beats": 20.5,
+   "flash": [
+    13.5
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại để ôn word form",
+    "👇 Comment 1 câu dùng “competitive” nhé!"
+   ],
+   "start": 58.0,
+   "pal": "neon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "1 từ gốc – 4 dạng từ 🧩 Dùng sai word form là lỗi mất điểm Grammar & Vocabulary rất hay gặp.\nXem xong làm luôn 2 câu chọn nhanh, rồi comment 1 câu dùng “competitive” để thầy xem nhé 👇",
+ "tags": "#IELTSWriting #TuVungIELTS",
+ "comment": "✅ Đáp án: 1. competitive (sau “is extremely” cần tính từ) • 2. competition (sau “intense” cần danh từ)\n📌 compete (v) • competition (n) • competitive (adj) • competitor (n)\n🔥 Thử thách: điền dạng đúng – “Our school won the national debate ___ last year.”",
+ "totalBeats": 64.0,
+ "audio": "v2/v2-2026-12-12-wordfamily-1.mp3"
+}

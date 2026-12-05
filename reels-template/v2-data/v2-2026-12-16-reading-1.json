@@ -1,0 +1,155 @@
+{
+ "id": "v2-2026-12-16-reading-1",
+ "date": "2026-12-16",
+ "slug": "reading-tfng-60s-1",
+ "series": "reading",
+ "level": "Mind Boost",
+ "title": "Giải nhanh Reading True/False/Not Given – 3 câu",
+ "bpm": 124,
+ "style": "dance",
+ "key": "E",
+ "seed": 47,
+ "palettes": [
+  "ocean",
+  "cream",
+  "mint",
+  "sky"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "📖",
+   "lines": [
+    "Reading",
+    "True / False / Not Given",
+    "giải cùng thầy"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "3 câu – bạn đúng mấy câu?",
+   "start": 0.0,
+   "pal": "ocean",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "evidence",
+   "n": "1/3",
+   "label": "READING • TFNG",
+   "mode": "passage",
+   "passage": "The town's first public library opened in 1902. Initially, it was funded entirely by local businesses, but by the 1950s the city council had taken over its running costs. Today, it attracts more visitors than any other building in the town.",
+   "question": "The library was originally paid for by the city council.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": 1,
+   "evidence": "funded entirely by local businesses",
+   "trap": "the city council",
+   "explain": "Ban đầu do doanh nghiệp địa phương tài trợ; hội đồng thành phố chỉ tiếp quản từ những năm 1950.",
+   "start": 5.5,
+   "pal": "cream",
+   "qAt": 3.5,
+   "optAt": [
+    4.25,
+    4.65,
+    5.05
+   ],
+   "thinkAt": 5.5,
+   "revealAt": 16.0,
+   "explainAt": 17.5,
+   "beats": 23.0,
+   "flash": [
+    16.0
+   ]
+  },
+  {
+   "type": "evidence",
+   "n": "2/3",
+   "label": "READING • TFNG",
+   "mode": "passage",
+   "passage": "The town's first public library opened in 1902. Initially, it was funded entirely by local businesses, but by the 1950s the city council had taken over its running costs. Today, it attracts more visitors than any other building in the town.",
+   "question": "The library is now the most visited building in the town.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": 0,
+   "evidence": "attracts more visitors than any other building",
+   "explain": "Paraphrase: most visited = attracts more visitors than any other building.",
+   "start": 28.5,
+   "pal": "mint",
+   "qAt": 3.5,
+   "optAt": [
+    4.25,
+    4.65,
+    5.05
+   ],
+   "thinkAt": 5.5,
+   "revealAt": 16.0,
+   "explainAt": 17.5,
+   "beats": 23.0,
+   "flash": [
+    16.0
+   ]
+  },
+  {
+   "type": "evidence",
+   "n": "3/3",
+   "label": "READING • TFNG",
+   "mode": "passage",
+   "passage": "The town's first public library opened in 1902. Initially, it was funded entirely by local businesses, but by the 1950s the city council had taken over its running costs. Today, it attracts more visitors than any other building in the town.",
+   "question": "The library building was renovated in the 1950s.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": 2,
+   "evidence": "running costs",
+   "explain": "Bài chỉ nói chi phí vận hành, không hề nhắc tới việc sửa chữa → NOT GIVEN.",
+   "start": 51.5,
+   "pal": "sky",
+   "qAt": 3.5,
+   "optAt": [
+    4.25,
+    4.65,
+    5.05
+   ],
+   "thinkAt": 5.5,
+   "revealAt": 16.0,
+   "explainAt": 17.5,
+   "beats": 23.0,
+   "flash": [
+    16.0
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đúng mấy câu?",
+    "👇 Comment 1/3, 2/3 hay 3/3 nhé!"
+   ],
+   "start": 74.5,
+   "pal": "ocean",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Cùng thầy giải nhanh 3 câu True / False / Not Given 📖 Nhìn cách tìm “bằng chứng” trong bài và cách tránh bẫy thông tin cũ.\nBạn đúng mấy câu? Comment 1/3, 2/3 hay 3/3 nhé 👇",
+ "tags": "#IELTSReading #HocIELTS",
+ "comment": "✅ Đáp án: 1. FALSE • 2. TRUE • 3. NOT GIVEN\n💡 FALSE = bài nói NGƯỢC lại; NOT GIVEN = bài KHÔNG nhắc tới. Đừng chọn FALSE chỉ vì bạn không thấy thông tin!\n🔥 Muốn thầy làm tiếp dạng nào: Yes/No/Not Given hay Matching Headings?",
+ "totalBeats": 80.5,
+ "audio": "v2/v2-2026-12-16-reading-1.mp3"
+}

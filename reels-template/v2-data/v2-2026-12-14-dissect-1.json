@@ -1,0 +1,164 @@
+{
+ "id": "v2-2026-12-14-dissect-1",
+ "date": "2026-12-14",
+ "slug": "mo-xe-cau-band8-1",
+ "series": "dissect",
+ "level": "Mind Master",
+ "title": "Mổ xẻ câu Band 8 – Admittedly…; however… / Unless…",
+ "bpm": 108,
+ "style": "pop",
+ "key": "Bb",
+ "seed": 45,
+ "palettes": [
+  "chalk",
+  "cream",
+  "navy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🔍",
+   "lines": [
+    "Câu Band 8",
+    "có gì đặc biệt?",
+    "mổ xẻ từng cụm"
+   ],
+   "hl": [
+    0
+   ],
+   "sub": "Writing Task 2 – xem kỹ từng chi tiết",
+   "start": 0.0,
+   "pal": "chalk",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "dissect",
+   "n": "1/2",
+   "label": "CÂU 1 – NHƯỢNG BỘ",
+   "sentence": "Admittedly, remote work offers flexibility; however, it can blur the boundary between professional and personal life.",
+   "chunks": [
+    {
+     "t": "Admittedly,",
+     "label": "Nhượng bộ",
+     "vi": "Thừa nhận ý đối lập trước → lập luận cân bằng"
+    },
+    {
+     "t": "offers flexibility",
+     "label": "Collocation",
+     "vi": "offer flexibility = mang lại sự linh hoạt"
+    },
+    {
+     "t": "; however,",
+     "label": "Dấu câu",
+     "vi": "Chấm phẩy + however + phẩy: nối 2 mệnh đề đúng chuẩn"
+    },
+    {
+     "t": "blur the boundary between",
+     "label": "Cụm C1",
+     "vi": "làm mờ ranh giới giữa A và B"
+    }
+   ],
+   "start": 5.5,
+   "pal": "cream",
+   "chunkAt": [
+    2.5,
+    5.5,
+    8.5,
+    11.5
+   ],
+   "allAt": 14.5,
+   "beats": 18.0,
+   "flash": [
+    14.5
+   ]
+  },
+  {
+   "type": "dissect",
+   "n": "2/2",
+   "label": "CÂU 2 – ĐIỀU KIỆN",
+   "sentence": "Unless stricter regulations are introduced, plastic waste will continue to accumulate in our oceans.",
+   "chunks": [
+    {
+     "t": "Unless",
+     "label": "Liên từ",
+     "vi": "= if … not: trừ khi"
+    },
+    {
+     "t": "stricter regulations are introduced",
+     "label": "Bị động + so sánh hơn",
+     "vi": "quy định chặt chẽ hơn được ban hành"
+    },
+    {
+     "t": "continue to accumulate",
+     "label": "Động từ học thuật",
+     "vi": "tiếp tục tích tụ"
+    }
+   ],
+   "start": 23.5,
+   "pal": "navy",
+   "chunkAt": [
+    2.5,
+    5.5,
+    8.5
+   ],
+   "allAt": 11.5,
+   "beats": 15.0,
+   "flash": [
+    11.5
+   ]
+  },
+  {
+   "type": "recap",
+   "title": "5 điểm ăn tiền",
+   "items": [
+    "Admittedly, … ; however, …",
+    "offer flexibility",
+    "blur the boundary between A and B",
+    "Unless + mệnh đề",
+    "continue to accumulate"
+   ],
+   "hl": [
+    "Admittedly",
+    "offer flexibility",
+    "blur the boundary",
+    "Unless",
+    "continue to accumulate"
+   ],
+   "start": 38.5,
+   "pal": "navy",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5,
+    5.5
+   ],
+   "beats": 10.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại cho Writing Task 2",
+    "👇 Thử viết 1 câu với “Admittedly” nhé!"
+   ],
+   "start": 48.5,
+   "pal": "chalk",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Câu Band 8 khác câu Band 6 ở đâu? 🔍 Thầy mổ xẻ từng cụm trong 2 câu Writing Task 2: nhượng bộ, dấu câu, collocation và cấu trúc điều kiện.\nLưu lại và thử viết 1 câu với “Admittedly…; however…” trong phần bình luận nhé 👇",
+ "tags": "#IELTSWriting #WritingTask2",
+ "comment": "✍️ 2 câu mẫu:\n1. Admittedly, remote work offers flexibility; however, it can blur the boundary between professional and personal life.\n2. Unless stricter regulations are introduced, plastic waste will continue to accumulate in our oceans.\n🔥 Thử thách: viết 1 câu về mạng xã hội bắt đầu bằng “Admittedly,” – thầy sẽ góp ý!",
+ "totalBeats": 54.5,
+ "audio": "v2/v2-2026-12-14-dissect-1.mp3"
+}

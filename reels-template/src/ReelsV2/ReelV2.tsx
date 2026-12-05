@@ -216,16 +216,38 @@ const ChartLayer: React.FC<{ c: Scene; bpm: number; scenes: Scene[]; beat: numbe
     }}>
       <svg width={W} height={H}>
         <text x={pl - 50} y={54} fontFamily="Be Vietnam Pro" fontWeight={800} fontSize={34} fill="#0B2550">{c.title}</text>
-        {[0, 25, 50, 75, 100].filter((v) => v <= c.yMax).map((v) => (
+        {(c.ticks ?? [0, 25, 50, 75, 100]).filter((v: number) => v <= c.yMax).map((v: number) => (
           <g key={v}>
             <line x1={pl} x2={W - pr} y1={ys(v)} y2={ys(v)} stroke="#E3EAF5" strokeWidth={2} />
             <text x={pl - 16} y={ys(v) + 10} textAnchor="end" fontFamily="Be Vietnam Pro" fontSize={28} fill="#5A6E8C">{v}</text>
           </g>
         ))}
         {c.x.map((x: string, i: number) => (
-          <text key={x} x={xs(i)} y={H - pb + 46} textAnchor="middle" fontFamily="Be Vietnam Pro" fontWeight={600} fontSize={30} fill="#5A6E8C">{x}</text>
+          <text key={x} x={c.kind === "bar" ? pl + (iw / c.x.length) * (i + 0.5) : xs(i)} y={H - pb + 46} textAnchor="middle" fontFamily="Be Vietnam Pro" fontWeight={600} fontSize={30} fill="#5A6E8C">{x}</text>
         ))}
-        {c.series.map((s: any, si: number) => {
+        {c.kind === "bar" && c.series.map((s: any, si: number) => {
+          const foc: number[] = focus === "all" ? [] : Array.isArray(focus) ? focus : [focus];
+          const ns = c.series.length;
+          const gw = iw / c.x.length;
+          const bw = (gw * 0.7) / ns;
+          const dim = foc.length > 0 && !foc.includes(si);
+          return (
+            <g key={si} opacity={dim ? 0.2 : 1}>
+              {s.values.map((v: number, i: number) => {
+                const grow = interpolate(drawP, [i / (c.x.length + 1), (i + 2) / (c.x.length + 1)], [0, 1], clamp);
+                const h = (ih * v * grow) / c.yMax;
+                const x = pl + gw * i + gw * 0.15 + bw * si;
+                return (
+                  <g key={i}>
+                    <rect x={x} y={pt + ih - h} width={bw - 6} height={h} rx={8} fill={s.color} />
+                    {foc.includes(si) && grow > 0.99 && <text x={x + (bw - 6) / 2} y={pt + ih - h - 12} textAnchor="middle" fontFamily="Be Vietnam Pro" fontWeight={800} fontSize={26} fill={s.color}>{v}</text>}
+                  </g>
+                );
+              })}
+            </g>
+          );
+        })}
+        {c.kind !== "bar" && c.series.map((s: any, si: number) => {
           const pts = s.values.map((v: number, i: number) => `${xs(i)},${ys(v)}`).join(" ");
           let len = 0;
           for (let i = 1; i < s.values.length; i++) len += Math.hypot(xs(i) - xs(i - 1), ys(s.values[i]) - ys(s.values[i - 1]));

@@ -1,0 +1,178 @@
+{
+ "id": "v2-2026-12-19-listening-1",
+ "date": "2026-12-19",
+ "slug": "listening-bay-1",
+ "series": "listening",
+ "level": "Mind Master",
+ "title": "Bẫy Listening: thông tin bị đổi & số bị tính lại",
+ "bpm": 116,
+ "style": "pop",
+ "key": "D",
+ "seed": 50,
+ "palettes": [
+  "navy",
+  "cream",
+  "lemon",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "emoji": "🎧",
+   "lines": [
+    "Nghe thấy rồi",
+    "mà vẫn sai?",
+    "2 bẫy Listening kinh điển"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "Đọc lời thoại – đoán đáp án",
+   "start": 0.0,
+   "pal": "navy",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "evidence",
+   "n": "1/2",
+   "label": "LISTENING • BẪY ĐỔI Ý",
+   "mode": "transcript",
+   "lines": [
+    {
+     "who": "A",
+     "name": "Receptionist",
+     "text": "The workshop was originally on Tuesday the 14th."
+    },
+    {
+     "who": "B",
+     "name": "Student",
+     "text": "So it's still on Tuesday?"
+    },
+    {
+     "who": "A",
+     "name": "Receptionist",
+     "text": "No, we've had to move it to Friday the 17th because the room is being repainted."
+    }
+   ],
+   "question": "When is the workshop?",
+   "options": [
+    "Tue 14th",
+    "Fri 17th"
+   ],
+   "answer": 1,
+   "evidence": "move it to Friday the 17th",
+   "trap": "Tuesday the 14th",
+   "explain": "“originally” + “No, we've had to move it” → thông tin cũ bị thay đổi.",
+   "start": 5.5,
+   "pal": "cream",
+   "lineAt": [
+    0.5,
+    1.75,
+    3.0
+   ],
+   "qAt": 4.75,
+   "optAt": [
+    5.5,
+    5.9
+   ],
+   "thinkAt": 6.75,
+   "revealAt": 16.25,
+   "explainAt": 17.75,
+   "beats": 23.25,
+   "flash": [
+    16.25
+   ]
+  },
+  {
+   "type": "evidence",
+   "n": "2/2",
+   "label": "LISTENING • BẪY SỐ",
+   "mode": "transcript",
+   "lines": [
+    {
+     "who": "A",
+     "name": "Receptionist",
+     "text": "The course fee is £40, but students get a 25% discount."
+    },
+    {
+     "who": "B",
+     "name": "Student",
+     "text": "Great, I've got my student card with me."
+    }
+   ],
+   "question": "How much will the student pay?",
+   "options": [
+    "£40",
+    "£30",
+    "£25"
+   ],
+   "answer": 1,
+   "evidence": "students get a 25% discount",
+   "trap": "£40",
+   "explain": "£40 là giá gốc; giảm 25% (= £10) → sinh viên trả £30.",
+   "start": 28.75,
+   "pal": "lemon",
+   "lineAt": [
+    0.5,
+    1.75
+   ],
+   "qAt": 3.5,
+   "optAt": [
+    4.25,
+    4.65,
+    5.05
+   ],
+   "thinkAt": 5.5,
+   "revealAt": 15.0,
+   "explainAt": 16.5,
+   "beats": 22.0,
+   "flash": [
+    15.0
+   ]
+  },
+  {
+   "type": "recap",
+   "title": "Nhớ 2 bẫy này",
+   "items": [
+    "Bẫy đổi ý: originally, actually, No, …",
+    "Bẫy số: discount, half, double → tính lại"
+   ],
+   "hl": [
+    "originally, actually, No",
+    "discount, half, double"
+   ],
+   "start": 50.75,
+   "pal": "mint",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn có bị “lừa” không?",
+    "👇 Comment đáp án 2 câu nhé!"
+   ],
+   "start": 57.75,
+   "pal": "navy",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Nghe thấy đáp án rồi mà vẫn sai? 🎧 Đó là 2 bẫy Listening kinh điển: thông tin bị đổi và con số bị tính lại.\nĐọc lời thoại, đoán trước rồi comment đáp án nhé 👇",
+ "tags": "#IELTSListening #HocIELTS",
+ "comment": "✅ Đáp án: 1. Friday 17th • 2. £30\n💡 Khi nghe originally / actually / No, … → chờ thông tin MỚI. Khi nghe discount / half / double → con số sẽ bị tính lại.\n🔥 Bạn từng mắc bẫy nào khác trong Listening? Kể thầy nghe nhé!",
+ "totalBeats": 63.75,
+ "audio": "v2/v2-2026-12-19-listening-1.mp3"
+}
