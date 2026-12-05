@@ -51,7 +51,7 @@
    "termAt": 0.75,
    "viAt": 2,
    "exAt": 3.5,
-   "beats": 9,
+   "beats": 10,
    "flash": [
     0.75
    ]
@@ -65,12 +65,12 @@
    "vi": "sum họp gia đình",
    "ex": "Tet is a time for family reunions.",
    "exHl": "family reunions",
-   "start": 14.5,
+   "start": 15.5,
    "pal": "tet",
    "termAt": 0.75,
    "viAt": 2,
    "exAt": 3.5,
-   "beats": 9,
+   "beats": 10,
    "flash": [
     0.75
    ]
@@ -83,12 +83,12 @@
    "term": "give the house a thorough clean",
    "vi": "dọn dẹp nhà cửa kỹ lưỡng",
    "ex": "We always give the house a thorough clean before Tet.",
-   "start": 23.5,
+   "start": 25.5,
    "pal": "sunset",
    "termAt": 0.75,
    "viAt": 2,
    "exAt": 3.5,
-   "beats": 9,
+   "beats": 10,
    "flash": [
     0.75
    ]
@@ -102,12 +102,12 @@
    "vi": "hoa đào",
    "ex": "Peach blossoms are a symbol of Tet in the north.",
    "exHl": "Peach blossoms",
-   "start": 32.5,
+   "start": 35.5,
    "pal": "cream",
    "termAt": 0.75,
    "viAt": 2,
    "exAt": 3.5,
-   "beats": 9,
+   "beats": 10,
    "flash": [
     0.75
    ]
@@ -127,7 +127,7 @@
     "a thorough clean",
     "blossoms"
    ],
-   "start": 41.5,
+   "start": 45.5,
    "pal": "sunset",
    "itemAt": [
     1.5,
@@ -143,7 +143,7 @@
     "Tết của bạn thế nào? 🧧",
     "👇 Comment bằng tiếng Anh nhé!"
    ],
-   "start": 50.5,
+   "start": 54.5,
    "pal": "tet",
    "beats": 6,
    "lineAt": [
@@ -155,6 +155,6 @@
  "caption": "Tết sắp về rồi! 🧧 4 cụm giúp bạn kể về Tết bằng tiếng Anh tự nhiên hơn trong Speaking Part 1.\nTết nhà bạn thường làm gì? Comment bằng tiếng Anh nhé 👇",
  "tags": "#IELTSSpeaking #Tet",
  "comment": "🧧 4 cụm:\n• lucky money (in red envelopes) – tiền lì xì\n• a family reunion – sum họp gia đình\n• give the house a thorough clean – dọn dẹp kỹ lưỡng\n• peach blossoms / apricot blossoms – hoa đào / hoa mai\n🔥 Thử thách: “What do you usually do during Tet?” – trả lời 2 câu!",
- "totalBeats": 56.5,
+ "totalBeats": 60.5,
  "audio": "v2/v2-2027-01-27-tet-vocab.mp3"
 }

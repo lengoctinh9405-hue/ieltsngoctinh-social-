@@ -78,22 +78,30 @@
      "bad": "There are many opinions about this.",
      "good": "People disagree about whether remote work boosts productivity.",
      "vi": "nêu cụ thể hai quan điểm"
+    },
+    {
+     "bad": "In this modern world, …",
+     "good": "Online shopping has transformed the way people buy goods.",
+     "vi": "nêu chủ đề cụ thể ngay câu đầu"
     }
    ],
    "start": 15.5,
    "pal": "neon",
    "rowAt": [
-    1,
-    4
+    1.0,
+    4.5,
+    8.0
    ],
    "goodAt": [
-    2,
-    5
+    2.0,
+    5.5,
+    9.0
    ],
-   "beats": 9,
+   "beats": 13.5,
    "flash": [
-    2,
-    5
+    2.0,
+    5.5,
+    9.0
    ]
   },
   {
@@ -108,7 +116,7 @@
    "answer": 1,
    "think": 4.5,
    "explain": "Mở bài tốt = vào thẳng chủ đề, cụ thể, không dùng câu sáo rỗng",
-   "start": 24.5,
+   "start": 29.0,
    "pal": "mint",
    "optAt": [
     1.5,
@@ -123,12 +131,34 @@
    ]
   },
   {
+   "type": "recap",
+   "title": "Tóm tắt nhanh",
+   "items": [
+    "Every coin has two sides. → Remote work offers clear benefits, but it also has drawbacks.",
+    "There are many opinions about this. → People disagree about whether remote work boosts productivity.",
+    "In this modern world, … → Online shopping has transformed the way people buy goods."
+   ],
+   "hl": [
+    "Remote work offers clear benefits, but it also has drawbacks.",
+    "People disagree about whether remote work boosts productivity.",
+    "Online shopping has transformed the way people buy goods."
+   ],
+   "start": 47.0,
+   "pal": "mint",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5
+   ],
+   "beats": 8.0
+  },
+  {
    "type": "cta",
    "lines": [
     "Bỏ câu học thuộc nhé!",
     "👇 Comment câu mở bài của bạn"
    ],
-   "start": 42.5,
+   "start": 55.0,
    "pal": "grape",
    "beats": 6,
    "lineAt": [
@@ -140,6 +170,6 @@
  "caption": "POV: mở bài Writing Task 2 bằng câu học thuộc lòng 😴 Những câu này không sai ngữ pháp, nhưng chung chung và không cho thấy bạn hiểu đề.\nComment câu mở bài của bạn cho đề “rác thải nhựa” để thầy góp ý nhé 👇",
  "tags": "#IELTSWriting #WritingTask2",
  "comment": "✅ Câu mở bài tốt: vào thẳng chủ đề, cụ thể, paraphrase đề.\n• Every coin has two sides → Remote work offers clear benefits, but it also has drawbacks.\n• There are many opinions → People disagree about whether remote work boosts productivity.\nĐáp án câu hỏi: B\n📚 Comment “THESIS” để nhận tài liệu PDF mở bài Task 2 nhé!",
- "totalBeats": 48.5,
+ "totalBeats": 61.0,
  "audio": "v2/v2-2027-01-22-pov-4.mp3"
 }

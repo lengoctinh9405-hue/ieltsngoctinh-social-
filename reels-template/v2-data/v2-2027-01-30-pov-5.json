@@ -88,20 +88,20 @@
    "start": 15.5,
    "pal": "tet",
    "rowAt": [
-    1,
-    4,
-    7
+    1.0,
+    4.5,
+    8.0
    ],
    "goodAt": [
-    2,
-    5,
-    8
+    2.0,
+    5.5,
+    9.0
    ],
-   "beats": 12,
+   "beats": 13.5,
    "flash": [
-    2,
-    5,
-    8
+    2.0,
+    5.5,
+    9.0
    ]
   },
   {
@@ -119,7 +119,7 @@
    "exHl": [
     "weigh your options"
    ],
-   "start": 27.5,
+   "start": 29.0,
    "pal": "blush",
    "optAt": [
     1.5,
@@ -135,12 +135,34 @@
    ]
   },
   {
+   "type": "recap",
+   "title": "Tóm tắt nhanh",
+   "items": [
+    "Chưa thi ạ… → I'm still preparing, but it's going well!",
+    "Chưa biết ạ… → I haven't decided yet – I'm weighing my options.",
+    "Dạ… 😶 → I'd rather not say, but thanks for asking!"
+   ],
+   "hl": [
+    "I'm still preparing, but it's going well!",
+    "I haven't decided yet – I'm weighing my options.",
+    "I'd rather not say, but thanks for asking!"
+   ],
+   "start": 48.0,
+   "pal": "blush",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5
+   ],
+   "beats": 8.0
+  },
+  {
    "type": "cta",
    "lines": [
     "Năm mới thật vui nhé! 🧧",
     "👇 Tag người hay hỏi bạn câu này!"
    ],
-   "start": 46.5,
+   "start": 56.0,
    "pal": "tet",
    "beats": 6,
    "lineAt": [
@@ -152,6 +174,6 @@
  "caption": "POV: Tết về quê và họ hàng hỏi “thi IELTS được mấy chấm rồi?” 🧧😅 Trả lời khéo bằng tiếng Anh cho “ngầu” nào!\nTag người hay hỏi bạn câu này vào đây 👇",
  "tags": "#IELTSSpeaking #Tet",
  "comment": "😎 Trả lời khéo:\n• I'm still preparing, but it's going well!\n• I haven't decided yet – I'm weighing my options.\n• I'd rather not say, but thanks for asking!\nĐáp án câu hỏi: weighing\n🔥 Bạn sẽ trả lời câu “Có người yêu chưa?” bằng tiếng Anh thế nào? 😄",
- "totalBeats": 52.5,
+ "totalBeats": 62.0,
  "audio": "v2/v2-2027-01-30-pov-5.mp3"
 }

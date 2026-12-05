@@ -45,6 +45,11 @@
    "sentence": "Governments should invest more in public transport, as this would reduce both traffic congestion and air pollution.",
    "chunks": [
     {
+     "t": "Governments should",
+     "label": "Đề xuất giải pháp",
+     "vi": "should + V: nêu khuyến nghị rõ ràng"
+    },
+    {
      "t": "invest more in",
      "label": "Collocation",
      "vi": "đầu tư nhiều hơn vào"
@@ -64,13 +69,14 @@
    "pal": "chalk",
    "chunkAt": [
     2.5,
-    5.5,
-    8.5
+    6.5,
+    10.5,
+    14.5
    ],
-   "allAt": 11.5,
-   "beats": 15.0,
+   "allAt": 18.5,
+   "beats": 22.0,
    "flash": [
-    11.5
+    18.5
    ]
   },
   {
@@ -91,16 +97,16 @@
     }
    ],
    "final": "= Than đá vẫn là nguồn điện chính suốt giai đoạn ✨",
-   "start": 20.5,
+   "start": 27.5,
    "pal": "cream",
    "chunkAt": [
     2.5,
-    5.5
+    6.5
    ],
-   "allAt": 8.5,
-   "beats": 12.0,
+   "allAt": 10.5,
+   "beats": 14.0,
    "flash": [
-    8.5
+    10.5
    ]
   },
   {
@@ -120,7 +126,7 @@
     "dominant source",
     "throughout the period"
    ],
-   "start": 32.5,
+   "start": 41.5,
    "pal": "navy",
    "itemAt": [
     1.5,
@@ -137,7 +143,7 @@
     "Lưu lại cho Writing",
     "👇 Comment 1 câu với “both A and B”"
    ],
-   "start": 42.5,
+   "start": 51.5,
    "pal": "sky",
    "beats": 6,
    "lineAt": [
@@ -149,6 +155,6 @@
  "caption": "2 câu Band 7 dễ học, dễ dùng 🔍 1 câu Task 2 đưa giải pháp + lý do, 1 câu Task 1 mô tả sự ổn định.\nComment 1 câu với “both A and B” để thầy xem nhé 👇",
  "tags": "#IELTSWriting #HocIELTS",
  "comment": "✍️ 2 câu mẫu:\n1. Governments should invest more in public transport, as this would reduce both traffic congestion and air pollution.\n2. Coal remained the dominant source of electricity throughout the period.\n🔥 Thử thách: viết 1 câu về giáo dục với “invest more in…, as this would…”!",
- "totalBeats": 48.5,
+ "totalBeats": 57.5,
  "audio": "v2/v2-2027-01-31-dissect-4.mp3"
 }

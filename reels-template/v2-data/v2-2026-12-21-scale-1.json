@@ -74,13 +74,13 @@
    "pal": "cream",
    "wordAt": [
     1.5,
-    3.0,
-    4.5,
-    6.0,
-    7.5
+    3.25,
+    5.0,
+    6.75,
+    8.5
    ],
-   "noteAt": 9.5,
-   "beats": 14.5
+   "noteAt": 10.75,
+   "beats": 15.75
   },
   {
    "type": "scale",
@@ -110,16 +110,16 @@
    "noteHl": [
     "I'm not a big fan of"
    ],
-   "start": 20.0,
+   "start": 21.25,
    "pal": "ocean",
    "wordAt": [
     1.5,
-    3.0,
-    4.5,
-    6.0
+    3.25,
+    5.0,
+    6.75
    ],
-   "noteAt": 8.0,
-   "beats": 13.0
+   "noteAt": 9.0,
+   "beats": 14.0
   },
   {
    "type": "choice",
@@ -136,7 +136,7 @@
    "exHl": [
     "can't stand"
    ],
-   "start": 33.0,
+   "start": 35.25,
    "pal": "mint",
    "optAt": [
     1.5,
@@ -157,7 +157,7 @@
     "Bạn “really into” điều gì?",
     "👇 Comment 1 câu nhé!"
    ],
-   "start": 51.5,
+   "start": 53.75,
    "pal": "blush",
    "beats": 6,
    "lineAt": [
@@ -169,6 +169,6 @@
  "caption": "Cả bài Speaking chỉ có “I like…” và “I don't like…”? ❤️ Thang mức độ này giúp bạn nói chính xác mình thích – ghét đến đâu.\nComment 1 câu với “I'm really into…” để thầy xem nhé 👇",
  "tags": "#IELTSSpeaking #TuVungIELTS",
  "comment": "✅ Thích: quite like → enjoy → love → be really into → be passionate about\n❌ Không thích: not a big fan of → dislike → can't stand → loathe\nĐáp án câu hỏi: can't stand\n🔥 Thử thách: “What kind of music are you into?” – trả lời bằng 2 câu!",
- "totalBeats": 57.5,
+ "totalBeats": 59.75,
  "audio": "v2/v2-2026-12-21-scale-1.mp3"
 }

@@ -274,3 +274,7 @@ REELS = [
         "comment": "✅ Đáp án:\n🌙🦉 night owl – cú đêm\n🐦🐦🪨 kill two birds with one stone – một công đôi việc\n💸🌳 money doesn't grow on trees – tiền đâu phải lá mít\n🔥 Thử thách: bạn là “night owl” hay “early bird”? Trả lời bằng 1 câu tiếng Anh!",
     },
 ]
+
+
+from post import add_recaps
+add_recaps(REELS, series=("pov",))

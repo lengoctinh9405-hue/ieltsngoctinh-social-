@@ -51,7 +51,7 @@
    "termAt": 0.75,
    "viAt": 2,
    "exAt": 3.5,
-   "beats": 9,
+   "beats": 10,
    "flash": [
     0.75
    ]
@@ -64,12 +64,12 @@
    "term": "exchange gifts",
    "vi": "trao đổi quà",
    "ex": "My friends and I usually exchange gifts on Christmas Eve.",
-   "start": 14.5,
+   "start": 15.5,
    "pal": "xmas",
    "termAt": 0.75,
    "viAt": 2,
    "exAt": 3.5,
-   "beats": 9,
+   "beats": 10,
    "flash": [
     0.75
    ]
@@ -82,12 +82,12 @@
    "term": "lit up with fairy lights",
    "vi": "rực rỡ dây đèn trang trí",
    "ex": "Every street is lit up with fairy lights.",
-   "start": 23.5,
+   "start": 25.5,
    "pal": "blush",
    "termAt": 0.75,
    "viAt": 2,
    "exAt": 3.5,
-   "beats": 9,
+   "beats": 10,
    "flash": [
     0.75
    ]
@@ -100,12 +100,12 @@
    "term": "commercialised",
    "vi": "bị thương mại hoá",
    "ex": "Some people feel Christmas has become too commercialised.",
-   "start": 32.5,
+   "start": 35.5,
    "pal": "cream",
    "termAt": 0.75,
    "viAt": 2,
    "exAt": 3.5,
-   "beats": 9,
+   "beats": 10,
    "flash": [
     0.75
    ]
@@ -125,7 +125,7 @@
     "lit up with fairy lights",
     "commercialised"
    ],
-   "start": 41.5,
+   "start": 45.5,
    "pal": "blush",
    "itemAt": [
     1.5,
@@ -141,7 +141,7 @@
     "Merry Christmas! 🎅",
     "👇 Comment: bạn đón Giáng sinh thế nào?"
    ],
-   "start": 50.5,
+   "start": 54.5,
    "pal": "xmas",
    "beats": 6,
    "lineAt": [
@@ -153,6 +153,6 @@
  "caption": "Merry Christmas! 🎄 4 cụm giúp bạn nói về Giáng sinh và lễ hội tự nhiên hơn trong Speaking Part 1 & 3.\nBạn đón Giáng sinh thế nào? Comment bằng tiếng Anh để thầy góp ý nhé 👇",
  "tags": "#IELTSSpeaking #Christmas",
  "comment": "🎄 4 cụm:\n• festive atmosphere – không khí lễ hội\n• exchange gifts – trao đổi quà\n• be lit up with fairy lights – rực rỡ dây đèn trang trí\n• commercialised – bị thương mại hoá (Part 3)\n🔥 Thử thách: “Do you think festivals have become too commercialised?” – trả lời 2 câu!",
- "totalBeats": 56.5,
+ "totalBeats": 60.5,
  "audio": "v2/v2-2026-12-24-xmas-vocab.mp3"
 }

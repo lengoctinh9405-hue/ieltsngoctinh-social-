@@ -92,23 +92,23 @@
    "start": 17.5,
    "pal": "sky",
    "rowAt": [
-    1,
-    4,
-    7,
-    10
+    1.0,
+    4.5,
+    8.0,
+    11.5
    ],
    "goodAt": [
-    2,
-    5,
-    8,
-    11
+    2.0,
+    5.5,
+    9.0,
+    12.5
    ],
-   "beats": 15,
+   "beats": 17.0,
    "flash": [
-    2,
-    5,
-    8,
-    11
+    2.0,
+    5.5,
+    9.0,
+    12.5
    ]
   },
   {
@@ -123,7 +123,7 @@
    "answer": 1,
    "think": 4.5,
    "explain": "Văn học thuật thận trọng: research suggests / indicates that…",
-   "start": 32.5,
+   "start": 34.5,
    "pal": "cream",
    "optAt": [
     1.5,
@@ -138,12 +138,37 @@
    ]
   },
   {
+   "type": "recap",
+   "title": "Tóm tắt nhanh",
+   "items": [
+    "always → tend to",
+    "prove → suggest",
+    "everyone → many people",
+    "is bad for → can be harmful to"
+   ],
+   "hl": [
+    "tend to",
+    "suggest",
+    "many people",
+    "can be harmful to"
+   ],
+   "start": 52.0,
+   "pal": "cream",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
    "type": "cta",
    "lines": [
     "Còn 1 ngày cuối!",
     "👇 Comment câu viết lại của bạn"
    ],
-   "start": 50.0,
+   "start": 61.0,
    "pal": "neon",
    "beats": 6,
    "lineAt": [
@@ -155,6 +180,6 @@
  "caption": "🔥 THỬ THÁCH 5 NGÀY CUỐI NĂM – NGÀY 4 (khó nhất!)\nNhiệm vụ: viết lại câu “Social media is bad for teenagers.” sao cho học thuật và thận trọng hơn. Đây là kỹ năng hedging của bài Band 7+.\nComment câu của bạn nhé 👇",
  "tags": "#IELTSWriting #ThuThach5Ngay",
  "comment": "✅ Hedging:\n• always → tend to\n• prove → suggest\n• everyone → many people\n• is bad for → can be harmful to\nĐáp án câu hỏi: suggests\n✍️ Đến lượt bạn: viết lại “Fast food makes people fat.” theo cách thận trọng hơn!",
- "totalBeats": 56.0,
+ "totalBeats": 67.0,
  "audio": "v2/v2-2026-12-29-challenge-4.mp3"
 }

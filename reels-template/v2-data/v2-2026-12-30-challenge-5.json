@@ -73,22 +73,29 @@
     {
      "bad": "I want to improve my English.",
      "good": "I'm going to learn ten new collocations a week."
+    },
+    {
+     "bad": "I'll speak English more.",
+     "good": "I'm going to join an English-speaking club this month."
     }
    ],
    "start": 17.5,
    "pal": "grape",
    "rowAt": [
-    1,
-    4
+    1.0,
+    4.5,
+    8.0
    ],
    "goodAt": [
-    2,
-    5
+    2.0,
+    5.5,
+    9.0
    ],
-   "beats": 9,
+   "beats": 13.5,
    "flash": [
-    2,
-    5
+    2.0,
+    5.5,
+    9.0
    ]
   },
   {
@@ -102,7 +109,7 @@
    "answer": 0,
    "think": 4,
    "explain": "be going to + V nguyên mẫu: kế hoạch đã định → I am going to",
-   "start": 26.5,
+   "start": 31.0,
    "pal": "mint",
    "optAt": [
     1.5,
@@ -117,12 +124,34 @@
    ]
   },
   {
+   "type": "recap",
+   "title": "Tóm tắt nhanh",
+   "items": [
+    "I will study hard. → I'm going to do one Reading test every weekend.",
+    "I want to improve my English. → I'm going to learn ten new collocations a week.",
+    "I'll speak English more. → I'm going to join an English-speaking club this month."
+   ],
+   "hl": [
+    "I'm going to do one Reading test every weekend.",
+    "I'm going to learn ten new collocations a week.",
+    "I'm going to join an English-speaking club this month."
+   ],
+   "start": 48.5,
+   "pal": "mint",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5
+   ],
+   "beats": 8.0
+  },
+  {
    "type": "cta",
    "lines": [
     "Hoàn thành thử thách! 🎉",
     "👇 Comment mục tiêu 2027 của bạn"
    ],
-   "start": 44.0,
+   "start": 56.5,
    "pal": "lemon",
    "beats": 6,
    "lineAt": [
@@ -134,6 +163,6 @@
  "caption": "🎉 THỬ THÁCH 5 NGÀY CUỐI NĂM – NGÀY 5\nNhiệm vụ cuối: viết 1 mục tiêu học IELTS cho năm 2027 bằng “I'm going to…”. Càng cụ thể càng dễ làm được!\nComment mục tiêu của bạn – thầy và các bạn cùng giữ lời nhé 👇",
  "tags": "#IELTS2027 #ThuThach5Ngay",
  "comment": "✅ Mục tiêu cụ thể:\n• I'm going to do one Reading test every weekend.\n• I'm going to learn ten new collocations a week.\nĐáp án câu hỏi: am going to\n🎯 Comment mục tiêu 2027 của bạn bằng tiếng Anh!",
- "totalBeats": 50.0,
+ "totalBeats": 62.5,
  "audio": "v2/v2-2026-12-30-challenge-5.mp3"
 }

@@ -51,7 +51,7 @@
    "termAt": 0.75,
    "viAt": 2,
    "exAt": 3.5,
-   "beats": 9,
+   "beats": 10,
    "flash": [
     0.75
    ]
@@ -65,12 +65,12 @@
    "vi": "đặt mục tiêu (năm mới)",
    "ex": "This year, I've made a resolution to read more books.",
    "exHl": "made a resolution",
-   "start": 14.5,
+   "start": 15.5,
    "pal": "grape",
    "termAt": 0.75,
    "viAt": 2,
    "exAt": 3.5,
-   "beats": 9,
+   "beats": 10,
    "flash": [
     0.75
    ]
@@ -83,12 +83,12 @@
    "term": "turn over a new leaf",
    "vi": "thay đổi để tốt hơn",
    "ex": "I'm determined to turn over a new leaf and stop procrastinating.",
-   "start": 23.5,
+   "start": 25.5,
    "pal": "lemon",
    "termAt": 0.75,
    "viAt": 2,
    "exAt": 3.5,
-   "beats": 9,
+   "beats": 10,
    "flash": [
     0.75
    ]
@@ -102,12 +102,12 @@
    "vi": "kiên trì theo đuổi",
    "ex": "The hardest part is sticking to my plan.",
    "exHl": "sticking to",
-   "start": 32.5,
+   "start": 35.5,
    "pal": "sunset",
    "termAt": 0.75,
    "viAt": 2,
    "exAt": 3.5,
-   "beats": 9,
+   "beats": 10,
    "flash": [
     0.75
    ]
@@ -127,7 +127,7 @@
     "turn over a new leaf",
     "stick to"
    ],
-   "start": 41.5,
+   "start": 45.5,
    "pal": "lemon",
    "itemAt": [
     1.5,
@@ -143,7 +143,7 @@
     "Happy New Year! 🎉",
     "👇 Comment resolution 2027 của bạn"
    ],
-   "start": 50.5,
+   "start": 54.5,
    "pal": "neon",
    "beats": 6,
    "lineAt": [
@@ -155,6 +155,6 @@
  "caption": "Chào 2027! 🎆 4 cụm giúp bạn nói về năm mới, mục tiêu và thay đổi bản thân – dùng ngay cho Speaking Part 1.\nResolution 2027 của bạn là gì? Comment bằng tiếng Anh nhé 👇",
  "tags": "#IELTSSpeaking #NewYear",
  "comment": "🎆 4 cụm:\n• ring in the New Year – đón chào năm mới\n• make a resolution – đặt mục tiêu\n• turn over a new leaf – thay đổi để tốt hơn\n• stick to (a plan) – kiên trì theo đuổi\n🔥 Thử thách: “What's your New Year's resolution?” – trả lời 2 câu!",
- "totalBeats": 56.5,
+ "totalBeats": 60.5,
  "audio": "v2/v2-2026-12-31-newyear-vocab.mp3"
 }

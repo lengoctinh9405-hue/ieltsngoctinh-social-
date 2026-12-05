@@ -86,20 +86,20 @@
    "start": 17.5,
    "pal": "blush",
    "rowAt": [
-    1,
-    4,
-    7
+    1.0,
+    4.5,
+    8.0
    ],
    "goodAt": [
-    2,
-    5,
-    8
+    2.0,
+    5.5,
+    9.0
    ],
-   "beats": 12,
+   "beats": 13.5,
    "flash": [
-    2,
-    5,
-    8
+    2.0,
+    5.5,
+    9.0
    ]
   },
   {
@@ -113,7 +113,7 @@
    "answer": 0,
    "think": 4,
    "explain": "Trước danh từ “week” cần tính từ → hectic (bận rộn)",
-   "start": 29.5,
+   "start": 31.0,
    "pal": "sky",
    "optAt": [
     1.5,
@@ -128,12 +128,34 @@
    ]
   },
   {
+   "type": "recap",
+   "title": "Tóm tắt nhanh",
+   "items": [
+    "It was fun. → It was a great way to unwind.",
+    "I was tired. → I was completely worn out.",
+    "It was nice. → It was a really memorable day."
+   ],
+   "hl": [
+    "It was a great way to unwind.",
+    "I was completely worn out.",
+    "It was a really memorable day."
+   ],
+   "start": 48.0,
+   "pal": "sky",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5
+   ],
+   "beats": 8.0
+  },
+  {
    "type": "cta",
    "lines": [
     "Hẹn bạn ngày 3 nhé!",
     "👇 Comment câu trả lời 3 câu của bạn"
    ],
-   "start": 46.5,
+   "start": 56.0,
    "pal": "grape",
    "beats": 6,
    "lineAt": [
@@ -145,6 +167,6 @@
  "caption": "🔥 THỬ THÁCH 5 NGÀY CUỐI NĂM – NGÀY 2\nNhiệm vụ: trả lời “What did you do last weekend?” bằng 3 câu (việc làm → cảm xúc → chi tiết). Comment câu trả lời của bạn nhé!\nTheo dõi page để làm tiếp ngày 3 👇",
  "tags": "#IELTSSpeaking #ThuThach5Ngay",
  "comment": "✅ Nâng cấp cảm xúc:\n• It was fun → It was a great way to unwind.\n• I was tired → I was completely worn out.\n• It was nice → It was a really memorable day.\nĐáp án câu hỏi: hectic\n✍️ Đến lượt bạn: trả lời 3 câu “What did you do last weekend?”",
- "totalBeats": 52.5,
+ "totalBeats": 62.0,
  "audio": "v2/v2-2026-12-27-challenge-2.mp3"
 }

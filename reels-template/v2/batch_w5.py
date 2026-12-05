@@ -123,7 +123,8 @@ REELS = [
              "punch": "Giám khảo: lại nữa à 😴"},
             {"type": "swap", "n": "1/2", "title": "Vào thẳng chủ đề 👇",
              "rows": [{"bad": "Every coin has two sides.", "good": "Remote work offers clear benefits, but it also has drawbacks.", "vi": "nói rõ đang bàn về điều gì"},
-                      {"bad": "There are many opinions about this.", "good": "People disagree about whether remote work boosts productivity.", "vi": "nêu cụ thể hai quan điểm"}]},
+                      {"bad": "There are many opinions about this.", "good": "People disagree about whether remote work boosts productivity.", "vi": "nêu cụ thể hai quan điểm"},
+                      {"bad": "In this modern world, …", "good": "Online shopping has transformed the way people buy goods.", "vi": "nêu chủ đề cụ thể ngay câu đầu"}]},
             {"type": "choice", "n": "2/2", "label": "CÂU MỞ BÀI NÀO TỐT HƠN?", "q": "Đề bài về rác thải nhựa – chọn câu mở bài:",
              "options": ["In this modern world, pollution is a hot topic.", "Plastic waste has become a serious threat to marine life."], "answer": 1, "think": 4.5,
              "explain": "Mở bài tốt = vào thẳng chủ đề, cụ thể, không dùng câu sáo rỗng"},
@@ -305,6 +306,7 @@ REELS = [
             {"type": "dissect", "n": "1/2", "label": "WRITING TASK 2",
              "sentence": "Governments should invest more in public transport, as this would reduce both traffic congestion and air pollution.",
              "chunks": [
+                 {"t": "Governments should", "label": "Đề xuất giải pháp", "vi": "should + V: nêu khuyến nghị rõ ràng"},
                  {"t": "invest more in", "label": "Collocation", "vi": "đầu tư nhiều hơn vào"},
                  {"t": ", as this would", "label": "Liên từ lý do", "vi": "as = because; “this” thay cho cả ý phía trước"},
                  {"t": "both traffic congestion and air pollution", "label": "Cấu trúc song song", "vi": "both A and B: nêu 2 lợi ích gọn gàng"},
@@ -413,3 +415,7 @@ REELS = [
         "comment": "🧧 Câu trả lời mẫu:\nTet is by far the most important festival in Vietnam. We prepare traditional dishes like banh chung and pay our respects to our ancestors. For me, it's a chance for a fresh start.\n🔥 Thử thách: trả lời “What do you like most about Tet?” bằng 2 câu!",
     },
 ]
+
+
+from post import add_recaps
+add_recaps(REELS)

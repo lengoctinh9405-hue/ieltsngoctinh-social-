@@ -71,12 +71,12 @@
    "pal": "sky",
    "wordAt": [
     1.5,
-    3.0,
-    4.5,
-    6.0
+    3.25,
+    5.0,
+    6.75
    ],
-   "noteAt": 8.0,
-   "beats": 13.0
+   "noteAt": 9.0,
+   "beats": 14.0
   },
   {
    "type": "scale",
@@ -106,16 +106,16 @@
    "noteHl": [
     "a sharp rise"
    ],
-   "start": 18.5,
+   "start": 19.5,
    "pal": "blush",
    "wordAt": [
     1.5,
-    3.0,
-    4.5,
-    6.0
+    3.25,
+    5.0,
+    6.75
    ],
-   "noteAt": 8.0,
-   "beats": 13.0
+   "noteAt": 9.0,
+   "beats": 14.0
   },
   {
    "type": "choice",
@@ -132,7 +132,7 @@
    "exHl": [
     "fell slightly"
    ],
-   "start": 31.5,
+   "start": 33.5,
    "pal": "cream",
    "optAt": [
     1.5,
@@ -153,7 +153,7 @@
     "Lưu lại để viết Task 1",
     "👇 Comment 1 câu với “a sharp rise”"
    ],
-   "start": 50.0,
+   "start": 52.0,
    "pal": "lemon",
    "beats": 6,
    "lineAt": [
@@ -165,6 +165,6 @@
  "caption": "Viết “increased” rồi nhưng tăng mạnh cỡ nào? 📈 Chọn đúng trạng từ mức độ và tốc độ giúp câu mô tả Task 1 chính xác hơn.\nComment 1 câu với “a sharp rise” nhé 👇",
  "tags": "#IELTSWriting #WritingTask1",
  "comment": "✅ Mức độ: slightly → moderately → significantly → dramatically\n✅ Tốc độ: gradually → steadily → rapidly → sharply\nĐáp án câu hỏi: slightly\n🔥 Thử thách: viết lại “Prices rose sharply in 2023.” bằng danh từ “a sharp rise”!",
- "totalBeats": 56.0,
+ "totalBeats": 58.0,
  "audio": "v2/v2-2027-01-21-scale-3.mp3"
 }

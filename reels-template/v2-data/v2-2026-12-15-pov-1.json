@@ -102,24 +102,24 @@
    "start": 17.0,
    "pal": "cream",
    "rowAt": [
-    1,
-    4,
-    7,
-    10
+    1.0,
+    4.5,
+    8.0,
+    11.5
    ],
    "goodAt": [
-    2,
-    5,
-    8,
-    11
+    2.0,
+    5.5,
+    9.0,
+    12.5
    ],
-   "exAt": 13.5,
-   "beats": 18,
+   "exAt": 15.5,
+   "beats": 20.0,
    "flash": [
-    2,
-    5,
-    8,
-    11
+    2.0,
+    5.5,
+    9.0,
+    12.5
    ]
   },
   {
@@ -148,27 +148,55 @@
      "vi": "vô cùng ngạc nhiên"
     }
    ],
-   "start": 35.0,
+   "start": 37.0,
    "pal": "sunset",
    "rowAt": [
-    1,
-    4,
-    7,
-    10
+    1.0,
+    4.5,
+    8.0,
+    11.5
    ],
    "goodAt": [
-    2,
-    5,
-    8,
-    11
+    2.0,
+    5.5,
+    9.0,
+    12.5
    ],
-   "beats": 15,
+   "beats": 17.0,
    "flash": [
-    2,
-    5,
-    8,
-    11
+    2.0,
+    5.5,
+    9.0,
+    12.5
    ]
+  },
+  {
+   "type": "recap",
+   "title": "Tóm tắt nhanh",
+   "items": [
+    "very important → crucial",
+    "very difficult → challenging",
+    "very big → huge",
+    "very bad → terrible",
+    "very tired → exhausted"
+   ],
+   "hl": [
+    "crucial",
+    "challenging",
+    "huge",
+    "terrible",
+    "exhausted"
+   ],
+   "start": 54.0,
+   "pal": "sunset",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5,
+    5.5
+   ],
+   "beats": 10.0
   },
   {
    "type": "cta",
@@ -176,7 +204,7 @@
     "Lưu lại để bớt “very”",
     "👇 Comment 1 câu dùng từ mới nhé!"
    ],
-   "start": 50.0,
+   "start": 64.0,
    "pal": "blush",
    "beats": 6,
    "lineAt": [
@@ -188,6 +216,6 @@
  "caption": "POV: đọc lại bài Writing và thấy toàn “very” 😵 8 từ thay thế giúp câu văn chính xác và tự nhiên hơn.\nLưu lại và comment 1 câu dùng từ mới để thầy sửa nhé 👇",
  "tags": "#IELTSWriting #TuVungIELTS",
  "comment": "✅ 8 cụm nâng cấp:\nvery important → crucial • very difficult → challenging • very big → huge • very bad → terrible\nvery tired → exhausted • very hungry → starving • very cold → freezing • very surprised → astonished\n⚠️ Không viết “very crucial / very exhausted” – các từ này đã mang nghĩa mạnh rồi.\n🔥 Thử thách: thay “very happy” bằng 1 từ khác!",
- "totalBeats": 56.0,
+ "totalBeats": 70.0,
  "audio": "v2/v2-2026-12-15-pov-1.mp3"
 }

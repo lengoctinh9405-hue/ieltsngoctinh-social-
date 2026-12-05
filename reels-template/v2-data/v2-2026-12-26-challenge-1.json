@@ -85,20 +85,20 @@
    "start": 17.5,
    "pal": "mint",
    "rowAt": [
-    1,
-    4,
-    7
+    1.0,
+    4.5,
+    8.0
    ],
    "goodAt": [
-    2,
-    5,
-    8
+    2.0,
+    5.5,
+    9.0
    ],
-   "beats": 12,
+   "beats": 13.5,
    "flash": [
-    2,
-    5,
-    8
+    2.0,
+    5.5,
+    9.0
    ]
   },
   {
@@ -112,7 +112,7 @@
    "answer": 0,
    "think": 4,
    "explain": "Bị động: It is (widely) believed that + mệnh đề",
-   "start": 29.5,
+   "start": 31.0,
    "pal": "ocean",
    "optAt": [
     1.5,
@@ -127,12 +127,34 @@
    ]
   },
   {
+   "type": "recap",
+   "title": "Tóm tắt nhanh",
+   "items": [
+    "Many people think → It is widely believed that",
+    "Some people think → Some argue that",
+    "Everybody knows → It is generally accepted that"
+   ],
+   "hl": [
+    "It is widely believed that",
+    "Some argue that",
+    "It is generally accepted that"
+   ],
+   "start": 47.5,
+   "pal": "ocean",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5
+   ],
+   "beats": 8.0
+  },
+  {
    "type": "cta",
    "lines": [
     "Hẹn bạn ngày 2 nhé!",
     "👇 Comment câu của bạn bên dưới"
    ],
-   "start": 46.0,
+   "start": 55.5,
    "pal": "sunset",
    "beats": 6,
    "lineAt": [
@@ -144,6 +166,6 @@
  "caption": "🔥 THỬ THÁCH 5 NGÀY CUỐI NĂM – NGÀY 1\nNhiệm vụ: viết lại câu “Many people think that…” theo cách học thuật hơn. Comment câu của bạn, thầy sẽ chọn câu hay để sửa!\nTheo dõi page để không bỏ lỡ ngày 2 nhé 👇",
  "tags": "#IELTSWriting #ThuThach5Ngay",
  "comment": "✅ 3 cách thay “Many people think”:\n• It is widely believed that…\n• Some argue that…\n• It is generally accepted that…\nĐáp án câu hỏi: It is widely believed\n✍️ Đến lượt bạn: viết 1 câu về học online bắt đầu bằng “It is widely believed that…”",
- "totalBeats": 52.0,
+ "totalBeats": 61.5,
  "audio": "v2/v2-2026-12-26-challenge-1.mp3"
 }

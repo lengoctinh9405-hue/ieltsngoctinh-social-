@@ -68,14 +68,14 @@
    "pal": "cream",
    "chunkAt": [
     2.5,
-    5.5,
-    8.5,
-    11.5
-   ],
-   "allAt": 14.5,
-   "beats": 18.0,
-   "flash": [
+    6.5,
+    10.5,
     14.5
+   ],
+   "allAt": 18.5,
+   "beats": 22.0,
+   "flash": [
+    18.5
    ]
   },
   {
@@ -100,17 +100,17 @@
      "vi": "tiếp tục tích tụ"
     }
    ],
-   "start": 23.5,
+   "start": 27.5,
    "pal": "navy",
    "chunkAt": [
     2.5,
-    5.5,
-    8.5
+    6.5,
+    10.5
    ],
-   "allAt": 11.5,
-   "beats": 15.0,
+   "allAt": 14.5,
+   "beats": 18.0,
    "flash": [
-    11.5
+    14.5
    ]
   },
   {
@@ -130,7 +130,7 @@
     "Unless",
     "continue to accumulate"
    ],
-   "start": 38.5,
+   "start": 45.5,
    "pal": "navy",
    "itemAt": [
     1.5,
@@ -147,7 +147,7 @@
     "Lưu lại cho Writing Task 2",
     "👇 Thử viết 1 câu với “Admittedly” nhé!"
    ],
-   "start": 48.5,
+   "start": 55.5,
    "pal": "chalk",
    "beats": 6,
    "lineAt": [
@@ -159,6 +159,6 @@
  "caption": "Câu Band 8 khác câu Band 6 ở đâu? 🔍 Thầy mổ xẻ từng cụm trong 2 câu Writing Task 2: nhượng bộ, dấu câu, collocation và cấu trúc điều kiện.\nLưu lại và thử viết 1 câu với “Admittedly…; however…” trong phần bình luận nhé 👇",
  "tags": "#IELTSWriting #WritingTask2",
  "comment": "✍️ 2 câu mẫu:\n1. Admittedly, remote work offers flexibility; however, it can blur the boundary between professional and personal life.\n2. Unless stricter regulations are introduced, plastic waste will continue to accumulate in our oceans.\n🔥 Thử thách: viết 1 câu về mạng xã hội bắt đầu bằng “Admittedly,” – thầy sẽ góp ý!",
- "totalBeats": 54.5,
+ "totalBeats": 61.5,
  "audio": "v2/v2-2026-12-14-dissect-1.mp3"
 }

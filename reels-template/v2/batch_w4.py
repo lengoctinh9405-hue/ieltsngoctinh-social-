@@ -315,3 +315,7 @@ REELS = [
               "Câu nào người bản xứ không bao giờ nói? 🧐 4 lỗi ngữ pháp “ẩn” rất hay gặp khi nói nhanh.\nBạn sai mấy câu? Comment nhé 👇",
               "✅ Tóm tắt:\n1. Last week I go ❌ → Last week I went ✅\n2. what is his name ❌ → what his name is ✅\n3. prefer tea than coffee ❌ → prefer tea to coffee ✅\n4. no use to worry ❌ → no use worrying ✅\n🔥 Thử thách: sửa câu “Do you know where does she live?”"),
 ]
+
+
+from post import add_recaps
+add_recaps(REELS)

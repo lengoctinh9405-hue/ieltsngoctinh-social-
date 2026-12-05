@@ -51,7 +51,7 @@
    "termAt": 0.75,
    "viAt": 2,
    "exAt": 3.5,
-   "beats": 9,
+   "beats": 10,
    "flash": [
     0.75
    ]
@@ -64,12 +64,12 @@
    "term": "traditional dishes",
    "vi": "món ăn truyền thống",
    "ex": "We prepare traditional dishes like banh chung and pickled onions.",
-   "start": 14.5,
+   "start": 15.5,
    "pal": "tet",
    "termAt": 0.75,
    "viAt": 2,
    "exAt": 3.5,
-   "beats": 9,
+   "beats": 10,
    "flash": [
     0.75
    ]
@@ -82,12 +82,12 @@
    "term": "pay our respects to",
    "vi": "tỏ lòng thành kính với",
    "ex": "On New Year's Eve, we pay our respects to our ancestors.",
-   "start": 23.5,
+   "start": 25.5,
    "pal": "sunset",
    "termAt": 0.75,
    "viAt": 2,
    "exAt": 3.5,
-   "beats": 9,
+   "beats": 10,
    "flash": [
     0.75
    ]
@@ -100,12 +100,12 @@
    "term": "a fresh start",
    "vi": "khởi đầu mới",
    "ex": "For me, Tet is a chance for a fresh start.",
-   "start": 32.5,
+   "start": 35.5,
    "pal": "cream",
    "termAt": 0.75,
    "viAt": 2,
    "exAt": 3.5,
-   "beats": 9,
+   "beats": 10,
    "flash": [
     0.75
    ]
@@ -125,7 +125,7 @@
     "pay our respects to",
     "a fresh start"
    ],
-   "start": 41.5,
+   "start": 45.5,
    "pal": "sunset",
    "itemAt": [
     1.5,
@@ -141,7 +141,7 @@
     "Chúc mừng năm mới! 🧧",
     "👇 Comment câu trả lời của bạn"
    ],
-   "start": 50.5,
+   "start": 54.5,
    "pal": "tet",
    "beats": 6,
    "lineAt": [
@@ -153,6 +153,6 @@
  "caption": "“What's the most important festival in your country?” 🎆 4 cụm giúp bạn trả lời câu Speaking Part 1 về Tết thật mượt – ghép lại là thành câu trả lời hoàn chỉnh.\nChúc cả nhà một năm mới nhiều niềm vui! Comment câu trả lời của bạn nhé 👇",
  "tags": "#IELTSSpeaking #Tet",
  "comment": "🧧 Câu trả lời mẫu:\nTet is by far the most important festival in Vietnam. We prepare traditional dishes like banh chung and pay our respects to our ancestors. For me, it's a chance for a fresh start.\n🔥 Thử thách: trả lời “What do you like most about Tet?” bằng 2 câu!",
- "totalBeats": 56.5,
+ "totalBeats": 60.5,
  "audio": "v2/v2-2027-02-04-tet-speaking.mp3"
 }

@@ -97,24 +97,24 @@
    "start": 15.5,
    "pal": "cream",
    "rowAt": [
-    1,
-    4,
-    7,
-    10
+    1.0,
+    4.5,
+    8.0,
+    11.5
    ],
    "goodAt": [
-    2,
-    5,
-    8,
-    11
+    2.0,
+    5.5,
+    9.0,
+    12.5
    ],
-   "exAt": 13.5,
-   "beats": 18,
+   "exAt": 15.5,
+   "beats": 20.0,
    "flash": [
-    2,
-    5,
-    8,
-    11
+    2.0,
+    5.5,
+    9.0,
+    12.5
    ]
   },
   {
@@ -132,7 +132,7 @@
    "exHl": [
     "putting it off"
    ],
-   "start": 33.5,
+   "start": 35.5,
    "pal": "blush",
    "optAt": [
     1.5,
@@ -148,12 +148,37 @@
    ]
   },
   {
+   "type": "recap",
+   "title": "Tóm tắt nhanh",
+   "items": [
+    "để mai làm → put it off",
+    "lười quá → can't be bothered",
+    "trì hoãn (thói quen) → procrastinate",
+    "quyết tâm → be determined to"
+   ],
+   "hl": [
+    "put it off",
+    "can't be bothered",
+    "procrastinate",
+    "be determined to"
+   ],
+   "start": 54.0,
+   "pal": "blush",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
    "type": "cta",
    "lines": [
     "Bạn có đang “put it off”? 😅",
     "👇 Tag đứa bạn hay trì hoãn nhé!"
    ],
-   "start": 52.0,
+   "start": 63.0,
    "pal": "sunset",
    "beats": 6,
    "lineAt": [
@@ -165,6 +190,6 @@
  "caption": "POV: ngày 1/1 hứa học IELTS mỗi ngày, và ngày 3/1 thì… 😅 Gọi tên “bệnh” trì hoãn bằng tiếng Anh cho chuẩn nhé!\nTag đứa bạn hay “put it off” vào đây 👇",
  "tags": "#IELTSSpeaking #TuVungIELTS",
  "comment": "✅ Từ vựng:\n• put (it) off – trì hoãn\n• can't be bothered – chẳng buồn làm\n• procrastinate – chần chừ, trì hoãn\n• be determined to – quyết tâm\nĐáp án câu hỏi: putting off\n🔥 Thử thách: viết 1 câu với “be determined to” về mục tiêu 2027!",
- "totalBeats": 58.0,
+ "totalBeats": 69.0,
  "audio": "v2/v2-2027-01-01-pov-2.mp3"
 }

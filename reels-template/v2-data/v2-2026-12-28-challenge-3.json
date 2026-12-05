@@ -87,20 +87,20 @@
    "start": 17.5,
    "pal": "sunset",
    "rowAt": [
-    1,
-    4,
-    7
+    1.0,
+    4.5,
+    8.0
    ],
    "goodAt": [
-    2,
-    5,
-    8
+    2.0,
+    5.5,
+    9.0
    ],
-   "beats": 12,
+   "beats": 13.5,
    "flash": [
-    2,
-    5,
-    8
+    2.0,
+    5.5,
+    9.0
    ]
   },
   {
@@ -114,7 +114,7 @@
    "answer": 0,
    "think": 4.5,
    "explain": "Đứng đầu câu, chỉ kết quả → As a result, (Because phải đi với một mệnh đề)",
-   "start": 29.5,
+   "start": 31.0,
    "pal": "mint",
    "optAt": [
     1.5,
@@ -129,12 +129,34 @@
    ]
   },
   {
+   "type": "recap",
+   "title": "Tóm tắt nhanh",
+   "items": [
+    "and → In addition,",
+    "but → However,",
+    "so → As a result,"
+   ],
+   "hl": [
+    "In addition,",
+    "However,",
+    "As a result,"
+   ],
+   "start": 49.0,
+   "pal": "mint",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5
+   ],
+   "beats": 8.0
+  },
+  {
    "type": "cta",
    "lines": [
     "Hẹn bạn ngày 4 nhé!",
     "👇 Comment 3 câu của bạn"
    ],
-   "start": 47.5,
+   "start": 57.0,
    "pal": "ocean",
    "beats": 6,
    "lineAt": [
@@ -146,6 +168,6 @@
  "caption": "🔥 THỬ THÁCH 5 NGÀY CUỐI NĂM – NGÀY 3\nNhiệm vụ: viết 3 câu về điện thoại thông minh, dùng “However,” và “As a result,”. Comment bài của bạn để thầy sửa nhé!\nNgày 4 khó hơn đấy 👇",
  "tags": "#IELTSWriting #ThuThach5Ngay",
  "comment": "✅ Thay từ nối:\n• and → In addition,\n• but → However,\n• so → As a result,\nĐáp án câu hỏi: As a result\n✍️ Đến lượt bạn: viết 3 câu về điện thoại thông minh với However và As a result!",
- "totalBeats": 53.5,
+ "totalBeats": 63.0,
  "audio": "v2/v2-2026-12-28-challenge-3.mp3"
 }

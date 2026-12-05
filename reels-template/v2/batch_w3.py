@@ -228,7 +228,8 @@ REELS = [
              "exHl": ["I'm going to practise"], "tip": "Mục tiêu tốt: làm gì, bao lâu, bao nhiêu lần"},
             {"type": "swap", "n": "5/5", "title": "Chung chung → cụ thể 👇",
              "rows": [{"bad": "I will study hard.", "good": "I'm going to do one Reading test every weekend."},
-                      {"bad": "I want to improve my English.", "good": "I'm going to learn ten new collocations a week."}]},
+                      {"bad": "I want to improve my English.", "good": "I'm going to learn ten new collocations a week."},
+                      {"bad": "I'll speak English more.", "good": "I'm going to join an English-speaking club this month."}]},
             {"type": "choice", "n": "5/5", "q": "Next year, I ___ take the IELTS test in June.", "options": ["am going to", "going to"], "answer": 0, "think": 4,
              "explain": "be going to + V nguyên mẫu: kế hoạch đã định → I am going to"},
             {"type": "cta", "lines": ["Hoàn thành thử thách! 🎉", "👇 Comment mục tiêu 2027 của bạn"]},
@@ -335,3 +336,7 @@ REELS = [
         "comment": "✍️ 2 câu mẫu:\n1. The proportion of renewable energy almost doubled over the period, reaching roughly 40% by 2020.\n2. It's not so much the price that matters as the convenience.\n🔥 Thử thách: “Why do people shop online?” – trả lời bằng “It's not so much… as…”!",
     },
 ]
+
+
+from post import add_recaps
+add_recaps(REELS)

@@ -32,9 +32,9 @@ def x_pov(s, B, sec, fx):
 
 def x_swap(s, B, sec, fx):
     n = len(s["rows"])
-    s["rowAt"] = [1 + 3 * i for i in range(n)]
-    s["goodAt"] = [2 + 3 * i for i in range(n)]
-    end = 1 + 3 * n
+    s["rowAt"] = [1 + 3.5 * i for i in range(n)]
+    s["goodAt"] = [2 + 3.5 * i for i in range(n)]
+    end = 1 + 3.5 * n
     if s.get("ex"):
         s["exAt"] = end + 0.5
         end += 3
@@ -42,9 +42,9 @@ def x_swap(s, B, sec, fx):
     s["flash"] = s["goodAt"][:]
     sec(0, 1, "groove")
     for i in range(n):
-        sec(1 + 3 * i, 1.75 + 3 * i, "groove")
-        sec(1.75 + 3 * i, 2 + 3 * i, "build")
-        sec(2 + 3 * i, 4 + 3 * i, "drop")
+        sec(1 + 3.5 * i, 1.75 + 3.5 * i, "groove")
+        sec(1.75 + 3.5 * i, 2 + 3.5 * i, "build")
+        sec(2 + 3.5 * i, 4.5 + 3.5 * i, "drop")
     sec(end - (3 if s.get("ex") else 0), s["beats"], "drop")
     fx(0, "whoosh", 0.6)
     for a, g in zip(s["rowAt"], s["goodAt"]):
@@ -81,14 +81,14 @@ def x_myth(s, B, sec, fx):
 
 def x_dissect(s, B, sec, fx):
     n = len(s["chunks"])
-    s["chunkAt"] = [2.5 + 3 * i for i in range(n)]
-    s["allAt"] = 2.5 + 3 * n
+    s["chunkAt"] = [2.5 + 4 * i for i in range(n)]
+    s["allAt"] = 2.5 + 4 * n
     s.setdefault("beats", s["allAt"] + 3.5)
     s["flash"] = [s["allAt"]]
     sec(0, 2.5, "groove")
     for a in s["chunkAt"]:
-        sec(a, a + 2.5, "drop")
-        sec(a + 2.5, a + 3, "build")
+        sec(a, a + 3.5, "drop")
+        sec(a + 3.5, a + 4, "build")
     sec(s["allAt"], s["beats"], "drop")
     fx(0, "pop")
     fx(0.3, "typing", 0.7)
@@ -179,8 +179,8 @@ def x_choice(s, B, sec, fx):
 
 def x_scale(s, B, sec, fx):
     n = len(s["words"])
-    s["wordAt"] = [1.5 + 1.5 * i for i in range(n)]
-    end = 1.5 + 1.5 * n + 0.5
+    s["wordAt"] = [1.5 + 1.75 * i for i in range(n)]
+    end = 1.5 + 1.75 * n + 0.5
     if s.get("note"):
         s["noteAt"] = end
         end += 3.5
@@ -198,7 +198,7 @@ def x_scale(s, B, sec, fx):
 
 def x_card(s, B, sec, fx):
     s.update(termAt=0.75, viAt=2, exAt=3.5)
-    s.setdefault("beats", 9)
+    s.setdefault("beats", 10)
     s["flash"] = [0.75]
     sec(0, s["beats"], "drop")
     fx(0, "boing")

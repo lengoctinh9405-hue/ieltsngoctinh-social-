@@ -70,12 +70,12 @@
    "pal": "cream",
    "wordAt": [
     1.5,
-    3.0,
-    4.5,
-    6.0
+    3.25,
+    5.0,
+    6.75
    ],
-   "noteAt": 8.0,
-   "beats": 13.0
+   "noteAt": 9.0,
+   "beats": 14.0
   },
   {
    "type": "scale",
@@ -105,16 +105,16 @@
    "noteHl": [
     "invariably"
    ],
-   "start": 18.5,
+   "start": 19.5,
    "pal": "navy",
    "wordAt": [
     1.5,
-    3.0,
-    4.5,
-    6.0
+    3.25,
+    5.0,
+    6.75
    ],
-   "noteAt": 8.0,
-   "beats": 13.0
+   "noteAt": 9.0,
+   "beats": 14.0
   },
   {
    "type": "choice",
@@ -132,7 +132,7 @@
    "exHl": [
     "is likely to"
    ],
-   "start": 31.5,
+   "start": 33.5,
    "pal": "mint",
    "optAt": [
     1.5,
@@ -153,7 +153,7 @@
     "Lưu lại cho Writing Task 2",
     "👇 Comment 1 câu với “is likely to”"
    ],
-   "start": 51.0,
+   "start": 53.0,
    "pal": "chalk",
    "beats": 6,
    "lineAt": [
@@ -165,6 +165,6 @@
  "caption": "“will” hay “is likely to”? 🎯 Chọn đúng mức độ chắc chắn là kỹ năng hedging giúp bài Writing Task 2 thuyết phục và học thuật hơn.\nComment 1 câu dự đoán với “is likely to” nhé 👇",
  "tags": "#IELTSWriting #WritingTask2",
  "comment": "✅ Chắc chắn: might → is likely to → will almost certainly → will definitely\n✅ Thường xuyên: rarely → occasionally → frequently → invariably\nĐáp án câu hỏi: are likely to\n🔥 Thử thách: dự đoán tương lai của sách giấy bằng 1 câu với “is likely to”!",
- "totalBeats": 57.0,
+ "totalBeats": 59.0,
  "audio": "v2/v2-2027-01-08-scale-2.mp3"
 }

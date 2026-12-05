@@ -268,7 +268,7 @@ const ChoiceScene: React.FC<SceneProps> = ({ s, fpb, lb, p, bpm }) => {
   const rev = lb >= s.revealAt;
   const sh = shakeAt(lb, [s.revealAt], 14);
   const filled = rev ? s.q.replace("___", s.options[s.answer]) : s.q;
-  const longOpt = s.options.some((o: string) => o.length > 22);
+  const longOpt = s.options.some((o: string) => o.length > 12) || s.options.reduce((a: number, o: string) => a + o.length, 0) > 16;
   return (
     <AbsoluteFill style={{ ...PAD, alignItems: "center", transform: `translate(${sh.x}px,${sh.y}px)` }}>
       <Pop at={0} fpb={fpb} from={1.6}><Chip p={p} size={36}>{s.label ?? "CHỌN NHANH"}</Chip></Pop>
