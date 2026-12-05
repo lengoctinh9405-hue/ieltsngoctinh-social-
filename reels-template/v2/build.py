@@ -15,9 +15,13 @@ import beat  # noqa: E402
 
 
 def expand(reel):
-    """Gắn start cho từng cảnh, sinh sections + sfx cho nhạc."""
+    """Gắn start + mốc phách cho từng cảnh, gán bảng màu, sinh sections + sfx cho nhạc."""
+    bpm = reel["bpm"]
+    B = lambda sec: round(sec * bpm / 60 * 2) / 2  # giây -> phách (làm tròn 1/2 phách)
     t = 0.0
     sections, sfx = [], []
+    pals = reel.get("palettes", ["navy"])
+    k_item = 0
 
     def sec(a, b, kind, **kw):
         if b > a:
@@ -26,24 +30,41 @@ def expand(reel):
     def fx(b, name, gain=1.0):
         sfx.append(dict(beat=t + b, name=name, gain=gain))
 
+    import scenes_ext  # cảnh bổ sung
     for s in reel["scenes"]:
         s["start"] = t
         ty = s["type"]
+        if "pal" not in s:
+            if ty in ("hook", "cta"):
+                s["pal"] = pals[0]
+            elif ty == "recap":
+                s["pal"] = pals[-1]
+            else:
+                s["pal"] = pals[1 + k_item % max(1, len(pals) - 1)] if len(pals) > 1 else pals[0]
+                k_item += 1
         if ty == "hook":
-            s.setdefault("beats", 4)
             n = len(s["lines"])
             s["lineAt"] = [i * 0.5 for i in range(n)]
+            base = s["lineAt"][-1] + 1
+            if s.get("sub"):
+                s["subAt"] = base
+                base += 1
+            s.setdefault("beats", max(5, base + 2.5))
             sec(0, s["beats"], "hook")
             fx(0, "impact")
             for i in range(1, n):
                 fx(s["lineAt"][i], "pop")
             if s.get("sub"):
-                s["subAt"] = s["lineAt"][-1] + 1
                 fx(s["subAt"], "pop", 0.7)
             fx(s["beats"] - 0.5, "whoosh")
         elif ty == "chat":
-            s.setdefault("beats", 9)
-            s.update(typingAt=0, badAt=0.75, xAt=2.5, goodAt=4, noteAt=5.5)
+            s.update(typingAt=0, badAt=0.75, xAt=2.5, goodAt=4, pulseAt=5, noteAt=6.5)
+            end = 9.5
+            if s.get("ex"):
+                s["exAt"] = 8.5
+                end = 12
+            s.setdefault("beats", end)
+            s["flash"] = [s["goodAt"]]
             sec(0, 3, "groove")
             sec(3, 4, "build")
             sec(4, s["beats"], "drop")
@@ -52,23 +73,31 @@ def expand(reel):
             fx(2.5, "buzz")
             fx(4, "correct")
             fx(4, "impact", 0.6)
-            fx(5.5, "pop")
+            fx(5, "ding", 0.6)
+            fx(6.5, "pop")
+            if s.get("ex"):
+                fx(8.5, "pop", 0.7)
             fx(s["beats"] - 0.5, "whoosh", 0.7)
         elif ty == "emoji":
-            s.setdefault("beats", 12)
             k = len(s["emojis"])
             s["emojiAt"] = [i * 0.5 for i in range(k)]
-            s.update(thinkAt=2, revealAt=6, meaningAt=7, exAt=8)
+            think = B(s.get("think", 4.5))
+            s["thinkAt"] = 2
+            s["revealAt"] = 2 + think + 1
+            r = s["revealAt"]
+            s.update(meaningAt=r + 1.5, exAt=r + 3)
+            s.setdefault("beats", r + 9)
+            s["flash"] = [r]
             sec(0, 2, "groove")
-            sec(2, 5, "think")
-            sec(5, 6, "build")
-            sec(6, s["beats"], "drop")
+            sec(2, r - 1, "think")
+            sec(r - 1, r, "build")
+            sec(r, s["beats"], "drop")
             for b in s["emojiAt"]:
                 fx(b, "boing" if b == 0 else "pop")
-            fx(6, "impact", 0.7)
-            fx(6, "correct")
-            fx(7, "pop")
-            fx(8, "pop", 0.7)
+            fx(r, "impact", 0.7)
+            fx(r, "correct")
+            fx(r + 1.5, "pop")
+            fx(r + 3, "pop", 0.7)
             fx(s["beats"] - 0.5, "whoosh", 0.7)
         elif ty == "chart":
             s.setdefault("beats", 8)
@@ -79,27 +108,42 @@ def expand(reel):
             fx(3.5, "draw")
             fx(6.5, "pop")
         elif ty == "sentence":
-            s.setdefault("beats", 9)
-            s.update(focusAt=0, textAt=0.5, hlAt=3.5)
-            kind = s.get("music", "drop")
-            if kind == "drop":
-                sec(0, 3, "groove")
-                sec(3, 3.5, "build")
-                sec(3.5, s["beats"], "drop")
-            else:
-                sec(0, s["beats"], kind)
+            nexp = len(s.get("explain", []))
+            s.update(focusAt=0, textAt=0.5, hlAt=4.5)
+            s["explainAt"] = [6 + 1.5 * i for i in range(nexp)]
+            s.setdefault("beats", 6 + 1.5 * nexp + 2.5)
+            s["flash"] = [s["hlAt"]]
+            sec(0, 3.5, "groove")
+            sec(3.5, 4.5, "build")
+            sec(4.5, s["beats"], "drop")
             fx(0, "pop")
             fx(0.5, "typing", 0.7)
-            fx(3.5, "ding")
-            fx(3.5, "impact", 0.5)
+            fx(2.2, "typing", 0.6)
+            fx(4.5, "ding")
+            fx(4.5, "impact", 0.5)
+            for b in s["explainAt"]:
+                fx(b, "pop", 0.8)
             fx(s["beats"] - 0.5, "whoosh", 0.6)
+        elif ty == "recap":
+            n = len(s["items"])
+            s["itemAt"] = [1.5 + i for i in range(n)]
+            s.setdefault("beats", 1.5 + n + 3.5)
+            sec(0, s["beats"], "drop")
+            fx(0, "impact", 0.5)
+            fx(0, "whoosh", 0.6)
+            for b in s["itemAt"]:
+                fx(b, "tick", 1.2)
+                fx(b, "pop", 0.6)
+            fx(s["beats"] - 0.5, "whoosh", 0.7)
         elif ty == "cta":
             s.setdefault("beats", 6)
-            s["lineAt"] = [0, 0.75]
+            s["lineAt"] = [0.5, 1.25]
             sec(0, s["beats"], "outro")
             fx(0, "sparkle")
-            fx(0.75, "pop")
+            fx(1.25, "pop")
             fx(s["beats"] - 0.75, "whoosh", 0.8)
+        elif hasattr(scenes_ext, "x_" + ty):
+            getattr(scenes_ext, "x_" + ty)(s, B, sec, fx)
         else:
             raise ValueError(ty)
         t += s["beats"]

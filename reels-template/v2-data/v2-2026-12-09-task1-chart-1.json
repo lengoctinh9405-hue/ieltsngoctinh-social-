@@ -1,31 +1,37 @@
 {
  "id": "v2-2026-12-09-task1-chart-1",
  "series": "task1chart",
- "bpm": 112,
- "style": "future",
+ "bpm": 118,
+ "style": "house",
  "key": "F",
- "seed": 31,
- "theme": "chart",
+ "seed": 32,
+ "palettes": [
+  "neon",
+  "chalk",
+  "sky"
+ ],
  "scenes": [
   {
    "type": "hook",
+   "emoji": "📈",
    "lines": [
     "Line graph này",
     "viết Band 8",
-    "thế nào? 📈"
+    "thế nào?"
    ],
    "hl": [
     1
    ],
    "sub": "3 câu, xem xong là dùng được",
    "start": 0.0,
-   "beats": 4,
+   "pal": "neon",
    "lineAt": [
     0.0,
     0.5,
     1.0
    ],
-   "subAt": 2.0
+   "subAt": 2.0,
+   "beats": 5.5
   },
   {
    "type": "chart",
@@ -51,7 +57,7 @@
     },
     {
      "name": "Country B",
-     "color": "#5AD1FF",
+     "color": "#2BA8E0",
      "values": [
       35,
       50,
@@ -61,7 +67,7 @@
     },
     {
      "name": "Country C",
-     "color": "#FF5C8A",
+     "color": "#FF4E8A",
      "values": [
       5,
       10,
@@ -71,7 +77,8 @@
     }
    ],
    "note": "Số liệu minh hoạ",
-   "start": 4.0,
+   "start": 5.5,
+   "pal": "chalk",
    "beats": 8,
    "axesAt": 0,
    "drawFrom": 1,
@@ -85,11 +92,21 @@
    "hl": [
     "by far the most dramatic growth"
    ],
-   "start": 12.0,
-   "beats": 9,
+   "explain": [
+    "by far + so sánh nhất = “hơn hẳn”"
+   ],
+   "start": 13.5,
+   "pal": "sky",
    "focusAt": 0,
    "textAt": 0.5,
-   "hlAt": 3.5
+   "hlAt": 4.5,
+   "explainAt": [
+    6.0
+   ],
+   "beats": 10.0,
+   "flash": [
+    4.5
+   ]
   },
   {
    "type": "sentence",
@@ -100,26 +117,81 @@
     "a mere",
     "soared to"
    ],
-   "start": 21.0,
-   "beats": 9,
+   "explain": [
+    "a mere 5% = chỉ vỏn vẹn 5%",
+    "soar = tăng vọt"
+   ],
+   "start": 23.5,
+   "pal": "chalk",
    "focusAt": 0,
    "textAt": 0.5,
-   "hlAt": 3.5
+   "hlAt": 4.5,
+   "explainAt": [
+    6.0,
+    7.5
+   ],
+   "beats": 11.5,
+   "flash": [
+    4.5
+   ]
   },
   {
    "type": "sentence",
    "label": "CHI TIẾT 2",
-   "focus": 0,
+   "focus": [
+    0,
+    1
+   ],
    "text": "Country A overtook Country B shortly after 2015, while Country B levelled off at just over 60%.",
    "hl": [
     "overtook",
     "levelled off at"
    ],
-   "start": 30.0,
-   "beats": 9,
+   "explain": [
+    "overtake = vượt qua",
+    "level off = chững lại, đi ngang"
+   ],
+   "start": 35.0,
+   "pal": "sky",
    "focusAt": 0,
    "textAt": 0.5,
-   "hlAt": 3.5
+   "hlAt": 4.5,
+   "explainAt": [
+    6.0,
+    7.5
+   ],
+   "beats": 11.5,
+   "flash": [
+    4.5
+   ]
+  },
+  {
+   "type": "recap",
+   "title": "5 cụm ăn điểm",
+   "items": [
+    "by far the most dramatic growth",
+    "stand at a mere 5%",
+    "soar to 75%",
+    "overtake Country B",
+    "level off at just over 60%"
+   ],
+   "hl": [
+    "by far",
+    "a mere",
+    "soar to",
+    "overtake",
+    "level off"
+   ],
+   "start": 46.5,
+   "pal": "sky",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5,
+    5.5
+   ],
+   "beats": 10.0
   },
   {
    "type": "cta",
@@ -127,14 +199,15 @@
     "Lưu lại để viết Task 1",
     "📌 Comment câu overview của bạn nhé!"
    ],
-   "start": 39.0,
+   "start": 56.5,
+   "pal": "neon",
    "beats": 6,
    "lineAt": [
-    0,
-    0.75
+    0.5,
+    1.25
    ]
   }
  ],
- "totalBeats": 45.0,
+ "totalBeats": 62.5,
  "audio": "v2/v2-2026-12-09-task1-chart-1.mp3"
 }

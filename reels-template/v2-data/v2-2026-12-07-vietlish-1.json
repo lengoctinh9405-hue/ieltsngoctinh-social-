@@ -1,31 +1,37 @@
 {
  "id": "v2-2026-12-07-vietlish-1",
  "series": "vietlish",
- "bpm": 124,
- "style": "pop",
- "key": "A",
- "seed": 11,
- "theme": "chat",
+ "bpm": 118,
+ "style": "funk",
+ "key": "E",
+ "seed": 12,
+ "palettes": [
+  "sunset",
+  "cream",
+  "mint"
+ ],
  "scenes": [
   {
    "type": "hook",
+   "emoji": "😳",
    "lines": [
     "Bạn có đang nói",
     "“Vietlish”",
-    "không? 😳"
+    "mà không biết?"
    ],
    "hl": [
     1
    ],
    "sub": "4 câu người Việt hay nói sai",
    "start": 0.0,
-   "beats": 4,
+   "pal": "sunset",
    "lineAt": [
     0.0,
     0.5,
     1.0
    ],
-   "subAt": 2.0
+   "subAt": 2.0,
+   "beats": 5.5
   },
   {
    "type": "chat",
@@ -36,13 +42,23 @@
     "turn on"
    ],
    "note": "open/close: cửa, sách • turn on/off: đèn, TV, quạt",
-   "start": 4.0,
-   "beats": 9,
+   "ex": "Don't forget to turn off the fan before you leave.",
+   "exHl": [
+    "turn off"
+   ],
+   "start": 5.5,
+   "pal": "cream",
    "typingAt": 0,
    "badAt": 0.75,
    "xAt": 2.5,
    "goodAt": 4,
-   "noteAt": 5.5
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
   },
   {
    "type": "chat",
@@ -53,13 +69,20 @@
     "meeting up with"
    ],
    "note": "appointment: hẹn bác sĩ, hẹn công việc",
-   "start": 13.0,
-   "beats": 9,
+   "ex": "I'm meeting up with some old classmates this weekend.",
+   "start": 17.5,
+   "pal": "mint",
    "typingAt": 0,
    "badAt": 0.75,
    "xAt": 2.5,
    "goodAt": 4,
-   "noteAt": 5.5
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
   },
   {
    "type": "chat",
@@ -70,13 +93,20 @@
     "fun"
    ],
    "note": "funny = buồn cười • fun = vui",
-   "start": 22.0,
-   "beats": 9,
+   "ex": "Learning English with friends is more fun.",
+   "start": 29.5,
+   "pal": "cream",
    "typingAt": 0,
    "badAt": 0.75,
    "xAt": 2.5,
    "goodAt": 4,
-   "noteAt": 5.5
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
   },
   {
    "type": "chat",
@@ -87,13 +117,47 @@
     "discussed the"
    ],
    "note": "discuss + tân ngữ, KHÔNG có “about”",
-   "start": 31.0,
-   "beats": 9,
+   "ex": "This essay will discuss the benefits of online learning.",
+   "exHl": [
+    "discuss the"
+   ],
+   "start": 41.5,
+   "pal": "mint",
    "typingAt": 0,
    "badAt": 0.75,
    "xAt": 2.5,
    "goodAt": 4,
-   "noteAt": 5.5
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "turn on / turn off the light",
+    "meet up with friends",
+    "fun ≠ funny",
+    "discuss something (không “about”)"
+   ],
+   "hl": [
+    "turn on / turn off",
+    "meet up with",
+    "fun ≠ funny",
+    "discuss something"
+   ],
+   "start": 53.5,
+   "pal": "mint",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
   },
   {
    "type": "cta",
@@ -101,14 +165,15 @@
     "Bạn từng nói câu nào?",
     "👇 Comment số câu cho thầy biết nhé!"
    ],
-   "start": 40.0,
+   "start": 62.5,
+   "pal": "sunset",
    "beats": 6,
    "lineAt": [
-    0,
-    0.75
+    0.5,
+    1.25
    ]
   }
  ],
- "totalBeats": 46.0,
+ "totalBeats": 68.5,
  "audio": "v2/v2-2026-12-07-vietlish-1.mp3"
 }

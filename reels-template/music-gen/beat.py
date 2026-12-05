@@ -174,6 +174,34 @@ def sub(m, n, glide_from=None):
     return np.tanh(x * 1.4) * env_adsr(n, 0.004, 0.15, 0.85, 0.03)
 
 
+def epiano(m, n):  # Rhodes kiểu FM
+    t = np.arange(n) / SR
+    f = hz(m)
+    mod = np.sin(2 * np.pi * f * t) * 1.1 * np.exp(-t * 5)
+    x = np.sin(2 * np.pi * f * t + mod) * np.exp(-t * 2.2)
+    return x * np.minimum(t / 0.004, 1)
+
+
+def marimba(m, n):
+    t = np.arange(n) / SR
+    f = hz(m)
+    x = np.sin(2 * np.pi * f * t) + 0.35 * np.sin(2 * np.pi * f * 4 * t) * np.exp(-t * 25)
+    return x * np.exp(-t * 7) * np.minimum(t / 0.002, 1)
+
+
+def square(m, n, duty=0.5):
+    t = np.arange(n) / SR
+    ph = (hz(m) * t) % 1.0
+    return lp(np.where(ph < duty, 1.0, -1.0), 6000) * 0.5
+
+
+def logdrum(m, n):
+    t = np.arange(n) / SR
+    f = hz(m) * (1 + 0.9 * np.exp(-t * 30))
+    x = np.sin(2 * np.pi * np.cumsum(f) / SR)
+    return np.tanh(x * 2.5) * np.exp(-t * 6) * np.minimum(t / 0.002, 1)
+
+
 def bass808(m, n):
     t = np.arange(n) / SR
     f = hz(m) * (1 + 0.6 * np.exp(-t * 40))
@@ -290,6 +318,9 @@ STYLES = {
     "xmas":   dict(drums="four", lead="bell", chords="saw", prog=[0, 3, 4, 0], mode="major", bass="sub", sleigh=True),
     "tet":    dict(drums="dembow", lead="ks_penta", chords="ks", prog=[0, 5, 3, 4], mode="major", bass="808"),
     "future": dict(drums="half", lead="bell", chords="wobble", prog=[3, 4, 2, 5], mode="major", bass="sub"),
+    "house":  dict(drums="house", lead="pluck", chords="epiano", prog=[1, 4, 0, 5], mode="minor", bass="offsub"),
+    "afro":   dict(drums="afro", lead="marimba", chords="marimba", prog=[0, 3, 4, 3], mode="major", bass="log"),
+    "chip":   dict(drums="chip", lead="square", chords="square", prog=[0, 5, 3, 4], mode="major", bass="sub"),
 }
 
 
@@ -402,6 +433,30 @@ def render(spec):
             if pos == 15:
                 put("drum", SN, b, 0.25)
             put("drum", HO if pos == 14 else HC, b, 0.42 if pos % 2 == 0 else 0.25)
+        elif dp == "house":
+            if pos % 4 == 0:
+                put("drum", K, b, 1.0); kick_times.append(b)
+            if pos in (4, 12):
+                put("drum", CL, b, 0.7)
+            if pos % 4 == 2:
+                put("drum", HO, b, 0.55 if not light else 0.3)
+            if not light and pos % 2 == 1:
+                put("drum", HC, b, 0.3)
+        elif dp == "afro":
+            if pos in (0, 6, 8):
+                put("drum", K, b, 0.95); kick_times.append(b)
+            if pos in (0, 3, 6, 10, 12):  # clave 3-2
+                put("drum", RM, b, 0.45)
+            put("drum", SH, b, 0.5 if pos % 4 == 2 else 0.3)
+            if not light and pos in (4, 12):
+                put("drum", CL, b, 0.4)
+        elif dp == "chip":
+            if pos in (0, 8, 10):
+                put("drum", K, b, 0.9); kick_times.append(b)
+            if pos in (4, 12):
+                put("drum", SN, b, 0.7)
+            if pos % 2 == 0:
+                put("drum", HC, b, 0.35)
         elif dp == "half":
             if pos in (0, 10):
                 put("drum", K, b, 1.0); kick_times.append(b)
@@ -458,6 +513,20 @@ def render(spec):
             for off in ([0.5, 1.5, 2.75, 3.5] if not think else [0]):
                 y = chord_pad([m + 12 for m in ch[:3]], int(0.18 * SR), bright) * env_adsr(int(0.18 * SR), 0.003, 0.05, 0.6, 0.05)
                 put("chord", y, b0 + off, 0.75)
+        elif cs == "epiano":
+            offs = [0.5, 1.5, 2.5, 3.5] if not think else [0]
+            for off in offs:
+                for m in ch:
+                    put("chord", lp(epiano(m + 12, int(0.9 * SR)), bright + 1500), b0 + off, 0.22)
+        elif cs == "marimba":
+            arp = [0, 1, 2, 1, 2, 0, 1, 2] if not think else [0, 2]
+            for i, k in enumerate(arp):
+                put("chord", marimba(ch[k] + 12, int(0.5 * SR)), b0 + i * (4 / len(arp)), 0.35)
+        elif cs == "square":
+            arp = [0, 1, 2, 3, 2, 1, 0, 1] if not think else [0]
+            for i, k in enumerate(arp):
+                y = square(ch[k % len(ch)] + 12, int(0.22 * SR), 0.25) * env_adsr(int(0.22 * SR), 0.002, 0.05, 0.5, 0.05)
+                put("chord", lp(y, bright), b0 + i * 0.5, 0.35)
         elif cs == "ks":
             offs = [0, 0.75, 1.5, 2, 2.75, 3.5] if not think else [0, 2]
             for i, off in enumerate(offs):
@@ -469,7 +538,13 @@ def render(spec):
             put("chord", pad, b0, 0.5)
         # bass
         if not think or kd == "think":
-            if st["bass"] == "808":
+            if st["bass"] == "log":
+                for off in ([0, 1.5, 2.5, 3.25] if not think else [0]):
+                    put("bass", logdrum(bass_root + 12, int(0.5 * SR)), b0 + off, 0.75)
+            elif st["bass"] == "offsub":
+                for off in ([0.5, 1.5, 2.5, 3.5] if not think else [0]):
+                    put("bass", sub(bass_root, int((0.4 if not think else 3.8) * spb * SR)), b0 + off, 0.8)
+            elif st["bass"] == "808":
                 for off in ([0, 1.75, 2.5] if not think else [0]):
                     put("bass", bass808(bass_root, int(min(1.5, 1.6 * spb) * SR)), b0 + off, 0.8)
             else:
@@ -494,6 +569,10 @@ def render(spec):
                     m = root + 24 + sc[d % 7] + 12 * (d // 7) - 12
                     if st["lead"] == "bell":
                         y = bell(m + 12, int(0.6 * SR)) * 0.55
+                    elif st["lead"] == "marimba":
+                        y = marimba(m + 12, int(0.5 * SR)) * 0.8
+                    elif st["lead"] == "square":
+                        y = square(m + 12, int(0.25 * SR)) * env_adsr(int(0.25 * SR), 0.002, 0.05, 0.6, 0.05)
                     elif st["lead"] == "ks":
                         y = ks_pluck(m, int(0.6 * SR), 0.996)
                     else:
