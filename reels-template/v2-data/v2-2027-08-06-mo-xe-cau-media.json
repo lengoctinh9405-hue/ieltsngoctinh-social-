@@ -1,0 +1,167 @@
+{
+ "id": "v2-2027-08-06-mo-xe-cau-media",
+ "date": "2027-08-06",
+ "slug": "mo-xe-cau-media",
+ "series": "dissect",
+ "level": "Mind Master",
+ "title": "Mổ xẻ câu Band 8 chủ đề Media – Were… to be… / albeit",
+ "bpm": 110,
+ "style": "pop",
+ "key": "Bb",
+ "seed": 829,
+ "palettes": [
+  "chalk",
+  "cream",
+  "navy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Câu Band 8",
+    "chủ đề Media",
+    "mổ xẻ từng cụm"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "🔍",
+   "sub": "Writing Task 2 – Media & Technology",
+   "start": 0.0,
+   "pal": "chalk",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "dissect",
+   "label": "CÂU 1 – ĐẢO NGỮ ĐIỀU KIỆN",
+   "sentence": "Were social media platforms to be regulated more strictly, the circulation of fake news could be curbed considerably.",
+   "chunks": [
+    {
+     "t": "Were social media platforms",
+     "label": "Đảo ngữ",
+     "vi": "= If social media platforms were… (trang trọng hơn)"
+    },
+    {
+     "t": "to be regulated more strictly",
+     "label": "Bị động",
+     "vi": "được quản lý chặt chẽ hơn"
+    },
+    {
+     "t": "the circulation of fake news",
+     "label": "Cụm danh từ",
+     "vi": "sự lan truyền tin giả"
+    },
+    {
+     "t": "curbed considerably",
+     "label": "Collocation",
+     "vi": "được kiềm chế đáng kể"
+    }
+   ],
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "cream",
+   "chunkAt": [
+    2.5,
+    6.5,
+    10.5,
+    14.5
+   ],
+   "allAt": 18.5,
+   "beats": 22.0,
+   "flash": [
+    18.5
+   ]
+  },
+  {
+   "type": "dissect",
+   "label": "CÂU 2 – RÀO ĐÓN + NHƯỢNG BỘ",
+   "sentence": "Streaming services have arguably democratised access to music, albeit at the cost of artists' earnings.",
+   "chunks": [
+    {
+     "t": "arguably",
+     "label": "Hedging",
+     "vi": "có thể nói là (khẳng định có chừng mực)"
+    },
+    {
+     "t": "democratised access to",
+     "label": "Cụm C1",
+     "vi": "giúp ai cũng tiếp cận được…"
+    },
+    {
+     "t": "albeit",
+     "label": "Liên từ",
+     "vi": "mặc dù (+ cụm từ, không cần mệnh đề)"
+    },
+    {
+     "t": "at the cost of artists' earnings",
+     "label": "Cái giá",
+     "vi": "đánh đổi bằng thu nhập của nghệ sĩ"
+    }
+   ],
+   "n": "2/2",
+   "start": 27.5,
+   "pal": "navy",
+   "chunkAt": [
+    2.5,
+    6.5,
+    10.5,
+    14.5
+   ],
+   "allAt": 18.5,
+   "beats": 22.0,
+   "flash": [
+    18.5
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Were + S + to be + V3, …",
+    "the circulation of fake news",
+    "democratise access to",
+    "albeit + cụm từ"
+   ],
+   "hl": [
+    "Were",
+    "circulation of fake news",
+    "democratise access to",
+    "albeit"
+   ],
+   "title": "4 điểm ăn tiền",
+   "start": 49.5,
+   "pal": "navy",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại cho Writing Task 2",
+    "👇 Thử viết 1 câu với “albeit”!"
+   ],
+   "start": 58.5,
+   "pal": "chalk",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Câu Band 8 chủ đề Media khác câu Band 6 ở đâu? 🔍 Thầy mổ xẻ từng cụm: đảo ngữ điều kiện, cụm danh từ, hedging và “albeit”.\nLưu lại và thử viết 1 câu với “albeit” trong phần bình luận nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• Were social media platforms to be regulated more strictly, the circulation of fake news could be curbed considerably.\n• Streaming services have arguably democratised access to music, albeit at the cost of artists' earnings.\n🔥 Viết lại câu bằng đảo ngữ: “If the government were to ban TikTok, …”",
+ "tags": "#IELTSWriting #WritingTask2",
+ "totalBeats": 64.5,
+ "audio": "v2/v2-2027-08-06-mo-xe-cau-media.mp3"
+}

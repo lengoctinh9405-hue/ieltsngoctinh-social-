@@ -1,0 +1,166 @@
+{
+ "id": "v2-2027-09-11-ai-noi-dung-so-thich-giai-tri",
+ "date": "2027-09-11",
+ "slug": "ai-noi-dung-so-thich-giai-tri",
+ "series": "versus",
+ "level": "Mind Solid",
+ "title": "Ai nói chuẩn hơn? listen to, What time does…, How often",
+ "bpm": 118,
+ "style": "funk",
+ "key": "D",
+ "seed": 218,
+ "palettes": [
+  "lime",
+  "blush",
+  "sky",
+  "peach"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Ai nói",
+    "chuẩn hơn?",
+    "hỏi về sở thích"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🎬",
+   "sub": "3 câu hỏi cơ bản hay sai",
+   "start": 0.0,
+   "pal": "lime",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "versus",
+   "q": "Hỏi gu âm nhạc",
+   "a": {
+    "name": "Toàn",
+    "emoji": "👦",
+    "text": "What kind of music do you listen?"
+   },
+   "b": {
+    "name": "Ly",
+    "emoji": "👧",
+    "text": "What kind of music do you listen to?"
+   },
+   "answer": "b",
+   "explain": "listen TO + nhạc / người nói",
+   "ex": "I often listen to the radio in the car.",
+   "exHl": [
+    "listen to the radio"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "blush",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 13.5,
+   "beats": 19.5,
+   "flash": [
+    13.5
+   ],
+   "explainAt": 15.0,
+   "exAt": 17.0
+  },
+  {
+   "type": "versus",
+   "q": "Hỏi giờ chiếu phim",
+   "a": {
+    "name": "Sơn",
+    "emoji": "🧑",
+    "text": "What time does the film start?"
+   },
+   "b": {
+    "name": "Vân",
+    "emoji": "👩",
+    "text": "What time the film starts?"
+   },
+   "answer": "a",
+   "explain": "Câu hỏi: What time + does + S + V?",
+   "ex": "What time does the concert finish?",
+   "exHl": [
+    "does the concert finish"
+   ],
+   "n": "2/3",
+   "start": 25.0,
+   "pal": "sky",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 13.5,
+   "beats": 19.5,
+   "flash": [
+    13.5
+   ],
+   "explainAt": 15.0,
+   "exAt": 17.0
+  },
+  {
+   "type": "versus",
+   "q": "Hỏi bạn chơi game",
+   "a": {
+    "name": "Kiệt",
+    "emoji": "👦",
+    "text": "How much often do you play video games?"
+   },
+   "b": {
+    "name": "Thảo",
+    "emoji": "👧",
+    "text": "How often do you play video games?"
+   },
+   "answer": "b",
+   "explain": "How often…? = bao lâu một lần",
+   "ex": "How often do you check your phone?",
+   "exHl": [
+    "How often"
+   ],
+   "n": "3/3",
+   "start": 44.5,
+   "pal": "peach",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 13.5,
+   "beats": 19.5,
+   "flash": [
+    13.5
+   ],
+   "explainAt": 15.0,
+   "exAt": 17.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn chọn đúng mấy câu?",
+    "👇 Comment đáp án nhé!"
+   ],
+   "start": 64.0,
+   "pal": "lime",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Ai nói chuẩn hơn? 🎬 3 câu hỏi cơ bản về sở thích giải trí mà nhiều bạn vẫn nói sai.\nComment đáp án của bạn nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• Đúng: Ly – “What kind of music do you listen to?” (listen TO + nhạc / người nói)\n• Đúng: Sơn – “What time does the film start?” (Câu hỏi: What time + does + S + V?)\n• Đúng: Thảo – “How often do you play video games?” (How often…? = bao lâu một lần)\n🔥 Trả lời bằng tiếng Anh: “How often do you watch films?”",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 70.0,
+ "audio": "v2/v2-2027-09-11-ai-noi-dung-so-thich-giai-tri.mp3"
+}

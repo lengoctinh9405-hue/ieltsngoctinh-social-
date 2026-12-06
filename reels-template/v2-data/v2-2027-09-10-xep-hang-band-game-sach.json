@@ -1,0 +1,152 @@
+{
+ "id": "v2-2027-09-10-xep-hang-band-game-sach",
+ "date": "2027-09-10",
+ "slug": "xep-hang-band-game-sach",
+ "series": "rank",
+ "level": "Mind Master",
+ "title": "Xếp hạng Band: câu Task 2 về game bạo lực & Part 3 về sách in",
+ "bpm": 108,
+ "style": "synthwave",
+ "key": "C",
+ "seed": 848,
+ "palettes": [
+  "navy",
+  "graph",
+  "peach",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Xếp hạng Band",
+    "bản Band 7+",
+    "câu nào thắng?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🏅",
+   "sub": "Hedging & lập luận Part 3",
+   "start": 0.0,
+   "pal": "navy",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "rank",
+   "question": "Câu Task 2 về game bạo lực – xếp thấp → cao",
+   "items": [
+    {
+     "t": "Video games make children violent.",
+     "band": "5",
+     "why": "khẳng định tuyệt đối"
+    },
+    {
+     "t": "Some people think video games can make children more aggressive.",
+     "band": "6",
+     "why": "có rào đón, còn đơn giản"
+    },
+    {
+     "t": "There is little conclusive evidence that violent video games directly cause aggression in children.",
+     "band": "7.5",
+     "why": "hedging chính xác, học thuật",
+     "hl": [
+      "little conclusive evidence",
+      "directly cause"
+     ]
+    }
+   ],
+   "order": [
+    1,
+    2,
+    0
+   ],
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "graph",
+   "itemAt": [
+    1.25,
+    2.0,
+    2.75
+   ],
+   "thinkAt": 3.75,
+   "revealAt": 13.75,
+   "beats": 22.25,
+   "flash": [
+    13.75
+   ],
+   "whyAt": 15.25
+  },
+  {
+   "type": "rank",
+   "question": "“Will printed books disappear?” (Part 3)",
+   "items": [
+    {
+     "t": "Yes, because everyone uses phones now.",
+     "band": "5",
+     "why": "tuyệt đối, lý do yếu"
+    },
+    {
+     "t": "I don't think so, because many people still enjoy printed books.",
+     "band": "6.5",
+     "why": "rõ ràng, có lý do"
+    },
+    {
+     "t": "I doubt it – print and digital formats will probably coexist for decades to come.",
+     "band": "7.5",
+     "why": "tự nhiên, dự đoán có chừng mực",
+     "hl": [
+      "I doubt it",
+      "coexist",
+      "for decades to come"
+     ]
+    }
+   ],
+   "order": [
+    2,
+    0,
+    1
+   ],
+   "n": "2/2",
+   "start": 27.75,
+   "pal": "peach",
+   "itemAt": [
+    1.25,
+    2.0,
+    2.75
+   ],
+   "thinkAt": 3.75,
+   "revealAt": 13.75,
+   "beats": 22.25,
+   "flash": [
+    13.75
+   ],
+   "whyAt": 15.25
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn xếp đúng không?",
+    "👇 Comment thứ tự của bạn!"
+   ],
+   "start": 50.0,
+   "pal": "navy",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Xếp hạng Band – bản Band 7+ 🏅 1 câu Task 2 về game bạo lực và 1 câu trả lời Part 3 về sách in: câu nào lập luận thuyết phục nhất?\nComment thứ tự bạn đoán nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nBand 5: Video games make children violent. → Band 6: Some people think video games can make children more aggressive. → Band 7.5: There is little conclusive evidence that violent video games directly cause aggression in children.\nBand 5: Yes, because everyone uses phones now. → Band 6.5: I don't think so, because many people still enjoy printed books. → Band 7.5: I doubt it – print and digital formats will probably coexist for decades to come.\n🔥 Nâng cấp câu “Social media makes people lonely.” lên Band 7+!",
+ "tags": "#IELTSWriting #IELTSSpeaking",
+ "totalBeats": 56.0,
+ "audio": "v2/v2-2027-09-10-xep-hang-band-game-sach.mp3"
+}

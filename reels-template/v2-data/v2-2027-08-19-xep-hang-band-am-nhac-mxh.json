@@ -1,0 +1,151 @@
+{
+ "id": "v2-2027-08-19-xep-hang-band-am-nhac-mxh",
+ "date": "2027-08-19",
+ "slug": "xep-hang-band-am-nhac-mxh",
+ "series": "rank",
+ "level": "Mind Boost",
+ "title": "Xếp hạng Band: Speaking về âm nhạc & câu Task 2 về mạng xã hội",
+ "bpm": 108,
+ "style": "funk",
+ "key": "G",
+ "seed": 304,
+ "palettes": [
+  "peach",
+  "graph",
+  "mint",
+  "navy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Xếp hạng Band",
+    "câu nào",
+    "điểm cao nhất?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🏅",
+   "sub": "Đoán trước rồi xem đáp án",
+   "start": 0.0,
+   "pal": "peach",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "rank",
+   "question": "“Do you like listening to music?” – xếp thấp → cao",
+   "items": [
+    {
+     "t": "Yes, I like music very much.",
+     "band": "5",
+     "why": "đúng nhưng chung chung"
+    },
+    {
+     "t": "Yes, I listen to music every day, especially pop.",
+     "band": "6",
+     "why": "có chi tiết, còn đơn giản"
+    },
+    {
+     "t": "Absolutely – indie music helps me wind down after a long day at school.",
+     "band": "7",
+     "why": "tự nhiên, có lý do",
+     "hl": [
+      "Absolutely",
+      "wind down"
+     ]
+    }
+   ],
+   "order": [
+    1,
+    2,
+    0
+   ],
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "graph",
+   "itemAt": [
+    1.25,
+    2.0,
+    2.75
+   ],
+   "thinkAt": 3.75,
+   "revealAt": 13.75,
+   "beats": 22.25,
+   "flash": [
+    13.75
+   ],
+   "whyAt": 15.25
+  },
+  {
+   "type": "rank",
+   "question": "Câu Task 2 về mạng xã hội – xếp thấp → cao",
+   "items": [
+    {
+     "t": "Social media is bad for young people.",
+     "band": "5",
+     "why": "chung chung, tuyệt đối"
+    },
+    {
+     "t": "Social media can have negative effects on young people.",
+     "band": "6",
+     "why": "rõ hơn, có rào đón"
+    },
+    {
+     "t": "Spending hours on social media can undermine teenagers' self-esteem.",
+     "band": "7.5",
+     "why": "cụ thể, từ vựng chính xác",
+     "hl": [
+      "undermine",
+      "self-esteem"
+     ]
+    }
+   ],
+   "order": [
+    2,
+    0,
+    1
+   ],
+   "n": "2/2",
+   "start": 27.75,
+   "pal": "mint",
+   "itemAt": [
+    1.25,
+    2.0,
+    2.75
+   ],
+   "thinkAt": 3.75,
+   "revealAt": 13.75,
+   "beats": 22.25,
+   "flash": [
+    13.75
+   ],
+   "whyAt": 15.25
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn xếp đúng không?",
+    "👇 Comment thứ tự của bạn!"
+   ],
+   "start": 50.0,
+   "pal": "peach",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Xếp hạng Band: câu nào điểm cao nhất? 🏅 1 câu trả lời Speaking về âm nhạc và 1 câu Writing Task 2 về mạng xã hội.\nComment thứ tự bạn đoán trước khi xem đáp án nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nBand 5: Yes, I like music very much. → Band 6: Yes, I listen to music every day, especially pop. → Band 7: Absolutely – indie music helps me wind down after a long day at school.\nBand 5: Social media is bad for young people. → Band 6: Social media can have negative effects on young people. → Band 7.5: Spending hours on social media can undermine teenagers' self-esteem.\n🔥 Nâng cấp câu “I like games very much.” lên Band 7!",
+ "tags": "#IELTSSpeaking #IELTSWriting",
+ "totalBeats": 56.0,
+ "audio": "v2/v2-2027-08-19-xep-hang-band-am-nhac-mxh.mp3"
+}

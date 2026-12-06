@@ -1,0 +1,166 @@
+{
+ "id": "v2-2027-08-10-ai-noi-dung-giai-tri",
+ "date": "2027-08-10",
+ "slug": "ai-noi-dung-giai-tri",
+ "series": "versus",
+ "level": "Mind Boost",
+ "title": "Ai nói chuẩn hơn? came across, sold out, turn down",
+ "bpm": 120,
+ "style": "latin",
+ "key": "G",
+ "seed": 849,
+ "palettes": [
+  "lime",
+  "sky",
+  "blush",
+  "peach"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Ai nói",
+    "chuẩn hơn?",
+    "bản giải trí!"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "⚔️",
+   "sub": "3 tình huống về video, concert, nhạc",
+   "start": 0.0,
+   "pal": "lime",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "versus",
+   "q": "Kể về video vừa xem",
+   "a": {
+    "name": "Phúc",
+    "emoji": "👦",
+    "text": "I came across this video on TikTok."
+   },
+   "b": {
+    "name": "Ngân",
+    "emoji": "👧",
+    "text": "I met this video on TikTok."
+   },
+   "answer": "a",
+   "explain": "come across = tình cờ thấy, tình cờ gặp",
+   "ex": "I came across an interesting article yesterday.",
+   "exHl": [
+    "came across"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "sky",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 13.5,
+   "beats": 19.5,
+   "flash": [
+    13.5
+   ],
+   "explainAt": 15.0,
+   "exAt": 17.0
+  },
+  {
+   "type": "versus",
+   "q": "Kể chuyện săn vé concert",
+   "a": {
+    "name": "Bảo",
+    "emoji": "🧑",
+    "text": "The tickets were sold off in ten minutes."
+   },
+   "b": {
+    "name": "Trang",
+    "emoji": "👩",
+    "text": "The tickets sold out in ten minutes."
+   },
+   "answer": "b",
+   "explain": "sell out = bán hết • sell off = bán tháo, bán rẻ",
+   "ex": "The show is completely sold out.",
+   "exHl": [
+    "sold out"
+   ],
+   "n": "2/3",
+   "start": 25.0,
+   "pal": "blush",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 13.5,
+   "beats": 19.5,
+   "flash": [
+    13.5
+   ],
+   "explainAt": 15.0,
+   "exAt": 17.0
+  },
+  {
+   "type": "versus",
+   "q": "Nhờ bạn vặn nhỏ nhạc",
+   "a": {
+    "name": "Khôi",
+    "emoji": "👦",
+    "text": "Can you turn the music small?"
+   },
+   "b": {
+    "name": "Hân",
+    "emoji": "👧",
+    "text": "Can you turn the music down?"
+   },
+   "answer": "b",
+   "explain": "turn down = vặn nhỏ • turn up = vặn to",
+   "ex": "Turn it up – I love this song!",
+   "exHl": [
+    "Turn it up"
+   ],
+   "n": "3/3",
+   "start": 44.5,
+   "pal": "peach",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 13.5,
+   "beats": 19.5,
+   "flash": [
+    13.5
+   ],
+   "explainAt": 15.0,
+   "exAt": 17.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn chọn đúng mấy câu?",
+    "👇 Comment đáp án nhé!"
+   ],
+   "start": 64.0,
+   "pal": "lime",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Ai nói chuẩn hơn? – bản giải trí ⚔️ 3 tình huống quen thuộc: lướt TikTok, săn vé concert, nhờ bạn vặn nhỏ nhạc.\nComment đáp án của bạn nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• Đúng: Phúc – “I came across this video on TikTok.” (come across = tình cờ thấy, tình cờ gặp)\n• Đúng: Trang – “The tickets sold out in ten minutes.” (sell out = bán hết • sell off = bán tháo, bán rẻ)\n• Đúng: Hân – “Can you turn the music down?” (turn down = vặn nhỏ • turn up = vặn to)\n🔥 Kể bằng 1 câu về thứ bạn “came across” trên mạng gần đây!",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 70.0,
+ "audio": "v2/v2-2027-08-10-ai-noi-dung-giai-tri.mp3"
+}

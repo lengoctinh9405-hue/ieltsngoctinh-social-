@@ -1,0 +1,151 @@
+{
+ "id": "v2-2027-08-26-sai-o-dau-c1-truyen-thong",
+ "date": "2027-08-26",
+ "slug": "sai-o-dau-c1-truyen-thong",
+ "series": "spot",
+ "level": "Mind Master",
+ "title": "Sai ở đâu? Never before, would rather, which – bẫy Band 7+",
+ "bpm": 120,
+ "style": "funk",
+ "key": "G",
+ "seed": 768,
+ "palettes": [
+  "sky",
+  "sunset",
+  "mint",
+  "peach"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Sai ở đâu?",
+    "bẫy Band 7+",
+    "chủ đề Media"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🕵️",
+   "sub": "Mỗi câu 1 lỗi – cấu trúc C1",
+   "start": 0.0,
+   "pal": "sky",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "spot",
+   "context": "Writing Task 2",
+   "sentence": "Never before [teenagers_have_had|have_teenagers_had] such easy access to information.",
+   "bad": "teenagers have had",
+   "good": "have teenagers had",
+   "explain": "Never before đứng đầu câu → đảo ngữ: Never before have + S + V3",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "sunset",
+   "wordAt": [
+    0.5,
+    0.7,
+    0.9,
+    1.1,
+    1.3,
+    1.5,
+    1.7000000000000002,
+    1.9000000000000001
+   ],
+   "thinkAt": 2.6500000000000004,
+   "revealAt": 12.65,
+   "beats": 19.65,
+   "flash": [
+    12.65
+   ],
+   "fixAt": 13.65,
+   "explainAt": 15.15
+  },
+  {
+   "type": "spot",
+   "context": "Speaking",
+   "sentence": "I'd rather you [don't_post|didn't_post] photos of me online.",
+   "bad": "don't post",
+   "good": "didn't post",
+   "explain": "would rather + người khác + V quá khứ (mong ai đó làm/không làm)",
+   "n": "2/3",
+   "start": 25.15,
+   "pal": "mint",
+   "wordAt": [
+    0.5,
+    0.7,
+    0.9,
+    1.1,
+    1.3,
+    1.5,
+    1.7000000000000002,
+    1.9000000000000001
+   ],
+   "thinkAt": 2.6500000000000004,
+   "revealAt": 12.65,
+   "beats": 19.65,
+   "flash": [
+    12.65
+   ],
+   "fixAt": 13.65,
+   "explainAt": 15.15
+  },
+  {
+   "type": "spot",
+   "context": "Writing / Speaking",
+   "sentence": "The film, [that|which] was released in 2025, won several international awards.",
+   "bad": "that",
+   "good": "which",
+   "explain": "Mệnh đề có dấu phẩy (không xác định) → which, không dùng that",
+   "n": "3/3",
+   "start": 44.8,
+   "pal": "peach",
+   "wordAt": [
+    0.5,
+    0.7,
+    0.9,
+    1.1,
+    1.3,
+    1.5,
+    1.7000000000000002,
+    1.9000000000000001,
+    2.1,
+    2.3,
+    2.5
+   ],
+   "thinkAt": 3.25,
+   "revealAt": 13.25,
+   "beats": 20.25,
+   "flash": [
+    13.25
+   ],
+   "fixAt": 14.25,
+   "explainAt": 15.75
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn tìm đúng mấy lỗi?",
+    "👇 Comment 1/3, 2/3 hay 3/3!"
+   ],
+   "start": 65.05,
+   "pal": "sky",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Sai ở đâu? – bẫy Band 7+ 🕵️ 3 cấu trúc C1 rất “sang” nhưng cũng rất dễ sai: đảo ngữ với Never before, would rather, mệnh đề which.\nComment số lỗi bạn tìm được nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• teenagers have had ❌ → have teenagers had ✅ (Never before đứng đầu câu → đảo ngữ: Never before have + S + V3)\n• don't post ❌ → didn't post ✅ (would rather + người khác + V quá khứ (mong ai đó làm/không làm))\n• that ❌ → which ✅ (Mệnh đề có dấu phẩy (không xác định) → which, không dùng that)\n🔥 Hoàn thành câu: “I'd rather you ___ (not share) my photos.”",
+ "tags": "#IELTSWriting #NguPhapIELTS",
+ "totalBeats": 71.05,
+ "audio": "v2/v2-2027-08-26-sai-o-dau-c1-truyen-thong.mp3"
+}

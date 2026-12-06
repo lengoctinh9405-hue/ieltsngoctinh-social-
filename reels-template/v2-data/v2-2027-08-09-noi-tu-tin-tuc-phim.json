@@ -1,0 +1,174 @@
+{
+ "id": "v2-2027-08-09-noi-tu-tin-tuc-phim",
+ "date": "2027-08-09",
+ "slug": "noi-tu-tin-tuc-phim",
+ "series": "match",
+ "level": "Mind Boost",
+ "title": "Nối từ: tin tức – mạng xã hội & phim ảnh",
+ "bpm": 112,
+ "style": "amapiano",
+ "key": "D",
+ "seed": 527,
+ "palettes": [
+  "ocean",
+  "candy",
+  "lemon"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Nối từ",
+    "với nghĩa",
+    "4 giây thôi!"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🔗",
+   "sub": "Tin tức, mạng xã hội & phim ảnh",
+   "start": 0.0,
+   "pal": "ocean",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "match",
+   "title": "Tin tức & mạng xã hội",
+   "pairs": [
+    [
+     "breaking news",
+     "tin nóng, tin khẩn"
+    ],
+    [
+     "clickbait",
+     "tiêu đề câu view"
+    ],
+    [
+     "cyberbullying",
+     "bắt nạt qua mạng"
+    ],
+    [
+     "privacy settings",
+     "cài đặt quyền riêng tư"
+    ]
+   ],
+   "order": [
+    2,
+    0,
+    3,
+    1
+   ],
+   "note": "Clickbait headlines often exaggerate the truth.",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "candy",
+   "leftAt": [
+    0.75,
+    1.15,
+    1.55,
+    1.9500000000000002
+   ],
+   "rightAt": [
+    2.55,
+    2.95,
+    3.35,
+    3.7500000000000004
+   ],
+   "thinkAt": 4.5,
+   "revealAt": 14.0,
+   "beats": 23.0,
+   "flash": [
+    14.0
+   ],
+   "lineAt": [
+    14.0,
+    14.75,
+    15.5,
+    16.25
+   ],
+   "noteAt": 17.75
+  },
+  {
+   "type": "match",
+   "title": "Phim ảnh",
+   "pairs": [
+    [
+     "a sequel",
+     "phần tiếp theo"
+    ],
+    [
+     "a spoiler",
+     "tiết lộ nội dung phim"
+    ],
+    [
+     "a soundtrack",
+     "nhạc phim"
+    ],
+    [
+     "a cliffhanger",
+     "cái kết bỏ lửng"
+    ]
+   ],
+   "order": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "note": "No spoilers, please – I haven't seen it yet!",
+   "n": "2/2",
+   "start": 28.5,
+   "pal": "lemon",
+   "leftAt": [
+    0.75,
+    1.15,
+    1.55,
+    1.9500000000000002
+   ],
+   "rightAt": [
+    2.55,
+    2.95,
+    3.35,
+    3.7500000000000004
+   ],
+   "thinkAt": 4.5,
+   "revealAt": 14.0,
+   "beats": 23.0,
+   "flash": [
+    14.0
+   ],
+   "lineAt": [
+    14.0,
+    14.75,
+    15.5,
+    16.25
+   ],
+   "noteAt": 17.75
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn nối đúng mấy cặp?",
+    "👇 Comment số cặp đúng!"
+   ],
+   "start": 51.5,
+   "pal": "ocean",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Nối từ với nghĩa trong 4 giây 🔗 8 từ về tin tức, mạng xã hội và phim ảnh – dùng ngay cho Speaking chủ đề Media.\nComment số cặp bạn nối đúng nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nbreaking news = tin nóng, tin khẩn • clickbait = tiêu đề câu view • cyberbullying = bắt nạt qua mạng • privacy settings = cài đặt quyền riêng tư\na sequel = phần tiếp theo • a spoiler = tiết lộ nội dung phim • a soundtrack = nhạc phim • a cliffhanger = cái kết bỏ lửng\n🔥 Kể 1 bộ phim có “a cliffhanger” khiến bạn ấm ức nhất!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 57.5,
+ "audio": "v2/v2-2027-08-09-noi-tu-tin-tuc-phim.mp3"
+}

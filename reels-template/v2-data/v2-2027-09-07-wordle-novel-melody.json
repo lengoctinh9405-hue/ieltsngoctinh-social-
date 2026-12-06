@@ -1,0 +1,136 @@
+{
+ "id": "v2-2027-09-07-wordle-novel-melody",
+ "date": "2027-09-07",
+ "slug": "wordle-novel-melody",
+ "series": "wordle",
+ "level": "Mind Boost",
+ "title": "Đoán từ kiểu Wordle: novel & melody",
+ "bpm": 124,
+ "style": "chip",
+ "key": "D",
+ "seed": 646,
+ "palettes": [
+  "lime",
+  "navy",
+  "peach",
+  "candy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Wordle IELTS",
+    "chủ đề Arts",
+    "đoán từ qua ô màu!"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "🟩",
+   "sub": "1 từ 5 chữ + 1 từ 6 chữ",
+   "start": 0.0,
+   "pal": "lime",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "wordle",
+   "answer": "NOVEL",
+   "guesses": [
+    "NOBLE",
+    "MODEL"
+   ],
+   "hint": "tiểu thuyết (danh từ)",
+   "vi": "tiểu thuyết",
+   "ex": "Her latest novel has been adapted into a film.",
+   "exHl": "adapted into a film",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "navy",
+   "rowAt": [
+    0.75,
+    2.75
+   ],
+   "hintAt": 4.75,
+   "thinkAt": 5.5,
+   "revealAt": 16.0,
+   "beats": 24.25,
+   "flash": [
+    16.0
+   ],
+   "viAt": 18.25,
+   "exAt": 20.0
+  },
+  {
+   "type": "wordle",
+   "answer": "MELODY",
+   "guesses": [
+    "MEMORY",
+    "MELTED"
+   ],
+   "hint": "giai điệu (danh từ)",
+   "vi": "giai điệu",
+   "ex": "The song has a simple but memorable melody.",
+   "exHl": "memorable melody",
+   "n": "2/2",
+   "start": 29.75,
+   "pal": "peach",
+   "rowAt": [
+    0.75,
+    3.0
+   ],
+   "hintAt": 5.25,
+   "thinkAt": 6.0,
+   "revealAt": 16.5,
+   "beats": 25.0,
+   "flash": [
+    16.5
+   ],
+   "viAt": 19.0,
+   "exAt": 20.75
+  },
+  {
+   "type": "recap",
+   "items": [
+    "a novel adapted into a film",
+    "a simple but memorable melody"
+   ],
+   "hl": [
+    "adapted into a film",
+    "memorable melody"
+   ],
+   "title": "Lưu lại 2 từ",
+   "start": 54.75,
+   "pal": "candy",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đoán ra ở lượt mấy?",
+    "👇 Comment đáp án nhé!"
+   ],
+   "start": 61.75,
+   "pal": "lime",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Wordle IELTS chủ đề Arts 🟩 2 từ cực hợp khi nói về sách, phim và âm nhạc trong Speaking.\nBạn đoán ra ở lượt mấy? Comment nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n🟩 NOVEL – tiểu thuyết\n🟩 MELODY – giai điệu\n🔥 Kể 1 cuốn tiểu thuyết từng được “adapted into a film” mà bạn biết!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 67.75,
+ "audio": "v2/v2-2027-09-07-wordle-novel-melody.mp3"
+}

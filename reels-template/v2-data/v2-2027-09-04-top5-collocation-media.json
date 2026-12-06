@@ -1,0 +1,150 @@
+{
+ "id": "v2-2027-09-04-top5-collocation-media",
+ "date": "2027-09-04",
+ "slug": "top5-collocation-media",
+ "series": "top5",
+ "level": "Mind Boost",
+ "title": "Top 5 collocation chủ đề Media cho Writing Task 2",
+ "bpm": 118,
+ "style": "citypop",
+ "key": "E",
+ "seed": 881,
+ "palettes": [
+  "peach",
+  "navy",
+  "candy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "5 collocation",
+    "chủ đề Media",
+    "viết Task 2 là dùng!"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "📰",
+   "sub": "Truyền thông & người nổi tiếng",
+   "start": 0.0,
+   "pal": "peach",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "top5",
+   "title": "5 cụm “ăn điểm” chủ đề Media",
+   "items": [
+    {
+     "t": "extensive media coverage",
+     "sub": "→ sự đưa tin rộng rãi"
+    },
+    {
+     "t": "a reliable source of information",
+     "sub": "→ nguồn tin đáng tin cậy"
+    },
+    {
+     "t": "public figures",
+     "sub": "→ người của công chúng"
+    },
+    {
+     "t": "invade someone's privacy",
+     "sub": "→ xâm phạm đời tư"
+    },
+    {
+     "t": "targeted advertising",
+     "sub": "→ quảng cáo nhắm đúng đối tượng"
+    }
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "navy",
+   "itemAt": [
+    1.5,
+    4.0,
+    6.5,
+    9.0,
+    11.5
+   ],
+   "beats": 15.5,
+   "flash": [
+    11.5
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "The scandal received extensive media ___.",
+   "options": [
+    "coverage",
+    "cover"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "media coverage = sự đưa tin của báo chí",
+   "n": "2/3",
+   "start": 21.0,
+   "pal": "candy",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 12.0,
+   "explainAt": 13.5,
+   "beats": 17.0,
+   "flash": [
+    12.0
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Paparazzi often ___ celebrities' privacy.",
+   "options": [
+    "invade",
+    "attack"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "invade someone's privacy = xâm phạm đời tư",
+   "n": "3/3",
+   "start": 38.0,
+   "pal": "navy",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 12.0,
+   "explainAt": 13.5,
+   "beats": 17.0,
+   "flash": [
+    12.0
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại cho Writing Task 2",
+    "👇 Comment 1 câu với “public figures”"
+   ],
+   "start": 55.0,
+   "pal": "peach",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "5 collocation chủ đề Media cho Writing Task 2 📰 Đề về báo chí, người nổi tiếng, quảng cáo là dùng được ngay.\nComment 1 câu với “public figures” nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nextensive media coverage → sự đưa tin rộng rãi • a reliable source of information → nguồn tin đáng tin cậy • public figures → người của công chúng • invade someone's privacy → xâm phạm đời tư • targeted advertising → quảng cáo nhắm đúng đối tượng\n• The scandal received extensive media coverage.\n• Paparazzi often invade celebrities' privacy.\n🔥 Viết 1 câu Task 2 với “targeted advertising”!",
+ "tags": "#IELTSWriting #HocIELTS",
+ "totalBeats": 61.0,
+ "audio": "v2/v2-2027-09-04-top5-collocation-media.mp3"
+}

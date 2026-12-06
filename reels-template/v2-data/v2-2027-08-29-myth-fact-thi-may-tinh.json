@@ -1,0 +1,133 @@
+{
+ "id": "v2-2027-08-29-myth-fact-thi-may-tinh",
+ "date": "2027-08-29",
+ "slug": "myth-fact-thi-may-tinh",
+ "series": "myth",
+ "level": "Mind Boost",
+ "title": "Myth hay Fact: thi IELTS trên máy tính – Listening & Reading",
+ "bpm": 120,
+ "style": "pop",
+ "key": "D",
+ "seed": 141,
+ "palettes": [
+  "lemon",
+  "navy",
+  "blush",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "MYTH",
+    "hay FACT?",
+    "thi IELTS trên máy tính"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "💻",
+   "sub": "Đoán trước rồi xem đáp án",
+   "start": 0.0,
+   "pal": "lemon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "myth",
+   "claim": "Thi IELTS trên máy tính, Listening cũng có 10 phút chép đáp án như thi giấy.",
+   "answer": "MYTH",
+   "explain": [
+    "Thi giấy: có 10 phút chép đáp án sang phiếu trả lời.",
+    "Thi máy tính: gõ đáp án trực tiếp, chỉ có 2 phút kiểm tra lại.",
+    "Chọn thi máy thì luyện gõ đáp án ngay khi nghe."
+   ],
+   "source": "ielts.org – IELTS on computer",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "navy",
+   "btnAt": 2,
+   "thinkAt": 2.5,
+   "revealAt": 12.5,
+   "explainAt": [
+    14.0,
+    15.5,
+    17.0
+   ],
+   "sourceAt": 18.5,
+   "beats": 22.0,
+   "flash": [
+    12.5
+   ]
+  },
+  {
+   "type": "myth",
+   "claim": "Thi Reading trên máy tính, bạn vẫn tô sáng (highlight) được từ khoá trong bài đọc.",
+   "answer": "FACT",
+   "explain": [
+    "Bôi đen từ trên màn hình là highlight được.",
+    "Rất hữu ích để đánh dấu tên riêng, số liệu, từ khoá.",
+    "Luyện thử trên giao diện thi máy trước ngày thi."
+   ],
+   "source": "ielts.org – IELTS on computer",
+   "n": "2/2",
+   "start": 27.5,
+   "pal": "blush",
+   "btnAt": 2,
+   "thinkAt": 2.5,
+   "revealAt": 12.5,
+   "explainAt": [
+    14.0,
+    15.5,
+    17.0
+   ],
+   "sourceAt": 18.5,
+   "beats": 22.0,
+   "flash": [
+    12.5
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Thi máy: Listening chỉ có 2 phút kiểm tra lại",
+    "Thi máy: Reading vẫn highlight được từ khoá"
+   ],
+   "hl": [
+    "2 phút",
+    "highlight"
+   ],
+   "start": 49.5,
+   "pal": "mint",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đoán đúng cả 2 không?",
+    "👇 Comment MYTH/FACT của bạn!"
+   ],
+   "start": 56.5,
+   "pal": "lemon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "MYTH hay FACT? 💻 2 điều nhiều bạn hiểu nhầm khi chọn thi IELTS trên máy tính: thời gian chép đáp án Listening và cách đánh dấu từ khoá ở Reading.\nĐoán trước rồi comment nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• “Thi IELTS trên máy tính, Listening cũng có 10 phút chép đáp án như thi giấy.” → MYTH\n• “Thi Reading trên máy tính, bạn vẫn tô sáng (highlight) được từ khoá trong bài đọc.” → FACT\n🔥 Bạn định thi IELTS trên giấy hay trên máy? Vì sao?",
+ "tags": "#HocIELTS #IELTS",
+ "totalBeats": 62.5,
+ "audio": "v2/v2-2027-08-29-myth-fact-thi-may-tinh.mp3"
+}

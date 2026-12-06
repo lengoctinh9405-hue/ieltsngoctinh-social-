@@ -1,0 +1,136 @@
+{
+ "id": "v2-2027-08-22-wordle-movie-phone",
+ "date": "2027-08-22",
+ "slug": "wordle-movie-phone",
+ "series": "wordle",
+ "level": "Mind Solid",
+ "title": "Đoán từ 5 chữ kiểu Wordle: movie & phone",
+ "bpm": 122,
+ "style": "chip",
+ "key": "D",
+ "seed": 88,
+ "palettes": [
+  "neon",
+  "peach",
+  "forest",
+  "sky"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Wordle IELTS",
+    "bản dễ thở",
+    "đoán từ 5 chữ!"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "🟨",
+   "sub": "2 từ quen thuộc cho Speaking Part 1",
+   "start": 0.0,
+   "pal": "neon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "wordle",
+   "answer": "MOVIE",
+   "guesses": [
+    "MOUSE",
+    "MONEY"
+   ],
+   "hint": "bộ phim (danh từ)",
+   "vi": "bộ phim",
+   "ex": "We watched a horror movie at the weekend.",
+   "exHl": "horror movie",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "peach",
+   "rowAt": [
+    0.75,
+    2.75
+   ],
+   "hintAt": 4.75,
+   "thinkAt": 5.5,
+   "revealAt": 15.5,
+   "beats": 23.75,
+   "flash": [
+    15.5
+   ],
+   "viAt": 17.75,
+   "exAt": 19.5
+  },
+  {
+   "type": "wordle",
+   "answer": "PHONE",
+   "guesses": [
+    "PHASE",
+    "PHOTO"
+   ],
+   "hint": "điện thoại (danh từ)",
+   "vi": "điện thoại",
+   "ex": "I try not to use my phone after 10 p.m.",
+   "exHl": "use my phone",
+   "n": "2/2",
+   "start": 29.25,
+   "pal": "forest",
+   "rowAt": [
+    0.75,
+    2.75
+   ],
+   "hintAt": 4.75,
+   "thinkAt": 5.5,
+   "revealAt": 15.5,
+   "beats": 23.75,
+   "flash": [
+    15.5
+   ],
+   "viAt": 17.75,
+   "exAt": 19.5
+  },
+  {
+   "type": "recap",
+   "items": [
+    "watch a movie / a horror movie",
+    "use my phone / charge my phone"
+   ],
+   "hl": [
+    "horror movie",
+    "use my phone"
+   ],
+   "title": "Lưu lại 2 từ",
+   "start": 53.0,
+   "pal": "sky",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đoán ra ở lượt mấy?",
+    "👇 Comment đáp án nhé!"
+   ],
+   "start": 60.0,
+   "pal": "neon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Wordle IELTS bản dễ thở 🟨 2 từ 5 chữ cái cực quen – nhưng bạn có đoán ra trong 2 lượt không?\nComment đáp án và số lượt của bạn nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n🟩 MOVIE – bộ phim\n🟩 PHONE – điện thoại\n🔥 Trả lời “What kind of movies do you like?” bằng 1 câu!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 66.0,
+ "audio": "v2/v2-2027-08-22-wordle-movie-phone.mp3"
+}

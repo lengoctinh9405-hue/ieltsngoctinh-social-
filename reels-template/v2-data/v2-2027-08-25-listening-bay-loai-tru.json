@@ -1,0 +1,186 @@
+{
+ "id": "v2-2027-08-25-listening-bay-loai-tru",
+ "date": "2027-08-25",
+ "slug": "listening-bay-loai-tru",
+ "series": "listening",
+ "level": "Mind Boost",
+ "title": "Bẫy Listening: loại trừ đáp án & phí cộng thêm",
+ "bpm": 116,
+ "style": "pop",
+ "key": "C",
+ "seed": 443,
+ "palettes": [
+  "navy",
+  "cream",
+  "lemon",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Nghe thấy rồi",
+    "mà vẫn sai?",
+    "2 bẫy Listening nữa!"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🎧",
+   "sub": "Đọc lời thoại – đoán đáp án",
+   "start": 0.0,
+   "pal": "navy",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "evidence",
+   "label": "LISTENING • BẪY LOẠI TRỪ",
+   "mode": "transcript",
+   "lines": [
+    {
+     "who": "A",
+     "name": "Staff",
+     "text": "We run guitar, piano and drum classes for teenagers."
+    },
+    {
+     "who": "B",
+     "name": "Student",
+     "text": "I'm sixteen. Can I join the guitar class?"
+    },
+    {
+     "who": "A",
+     "name": "Staff",
+     "text": "Sorry, guitar is full this term, and drums are only for students over eighteen."
+    }
+   ],
+   "question": "Which class can the student join?",
+   "options": [
+    "Guitar",
+    "Piano",
+    "Drums"
+   ],
+   "answer": 1,
+   "evidence": "drums are only for students over eighteen",
+   "trap": "guitar is full",
+   "explain": "Guitar đã kín chỗ, trống chỉ dành cho người trên 18 → chỉ còn Piano.",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "cream",
+   "lineAt": [
+    0.5,
+    1.75,
+    3.0
+   ],
+   "qAt": 4.75,
+   "optAt": [
+    5.5,
+    5.9,
+    6.3
+   ],
+   "thinkAt": 6.75,
+   "revealAt": 16.25,
+   "explainAt": 17.75,
+   "beats": 23.25,
+   "flash": [
+    16.25
+   ]
+  },
+  {
+   "type": "evidence",
+   "label": "LISTENING • BẪY CỘNG THÊM",
+   "mode": "transcript",
+   "lines": [
+    {
+     "who": "A",
+     "name": "Staff",
+     "text": "Concert tickets are £15 each."
+    },
+    {
+     "who": "B",
+     "name": "Student",
+     "text": "Great. Can I book online?"
+    },
+    {
+     "who": "A",
+     "name": "Staff",
+     "text": "Yes, but there's a £2 booking fee on top of that."
+    }
+   ],
+   "question": "How much will the student pay online?",
+   "options": [
+    "£15",
+    "£17",
+    "£13"
+   ],
+   "answer": 1,
+   "evidence": "a £2 booking fee on top of that",
+   "trap": "£15 each",
+   "explain": "£15 + phí đặt vé £2 → £17. “on top of that” = cộng thêm.",
+   "n": "2/2",
+   "start": 28.75,
+   "pal": "lemon",
+   "lineAt": [
+    0.5,
+    1.75,
+    3.0
+   ],
+   "qAt": 4.75,
+   "optAt": [
+    5.5,
+    5.9,
+    6.3
+   ],
+   "thinkAt": 6.75,
+   "revealAt": 16.25,
+   "explainAt": 17.75,
+   "beats": 23.25,
+   "flash": [
+    16.25
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Bẫy loại trừ: full, only for… → gạch dần",
+    "Bẫy cộng thêm: fee, extra, on top of → cộng lại"
+   ],
+   "hl": [
+    "full, only for",
+    "fee, extra, on top of"
+   ],
+   "title": "Nhớ 2 bẫy này",
+   "start": 52.0,
+   "pal": "mint",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn có bị “lừa” không?",
+    "👇 Comment đáp án 2 câu nhé!"
+   ],
+   "start": 59.0,
+   "pal": "navy",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Nghe thấy đáp án rồi mà vẫn sai? 🎧 Thêm 2 bẫy Listening kinh điển: loại trừ đáp án và phí cộng thêm.\nĐọc lời thoại, đoán trước rồi comment đáp án nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• Which class can the student join? → Piano (Guitar đã kín chỗ, trống chỉ dành cho người trên 18 → chỉ còn Piano.)\n• How much will the student pay online? → £17 (£15 + phí đặt vé £2 → £17. “on top of that” = cộng thêm.)\n🔥 Bạn từng mắc bẫy Listening nào? Kể thầy nghe nhé!",
+ "tags": "#IELTSListening #HocIELTS",
+ "totalBeats": 65.0,
+ "audio": "v2/v2-2027-08-25-listening-bay-loai-tru.mp3"
+}

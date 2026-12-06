@@ -1,0 +1,208 @@
+{
+ "id": "v2-2027-09-08-pov-task2-cong-nghe",
+ "date": "2027-09-08",
+ "slug": "pov-task2-cong-nghe",
+ "series": "pov",
+ "level": "Mind Boost",
+ "title": "POV: bài Task 2 Technology toàn từ “cơ bản” – 6 cụm nâng cấp",
+ "bpm": 116,
+ "style": "afro",
+ "key": "G",
+ "seed": 371,
+ "palettes": [
+  "blush",
+  "neon",
+  "cream",
+  "sunset"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "POV:",
+    "bài Task 2 Technology",
+    "toàn từ “cơ bản”"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "😬",
+   "sub": "Nâng cấp ngay 6 cụm",
+   "start": 0.0,
+   "pal": "blush",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "pov",
+   "pov": "Đề Task 2 về công nghệ, bạn viết…",
+   "emoji": "😬",
+   "items": [
+    "technology is good",
+    "use phone too much",
+    "very convenient",
+    "play game a lot",
+    "social media is bad",
+    "the internet is useful"
+   ],
+   "punch": "Giám khảo: 😐",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "neon",
+   "emojiAt": 1.5,
+   "itemAt": [
+    2.5,
+    3.25,
+    4.0,
+    4.75,
+    5.5,
+    6.25
+   ],
+   "punchAt": 8.0,
+   "beats": 11.5,
+   "flash": [
+    0
+   ]
+  },
+  {
+   "type": "swap",
+   "title": "Nâng cấp ngay 👇",
+   "rows": [
+    {
+     "bad": "technology is good",
+     "good": "technology brings considerable benefits",
+     "vi": "mang lại lợi ích đáng kể"
+    },
+    {
+     "bad": "use phone too much",
+     "good": "are excessively reliant on smartphones",
+     "vi": "quá phụ thuộc vào điện thoại"
+    },
+    {
+     "bad": "very convenient",
+     "good": "highly convenient",
+     "vi": "rất tiện lợi (trang trọng hơn)"
+    },
+    {
+     "bad": "play game a lot",
+     "good": "spend long hours gaming",
+     "vi": "dành nhiều giờ chơi game"
+    }
+   ],
+   "ex": "Many teenagers are excessively reliant on smartphones for entertainment.",
+   "exHl": [
+    "excessively reliant on"
+   ],
+   "n": "2/3",
+   "start": 17.0,
+   "pal": "cream",
+   "rowAt": [
+    1.0,
+    4.5,
+    8.0,
+    11.5
+   ],
+   "goodAt": [
+    2.0,
+    5.5,
+    9.0,
+    12.5
+   ],
+   "exAt": 15.5,
+   "beats": 20.0,
+   "flash": [
+    2.0,
+    5.5,
+    9.0,
+    12.5
+   ]
+  },
+  {
+   "type": "swap",
+   "title": "Thêm 2 cụm nữa 🔥",
+   "rows": [
+    {
+     "bad": "social media is bad",
+     "good": "social media has its downsides",
+     "vi": "mạng xã hội có những mặt trái"
+    },
+    {
+     "bad": "the internet is useful",
+     "good": "the internet is a valuable source of information",
+     "vi": "nguồn thông tin quý giá"
+    }
+   ],
+   "n": "3/3",
+   "start": 37.0,
+   "pal": "sunset",
+   "rowAt": [
+    1.0,
+    4.5
+   ],
+   "goodAt": [
+    2.0,
+    5.5
+   ],
+   "beats": 10.0,
+   "flash": [
+    2.0,
+    5.5
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "bring considerable benefits",
+    "be excessively reliant on smartphones",
+    "highly convenient",
+    "spend long hours gaming",
+    "has its downsides",
+    "a valuable source of information"
+   ],
+   "hl": [
+    "considerable benefits",
+    "excessively reliant on",
+    "highly convenient",
+    "long hours gaming",
+    "downsides",
+    "valuable source"
+   ],
+   "title": "Lưu lại 6 cụm",
+   "start": 47.0,
+   "pal": "sunset",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5,
+    5.5,
+    6.5
+   ],
+   "beats": 11.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại để nâng cấp bài viết",
+    "👇 Comment 1 câu dùng cụm mới nhé!"
+   ],
+   "start": 58.0,
+   "pal": "blush",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "POV: đề Task 2 về công nghệ và bài của bạn toàn từ “cơ bản” 😬 6 cụm nâng cấp giúp câu văn học thuật và chính xác hơn.\nLưu lại và comment 1 câu dùng cụm mới để thầy sửa nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\ntechnology is good → technology brings considerable benefits • use phone too much → are excessively reliant on smartphones • very convenient → highly convenient • play game a lot → spend long hours gaming\nsocial media is bad → social media has its downsides • the internet is useful → the internet is a valuable source of information\n🔥 Nâng cấp câu “Children play game too much.”",
+ "tags": "#IELTSWriting #HocIELTS",
+ "totalBeats": 64.0,
+ "audio": "v2/v2-2027-09-08-pov-task2-cong-nghe.mp3"
+}

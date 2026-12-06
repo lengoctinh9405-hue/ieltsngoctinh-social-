@@ -1,0 +1,193 @@
+{
+ "id": "v2-2027-08-17-vietlish-dien-thoai",
+ "date": "2027-08-17",
+ "slug": "vietlish-dien-thoai",
+ "series": "vietlish",
+ "level": "Mind Solid",
+ "title": "Người Việt nói vs bản xứ nói – chuyện điện thoại & tin nhắn",
+ "bpm": 120,
+ "style": "latin",
+ "key": "C",
+ "seed": 655,
+ "palettes": [
+  "lemon",
+  "blush",
+  "sky",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Nói về điện thoại",
+    "bằng tiếng Anh",
+    "sao cho đúng?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "📱",
+   "sub": "4 câu hay nói sai mỗi ngày",
+   "start": 0.0,
+   "pal": "lemon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chat",
+   "bad": "Can you send for me the photo?",
+   "good": "Can you send me the photo?",
+   "hl": [
+    "send me the photo"
+   ],
+   "note": "send + người + vật (không cần “for”)",
+   "ex": "Please send me the link.",
+   "exHl": [
+    "send me the link"
+   ],
+   "n": "1/4",
+   "start": 5.5,
+   "pal": "blush",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "He didn't reply my message.",
+   "good": "He didn't reply to my message.",
+   "hl": [
+    "reply to"
+   ],
+   "note": "reply TO + tin nhắn / email",
+   "ex": "Sorry, I forgot to reply to your email.",
+   "exHl": [
+    "reply to your email"
+   ],
+   "n": "2/4",
+   "start": 17.5,
+   "pal": "sky",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "My phone is broken screen.",
+   "good": "My phone's screen is cracked.",
+   "hl": [
+    "screen is cracked"
+   ],
+   "note": "cracked = bị nứt, vỡ (màn hình, kính)",
+   "ex": "I dropped my phone and cracked the screen.",
+   "exHl": [
+    "cracked the screen"
+   ],
+   "n": "3/4",
+   "start": 29.5,
+   "pal": "mint",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "My phone is lag again.",
+   "good": "My phone keeps lagging.",
+   "hl": [
+    "keeps lagging"
+   ],
+   "note": "lag là động từ • keep + V-ing = cứ liên tục…",
+   "ex": "My laptop keeps restarting.",
+   "exHl": [
+    "keeps restarting"
+   ],
+   "n": "4/4",
+   "start": 41.5,
+   "pal": "blush",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Can you send me the photo?",
+    "He didn't reply to my message.",
+    "My phone's screen is cracked.",
+    "My phone keeps lagging."
+   ],
+   "hl": [
+    "send me the photo",
+    "reply to",
+    "screen is cracked",
+    "keeps lagging"
+   ],
+   "start": 53.5,
+   "pal": "mint",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn mắc lỗi nào?",
+    "👇 Comment số câu cho thầy biết!"
+   ],
+   "start": 62.5,
+   "pal": "lemon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Nói về điện thoại và tin nhắn bằng tiếng Anh sao cho đúng? 📱 4 câu người Việt hay nói sai mỗi ngày.\nBạn mắc lỗi nào? Comment số câu nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• Can you send for me the photo? ❌ → Can you send me the photo? ✅\n• He didn't reply my message. ❌ → He didn't reply to my message. ✅\n• My phone is broken screen. ❌ → My phone's screen is cracked. ✅\n• My phone is lag again. ❌ → My phone keeps lagging. ✅\n🔥 Nói “Điện thoại mình hết pin rồi” bằng tiếng Anh!",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-08-17-vietlish-dien-thoai.mp3"
+}

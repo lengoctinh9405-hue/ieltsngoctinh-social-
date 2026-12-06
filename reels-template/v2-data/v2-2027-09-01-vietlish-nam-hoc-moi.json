@@ -1,0 +1,193 @@
+{
+ "id": "v2-2027-09-01-vietlish-nam-hoc-moi",
+ "date": "2027-09-01",
+ "slug": "vietlish-nam-hoc-moi",
+ "series": "vietlish",
+ "level": "Mind Solid",
+ "title": "Người Việt nói vs bản xứ nói – bắt đầu năm học mới",
+ "bpm": 120,
+ "style": "afro",
+ "key": "F",
+ "seed": 666,
+ "palettes": [
+  "sunset",
+  "sky",
+  "cream",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Năm học mới",
+    "nói tiếng Anh",
+    "sao cho đúng?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🎒",
+   "sub": "4 câu “tựu trường” hay nói sai",
+   "start": 0.0,
+   "pal": "sunset",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chat",
+   "bad": "Tomorrow I go to school again.",
+   "good": "I'm going back to school tomorrow.",
+   "hl": [
+    "going back to school"
+   ],
+   "note": "Kế hoạch đã định → be + V-ing • go back to school = đi học lại",
+   "ex": "We're going back to campus next week.",
+   "exHl": [
+    "going back to campus"
+   ],
+   "n": "1/4",
+   "start": 5.5,
+   "pal": "sky",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I need to buy some stationeries.",
+   "good": "I need to buy some stationery.",
+   "hl": [
+    "stationery"
+   ],
+   "note": "stationery (văn phòng phẩm) không đếm được → không thêm -s",
+   "ex": "Where can I buy cheap stationery?",
+   "exHl": [
+    "stationery"
+   ],
+   "n": "2/4",
+   "start": 17.5,
+   "pal": "cream",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I'm in grade 10th.",
+   "good": "I'm in Year 10.",
+   "hl": [
+    "Year 10"
+   ],
+   "note": "in Year 10 (Anh) / in tenth grade (Mỹ)",
+   "ex": "My sister is in tenth grade.",
+   "exHl": [
+    "tenth grade"
+   ],
+   "n": "3/4",
+   "start": 29.5,
+   "pal": "mint",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I can't wait meeting my new classmates.",
+   "good": "I can't wait to meet my new classmates.",
+   "hl": [
+    "can't wait to meet"
+   ],
+   "note": "can't wait + to V = nóng lòng muốn…",
+   "ex": "I can't wait to see my friends again.",
+   "exHl": [
+    "can't wait to see"
+   ],
+   "n": "4/4",
+   "start": 41.5,
+   "pal": "sky",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "I'm going back to school tomorrow.",
+    "I need to buy some stationery.",
+    "I'm in Year 10.",
+    "I can't wait to meet my new classmates."
+   ],
+   "hl": [
+    "going back to school",
+    "stationery",
+    "Year 10",
+    "can't wait to meet"
+   ],
+   "start": 53.5,
+   "pal": "mint",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Năm nay bạn học lớp mấy?",
+    "👇 Comment bằng tiếng Anh nhé!"
+   ],
+   "start": 62.5,
+   "pal": "sunset",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Năm học mới đến rồi 🎒 4 câu “tựu trường” người Việt hay nói sai: đi học lại, mua văn phòng phẩm, học lớp mấy, mong gặp bạn mới.\nNăm nay bạn học lớp mấy? Comment bằng tiếng Anh nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• Tomorrow I go to school again. ❌ → I'm going back to school tomorrow. ✅\n• I need to buy some stationeries. ❌ → I need to buy some stationery. ✅\n• I'm in grade 10th. ❌ → I'm in Year 10. ✅\n• I can't wait meeting my new classmates. ❌ → I can't wait to meet my new classmates. ✅\n🔥 Hoàn thành câu: “I can't wait ___ (start) the new school year!”",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-09-01-vietlish-nam-hoc-moi.mp3"
+}

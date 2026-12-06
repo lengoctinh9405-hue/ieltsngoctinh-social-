@@ -1,0 +1,177 @@
+{
+ "id": "v2-2027-08-12-trong-am-guitar-piano-internet",
+ "date": "2027-08-12",
+ "slug": "trong-am-guitar-piano-internet",
+ "series": "stress",
+ "level": "Mind Solid",
+ "title": "Trọng âm: guitar, piano, Internet – người Việt hay nhấn sai",
+ "bpm": 122,
+ "style": "dance",
+ "key": "B",
+ "seed": 709,
+ "palettes": [
+  "candy",
+  "forest",
+  "sky",
+  "graph"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "3 từ",
+    "về âm nhạc & công nghệ",
+    "hay nhấn sai!"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "🎸",
+   "sub": "Sửa ngay cho Speaking",
+   "start": 0.0,
+   "pal": "candy",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "stress",
+   "think": 4,
+   "word": "guitar",
+   "vi": "đàn ghi-ta",
+   "syll": [
+    "gui",
+    "tar"
+   ],
+   "stress": 1,
+   "tip": "gui-TAR, không phải GUI-tar",
+   "tipHl": [
+    "gui-TAR"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "forest",
+   "syllAt": [
+    0.75,
+    1.25
+   ],
+   "thinkAt": 2.0,
+   "revealAt": 11.0,
+   "beats": 17.5,
+   "flash": [
+    11.0
+   ],
+   "readAt": 12.0,
+   "tipAt": 13.5
+  },
+  {
+   "type": "stress",
+   "think": 4,
+   "word": "piano",
+   "vi": "đàn piano",
+   "syll": [
+    "pi",
+    "an",
+    "o"
+   ],
+   "stress": 1,
+   "tip": "pi-AN-o: nhấn âm tiết thứ 2",
+   "tipHl": [
+    "pi-AN-o"
+   ],
+   "n": "2/3",
+   "start": 23.0,
+   "pal": "sky",
+   "syllAt": [
+    0.75,
+    1.25,
+    1.75
+   ],
+   "thinkAt": 2.5,
+   "revealAt": 11.5,
+   "beats": 18.5,
+   "flash": [
+    11.5
+   ],
+   "readAt": 12.5,
+   "tipAt": 14.5
+  },
+  {
+   "type": "stress",
+   "think": 4,
+   "word": "Internet",
+   "vi": "mạng Internet",
+   "syll": [
+    "in",
+    "ter",
+    "net"
+   ],
+   "stress": 0,
+   "tip": "IN-ter-net: nhấn âm tiết đầu",
+   "tipHl": [
+    "IN-ter-net"
+   ],
+   "n": "3/3",
+   "start": 41.5,
+   "pal": "graph",
+   "syllAt": [
+    0.75,
+    1.25,
+    1.75
+   ],
+   "thinkAt": 2.5,
+   "revealAt": 11.5,
+   "beats": 18.5,
+   "flash": [
+    11.5
+   ],
+   "readAt": 12.5,
+   "tipAt": 14.5
+  },
+  {
+   "type": "recap",
+   "items": [
+    "gui-TAR  (guitar)",
+    "pi-AN-o  (piano)",
+    "IN-ter-net  (Internet)"
+   ],
+   "hl": [
+    "TAR",
+    "AN",
+    "IN"
+   ],
+   "title": "Nhớ trọng âm",
+   "start": 60.0,
+   "pal": "graph",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5
+   ],
+   "beats": 8.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn nhấn đúng mấy từ?",
+    "👇 Comment “gui-TAR, pi-AN-o, IN-ter-net”!"
+   ],
+   "start": 68.0,
+   "pal": "candy",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "3 từ về âm nhạc và công nghệ mà người Việt hay nhấn sai trọng âm 🎸 guitar, piano, Internet – bạn đọc đúng chưa?\nComment từ bạn hay đọc sai nhất nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• guitar: gui-TAR\n• piano: pi-AN-o\n• Internet: IN-ter-net\n🔥 Trọng âm của “video” rơi vào âm tiết nào?",
+ "tags": "#IELTSSpeaking #PhatAm",
+ "totalBeats": 74.0,
+ "audio": "v2/v2-2027-08-12-trong-am-guitar-piano-internet.mp3"
+}

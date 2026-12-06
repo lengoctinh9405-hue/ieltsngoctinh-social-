@@ -1,0 +1,193 @@
+{
+ "id": "v2-2027-08-07-vietlish-game-am-nhac",
+ "date": "2027-08-07",
+ "slug": "vietlish-game-am-nhac",
+ "series": "vietlish",
+ "level": "Mind Solid",
+ "title": "Người Việt nói vs bản xứ nói – kể về game & âm nhạc",
+ "bpm": 118,
+ "style": "funk",
+ "key": "A",
+ "seed": 441,
+ "palettes": [
+  "sunset",
+  "mint",
+  "cream",
+  "lemon"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Kể về game",
+    "& âm nhạc",
+    "đừng sai 4 lỗi này!"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🎮",
+   "sub": "Speaking Part 1 – Hobbies",
+   "start": 0.0,
+   "pal": "sunset",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chat",
+   "bad": "I play game online with my friends.",
+   "good": "I play online games with my friends.",
+   "hl": [
+    "online games"
+   ],
+   "note": "Tính từ đứng trước danh từ • games số nhiều",
+   "ex": "My brother loves mobile games.",
+   "exHl": [
+    "mobile games"
+   ],
+   "n": "1/4",
+   "start": 5.5,
+   "pal": "mint",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I play guitar since two years.",
+   "good": "I've played the guitar for two years.",
+   "hl": [
+    "I've played the guitar"
+   ],
+   "note": "for + khoảng thời gian • play the + nhạc cụ",
+   "ex": "She has played the violin for five years.",
+   "exHl": [
+    "played the violin"
+   ],
+   "n": "2/4",
+   "start": 17.5,
+   "pal": "cream",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "My favourite singer? I like she very much.",
+   "good": "My favourite singer? I like her a lot.",
+   "hl": [
+    "like her"
+   ],
+   "note": "Sau động từ dùng tân ngữ: me, him, her, them",
+   "ex": "Her songs are great – I listen to them every day.",
+   "exHl": [
+    "listen to them"
+   ],
+   "n": "3/4",
+   "start": 29.5,
+   "pal": "lemon",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "This game is very hard for play.",
+   "good": "This game is really hard to play.",
+   "hl": [
+    "hard to play"
+   ],
+   "note": "hard / easy + to V",
+   "ex": "This song is easy to sing along to.",
+   "exHl": [
+    "easy to sing along to"
+   ],
+   "n": "4/4",
+   "start": 41.5,
+   "pal": "mint",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "I play online games with my friends.",
+    "I've played the guitar for two years.",
+    "My favourite singer? I like her a lot.",
+    "This game is really hard to play."
+   ],
+   "hl": [
+    "online games",
+    "I've played the guitar",
+    "like her",
+    "hard to play"
+   ],
+   "start": 53.5,
+   "pal": "lemon",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đang chơi game gì?",
+    "👇 Comment bằng tiếng Anh nhé!"
+   ],
+   "start": 62.5,
+   "pal": "sunset",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Kể về game và âm nhạc bằng tiếng Anh – đừng sai 4 lỗi này 🎮 Speaking Part 1 chủ đề Hobbies hỏi rất nhiều!\nBạn đang chơi game hay nghe nhạc gì? Comment bằng tiếng Anh nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• I play game online with my friends. ❌ → I play online games with my friends. ✅\n• I play guitar since two years. ❌ → I've played the guitar for two years. ✅\n• My favourite singer? I like she very much. ❌ → My favourite singer? I like her a lot. ✅\n• This game is very hard for play. ❌ → This game is really hard to play. ✅\n🔥 Hoàn thành câu: “I've played ___ for ___ years.”",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-08-07-vietlish-game-am-nhac.mp3"
+}

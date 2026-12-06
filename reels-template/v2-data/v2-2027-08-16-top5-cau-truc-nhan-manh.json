@@ -1,0 +1,150 @@
+{
+ "id": "v2-2027-08-16-top5-cau-truc-nhan-manh",
+ "date": "2027-08-16",
+ "slug": "top5-cau-truc-nhan-manh",
+ "series": "top5",
+ "level": "Mind Master",
+ "title": "Top 5 cấu trúc nhấn mạnh Band 7+ cho Task 2 chủ đề Technology",
+ "bpm": 112,
+ "style": "synthwave",
+ "key": "D",
+ "seed": 978,
+ "palettes": [
+  "navy",
+  "cream",
+  "forest"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Câu văn",
+    "“nhạt” quá?",
+    "5 cấu trúc nhấn mạnh"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "🧠",
+   "sub": "Writing Task 2 – Band 7+",
+   "start": 0.0,
+   "pal": "navy",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "top5",
+   "title": "5 cấu trúc nhấn mạnh “xịn”",
+   "items": [
+    {
+     "t": "It is … that has…",
+     "sub": "→ câu chẻ: It is social media that has…"
+    },
+    {
+     "t": "The main reason why… is that…",
+     "sub": "→ nêu lý do rõ ràng, mạch lạc"
+    },
+    {
+     "t": "Far from + V-ing, …",
+     "sub": "→ không những không… mà còn ngược lại"
+    },
+    {
+     "t": "Little do people realise that…",
+     "sub": "→ đảo ngữ: hầu như ai cũng không nhận ra"
+    },
+    {
+     "t": "Such is … that…",
+     "sub": "→ đảo ngữ: … lớn đến mức…"
+    }
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "cream",
+   "itemAt": [
+    1.5,
+    4.0,
+    6.5,
+    9.0,
+    11.5
+   ],
+   "beats": 15.5,
+   "flash": [
+    11.5
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Such ___ the influence of social media that brands now depend on influencers.",
+   "options": [
+    "is",
+    "does"
+   ],
+   "answer": 0,
+   "think": 4.5,
+   "explain": "Such is + N + that… = … lớn đến mức…",
+   "n": "2/3",
+   "start": 21.0,
+   "pal": "forest",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 12.5,
+   "explainAt": 14.0,
+   "beats": 17.5,
+   "flash": [
+    12.5
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Little ___ users realise how much data apps collect.",
+   "options": [
+    "do",
+    "are"
+   ],
+   "answer": 0,
+   "think": 4.5,
+   "explain": "Little + trợ động từ + S + V = hầu như không…",
+   "n": "3/3",
+   "start": 38.5,
+   "pal": "cream",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 12.5,
+   "explainAt": 14.0,
+   "beats": 17.5,
+   "flash": [
+    12.5
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại cho Writing Task 2",
+    "👇 Comment 1 câu với “Far from + V-ing”"
+   ],
+   "start": 56.0,
+   "pal": "navy",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Câu văn Task 2 đúng mà vẫn “nhạt”? 🧠 5 cấu trúc nhấn mạnh giúp lập luận chủ đề Technology sắc bén hơn – điểm cộng của bài Band 7+.\nComment 1 câu với “Far from + V-ing, …” nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nIt is … that has… → câu chẻ: It is social media that has… • The main reason why… is that… → nêu lý do rõ ràng, mạch lạc • Far from + V-ing, … → không những không… mà còn ngược lại • Little do people realise that… → đảo ngữ: hầu như ai cũng không nhận ra • Such is … that… → đảo ngữ: … lớn đến mức…\n• Such is the influence of social media that brands now depend on influencers.\n• Little do users realise how much data apps collect.\n🔥 Viết 1 câu về AI với “Little do people realise that…”!",
+ "tags": "#IELTSWriting #HocIELTS",
+ "totalBeats": 62.0,
+ "audio": "v2/v2-2027-08-16-top5-cau-truc-nhan-manh.mp3"
+}

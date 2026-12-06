@@ -1,0 +1,166 @@
+{
+ "id": "v2-2027-08-24-ai-noi-dung-task2-cong-nghe",
+ "date": "2027-08-24",
+ "slug": "ai-noi-dung-task2-cong-nghe",
+ "series": "versus",
+ "level": "Mind Boost",
+ "title": "Ai viết chuẩn hơn? impact on, exposed to, based on",
+ "bpm": 118,
+ "style": "afro",
+ "key": "E",
+ "seed": 361,
+ "palettes": [
+  "blush",
+  "lime",
+  "sky",
+  "cream"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Ai viết",
+    "chuẩn hơn?",
+    "bản Writing"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🥊",
+   "sub": "3 lỗi giới từ chủ đề Technology",
+   "start": 0.0,
+   "pal": "blush",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "versus",
+   "q": "Viết về ảnh hưởng của công nghệ",
+   "a": {
+    "name": "Tú",
+    "emoji": "👦",
+    "text": "Technology has a huge impact to our lives."
+   },
+   "b": {
+    "name": "Quỳnh",
+    "emoji": "👧",
+    "text": "Technology has a huge impact on our lives."
+   },
+   "answer": "b",
+   "explain": "have an impact ON + N",
+   "ex": "Music can have a positive impact on mood.",
+   "exHl": [
+    "impact on"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "lime",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 13.5,
+   "beats": 19.5,
+   "flash": [
+    13.5
+   ],
+   "explainAt": 15.0,
+   "exAt": 17.0
+  },
+  {
+   "type": "versus",
+   "q": "Viết về nội dung độc hại",
+   "a": {
+    "name": "Hưng",
+    "emoji": "🧑",
+    "text": "Children are often exposed to violent content online."
+   },
+   "b": {
+    "name": "Nhi",
+    "emoji": "👩",
+    "text": "Children are often exposed with violent content online."
+   },
+   "answer": "a",
+   "explain": "be exposed TO = tiếp xúc với (điều không tốt)",
+   "ex": "Teenagers are exposed to online ads every day.",
+   "exHl": [
+    "exposed to"
+   ],
+   "n": "2/3",
+   "start": 25.0,
+   "pal": "sky",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 13.5,
+   "beats": 19.5,
+   "flash": [
+    13.5
+   ],
+   "explainAt": 15.0,
+   "exAt": 17.0
+  },
+  {
+   "type": "versus",
+   "q": "Giới thiệu một bộ phim",
+   "a": {
+    "name": "Đức",
+    "emoji": "👦",
+    "text": "The film is based in a true story."
+   },
+   "b": {
+    "name": "Mai",
+    "emoji": "👧",
+    "text": "The film is based on a true story."
+   },
+   "answer": "b",
+   "explain": "be based ON = dựa trên",
+   "ex": "The game is loosely based on a famous novel.",
+   "exHl": [
+    "based on"
+   ],
+   "n": "3/3",
+   "start": 44.5,
+   "pal": "cream",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 13.5,
+   "beats": 19.5,
+   "flash": [
+    13.5
+   ],
+   "explainAt": 15.0,
+   "exAt": 17.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn chọn đúng mấy câu?",
+    "👇 Comment đáp án nhé!"
+   ],
+   "start": 64.0,
+   "pal": "blush",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Ai viết chuẩn hơn? 🥊 3 lỗi giới từ rất hay gặp khi viết Task 2 chủ đề Technology & Media.\nComment đáp án của bạn nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• Đúng: Quỳnh – “Technology has a huge impact on our lives.” (have an impact ON + N)\n• Đúng: Hưng – “Children are often exposed to violent content online.” (be exposed TO = tiếp xúc với (điều không tốt))\n• Đúng: Mai – “The film is based on a true story.” (be based ON = dựa trên)\n🔥 Điền giới từ: “Smartphones have a negative effect ___ sleep.”",
+ "tags": "#IELTSWriting #HocIELTS",
+ "totalBeats": 70.0,
+ "audio": "v2/v2-2027-08-24-ai-noi-dung-task2-cong-nghe.mp3"
+}

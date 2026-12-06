@@ -1,0 +1,146 @@
+{
+ "id": "v2-2027-08-23-this-or-that-giai-tri",
+ "date": "2027-08-23",
+ "slug": "this-or-that-giai-tri",
+ "series": "thisorthat",
+ "level": "Mind Boost",
+ "title": "This or That: audience/spectators, rave reviews, a huge following",
+ "bpm": 124,
+ "style": "latin",
+ "key": "B",
+ "seed": 520,
+ "palettes": [
+  "sunset",
+  "mint",
+  "blush",
+  "lemon"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "THIS",
+    "or THAT?",
+    "bản giải trí"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "⚡",
+   "sub": "3 cặp từ dễ nhầm – 4 giây mỗi câu",
+   "start": 0.0,
+   "pal": "sunset",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "choice",
+   "q": "The ___ cheered loudly when the band came on stage.",
+   "options": [
+    "audience",
+    "spectators"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "audience = khán giả (biểu diễn) • spectators = khán giả (thể thao)",
+   "ex": "The spectators cheered as the team scored.",
+   "exHl": [
+    "spectators"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "mint",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 12.5,
+   "explainAt": 14.0,
+   "exAt": 16.0,
+   "beats": 19.5,
+   "flash": [
+    12.5
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Her new album has received ___ reviews.",
+   "options": [
+    "rave",
+    "raving"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "rave reviews = những lời khen nức nở",
+   "ex": "The film opened to rave reviews.",
+   "exHl": [
+    "rave reviews"
+   ],
+   "n": "2/3",
+   "start": 25.0,
+   "pal": "blush",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 12.5,
+   "explainAt": 14.0,
+   "exAt": 16.0,
+   "beats": 19.5,
+   "flash": [
+    12.5
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "The singer has a huge ___ on TikTok.",
+   "options": [
+    "follow",
+    "following"
+   ],
+   "answer": 1,
+   "think": 4,
+   "explain": "a huge following = lượng người hâm mộ đông đảo",
+   "n": "3/3",
+   "start": 44.5,
+   "pal": "lemon",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 12.5,
+   "explainAt": 14.0,
+   "beats": 17.5,
+   "flash": [
+    12.5
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn chọn đúng mấy câu?",
+    "👇 Comment số câu nhé!"
+   ],
+   "start": 62.0,
+   "pal": "sunset",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "THIS or THAT? – bản giải trí ⚡ 3 cặp từ dễ nhầm khi nói về concert, album và idol.\nComment số câu bạn chọn đúng nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• The audience cheered loudly when the band came on stage.\n• Her new album has received rave reviews.\n• The singer has a huge following on TikTok.\n🔥 Đặt 1 câu với “rave reviews”!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 68.0,
+ "audio": "v2/v2-2027-08-23-this-or-that-giai-tri.mp3"
+}

@@ -1,0 +1,191 @@
+{
+ "id": "v2-2027-08-13-tin-nhan-game-am-nhac",
+ "date": "2027-08-13",
+ "slug": "tin-nhan-game-am-nhac",
+ "series": "convo",
+ "level": "Mind Boost",
+ "title": "Học qua tin nhắn: rủ chơi game & khoe bài hát mới",
+ "bpm": 112,
+ "style": "citypop",
+ "key": "A",
+ "seed": 835,
+ "palettes": [
+  "graph",
+  "peach",
+  "lime",
+  "candy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Học qua tin nhắn",
+    "game & âm nhạc",
+    "nói như bản xứ"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "💬",
+   "sub": "Cụm từ Gen Z dùng hằng ngày",
+   "start": 0.0,
+   "pal": "graph",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "convo",
+   "name": "Bạn cùng bàn",
+   "avatar": "🎮",
+   "msgs": [
+    {
+     "side": "l",
+     "text": "Have you tried the new game everyone's talking about?"
+    },
+    {
+     "side": "r",
+     "text": "Yeah, I'm hooked! I played it until 2 a.m.",
+     "hl": [
+      "I'm hooked"
+     ]
+    },
+    {
+     "side": "l",
+     "text": "Is it really worth the hype?",
+     "hl": [
+      "worth the hype"
+     ]
+    },
+    {
+     "side": "r",
+     "text": "Definitely – the graphics are mind-blowing.",
+     "hl": [
+      "mind-blowing"
+     ]
+    }
+   ],
+   "notes": [
+    "be hooked = mê tít, nghiện",
+    "worth the hype = xứng với lời đồn",
+    "mind-blowing = choáng ngợp"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "peach",
+   "msgAt": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "notesAt": [
+    8.25,
+    10.0,
+    11.75
+   ],
+   "beats": 16.0,
+   "flash": [
+    8.25
+   ]
+  },
+  {
+   "type": "convo",
+   "name": "Chị họ",
+   "avatar": "🎧",
+   "msgs": [
+    {
+     "side": "l",
+     "text": "What have you been listening to lately?"
+    },
+    {
+     "side": "r",
+     "text": "I've had this song on repeat all week.",
+     "hl": [
+      "on repeat"
+     ]
+    },
+    {
+     "side": "l",
+     "text": "Send me the link!"
+    },
+    {
+     "side": "r",
+     "text": "Sure – but it'll get stuck in your head all day!",
+     "hl": [
+      "get stuck in your head"
+     ]
+    }
+   ],
+   "notes": [
+    "have sth on repeat = nghe đi nghe lại",
+    "get stuck in your head = cứ văng vẳng trong đầu"
+   ],
+   "n": "2/3",
+   "start": 21.5,
+   "pal": "lime",
+   "msgAt": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "notesAt": [
+    8.25,
+    10.0
+   ],
+   "beats": 14.25,
+   "flash": [
+    8.25
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "I've had this song ___ repeat all week.",
+   "options": [
+    "on",
+    "in"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "on repeat = phát đi phát lại",
+   "n": "3/3",
+   "start": 35.75,
+   "pal": "candy",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 11.5,
+   "explainAt": 13.0,
+   "beats": 16.5,
+   "flash": [
+    11.5
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đang nghe bài gì “on repeat”?",
+    "👇 Comment tên bài hát nhé!"
+   ],
+   "start": 52.25,
+   "pal": "graph",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Học tiếng Anh qua tin nhắn 💬 Rủ bạn chơi game mới và khoe bài hát đang nghe – toàn cụm từ người bản xứ dùng hằng ngày.\nBạn đang nghe bài gì “on repeat”? Comment nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nbe hooked = mê tít, nghiện • worth the hype = xứng với lời đồn • mind-blowing = choáng ngợp\nhave sth on repeat = nghe đi nghe lại • get stuck in your head = cứ văng vẳng trong đầu\n• I've had this song on repeat all week.\n🔥 Trả lời “Is the new game worth the hype?” bằng 1 câu!",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 58.25,
+ "audio": "v2/v2-2027-08-13-tin-nhan-game-am-nhac.mp3"
+}

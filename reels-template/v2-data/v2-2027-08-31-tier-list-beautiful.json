@@ -1,0 +1,166 @@
+{
+ "id": "v2-2027-08-31-tier-list-beautiful",
+ "date": "2027-08-31",
+ "slug": "tier-list-beautiful",
+ "series": "tier",
+ "level": "Mind Master",
+ "title": "Tier list: thay cho “beautiful” – Band 7+ chủ đề Arts",
+ "bpm": 124,
+ "style": "kpop",
+ "key": "G",
+ "seed": 953,
+ "palettes": [
+  "graph",
+  "retro",
+  "blush",
+  "cream"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Tier list",
+    "thay cho “beautiful”",
+    "chọn đúng ngữ cảnh!"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🎨",
+   "sub": "Arts & Travel – Band 7+",
+   "start": 0.0,
+   "pal": "graph",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "tier",
+   "title": "Thay cho “beautiful”",
+   "items": [
+    {
+     "t": "beautiful",
+     "tier": "C"
+    },
+    {
+     "t": "pretty",
+     "tier": "B",
+     "vi": "xinh, dễ thương"
+    },
+    {
+     "t": "attractive",
+     "tier": "B",
+     "vi": "ưa nhìn, hấp dẫn"
+    },
+    {
+     "t": "stunning",
+     "tier": "A",
+     "vi": "đẹp choáng ngợp"
+    },
+    {
+     "t": "picturesque",
+     "tier": "A",
+     "vi": "đẹp như tranh (phong cảnh)"
+    },
+    {
+     "t": "breathtaking",
+     "tier": "S",
+     "vi": "đẹp nghẹt thở (cảnh vật)"
+    },
+    {
+     "t": "exquisite",
+     "tier": "S",
+     "vi": "tinh xảo (tác phẩm, đồ vật)"
+    }
+   ],
+   "note": "picturesque → làng, phố • exquisite → tác phẩm nghệ thuật",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "retro",
+   "itemAt": [
+    1.5,
+    3.25,
+    5.0,
+    6.75,
+    8.5,
+    10.25,
+    12.0
+   ],
+   "noteAt": 14.25,
+   "beats": 18.75
+  },
+  {
+   "type": "choice",
+   "q": "The old town is ___, with narrow streets and wooden houses.",
+   "options": [
+    "picturesque",
+    "exquisite"
+   ],
+   "answer": 0,
+   "think": 4.5,
+   "explain": "picturesque = đẹp như tranh (phong cảnh, làng, phố)",
+   "n": "2/3",
+   "start": 24.25,
+   "pal": "blush",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 13.5,
+   "explainAt": 15.0,
+   "beats": 18.5,
+   "flash": [
+    13.5
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "The museum houses an ___ collection of ancient ceramics.",
+   "options": [
+    "exquisite",
+    "picturesque"
+   ],
+   "answer": 0,
+   "think": 4.5,
+   "explain": "exquisite = tinh xảo, đẹp tinh tế (đồ vật, tác phẩm)",
+   "n": "3/3",
+   "start": 42.75,
+   "pal": "cream",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 13.5,
+   "explainAt": 15.0,
+   "beats": 18.5,
+   "flash": [
+    13.5
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại tier list này",
+    "👇 Comment 1 câu với “breathtaking”"
+   ],
+   "start": 61.25,
+   "pal": "graph",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Tier list thay cho “beautiful” 🎨 Từ hạng S thôi chưa đủ – phải chọn đúng ngữ cảnh: picturesque cho phong cảnh, exquisite cho tác phẩm nghệ thuật.\nComment 1 câu với “breathtaking” nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nS: breathtaking, exquisite | A: stunning, picturesque | B: pretty, attractive | C: beautiful\n• The old town is picturesque, with narrow streets and wooden houses.\n• The museum houses an exquisite collection of ancient ceramics.\n🔥 Miêu tả 1 bức tranh hoặc tác phẩm bạn thích bằng “exquisite”!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 67.25,
+ "audio": "v2/v2-2027-08-31-tier-list-beautiful.mp3"
+}

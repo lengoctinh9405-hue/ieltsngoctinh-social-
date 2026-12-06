@@ -1,0 +1,193 @@
+{
+ "id": "v2-2027-09-12-vietlish-cong-nghe-mxh",
+ "date": "2027-09-12",
+ "slug": "vietlish-cong-nghe-mxh",
+ "series": "vietlish",
+ "level": "Mind Boost",
+ "title": "Người Việt nói vs bản xứ nói – công nghệ & mạng xã hội",
+ "bpm": 120,
+ "style": "afro",
+ "key": "E",
+ "seed": 209,
+ "palettes": [
+  "mint",
+  "peach",
+  "sky",
+  "lemon"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Nói về công nghệ",
+    "toàn “Vietlish”?",
+    "sửa ngay 4 câu!"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "💻",
+   "sub": "Speaking Part 1 & 3 – Technology",
+   "start": 0.0,
+   "pal": "mint",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chat",
+   "bad": "Technology makes our life more convenience.",
+   "good": "Technology makes our lives more convenient.",
+   "hl": [
+    "makes our lives more convenient"
+   ],
+   "note": "make + O + tính từ • our lives (số nhiều)",
+   "ex": "Online banking makes payments much easier.",
+   "exHl": [
+    "makes payments much easier"
+   ],
+   "n": "1/4",
+   "start": 5.5,
+   "pal": "peach",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "Social media helps me update news.",
+   "good": "Social media helps me keep up with the news.",
+   "hl": [
+    "keep up with the news"
+   ],
+   "note": "“update news” là Vietlish → keep up with the news",
+   "ex": "I read the headlines every morning to keep up with current events.",
+   "exHl": [
+    "keep up with current events"
+   ],
+   "n": "2/4",
+   "start": 17.5,
+   "pal": "sky",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "This film is very famous with teenagers.",
+   "good": "This film is really popular with teenagers.",
+   "hl": [
+    "popular with"
+   ],
+   "note": "be popular with = được ai đó ưa chuộng",
+   "ex": "This app is popular with university students.",
+   "exHl": [
+    "popular with"
+   ],
+   "n": "3/4",
+   "start": 29.5,
+   "pal": "lemon",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "My video has 10 thousands views.",
+   "good": "My video has ten thousand views.",
+   "hl": [
+    "ten thousand views"
+   ],
+   "note": "Số đếm + thousand / million → không thêm -s",
+   "ex": "The song has over two million streams.",
+   "exHl": [
+    "two million streams"
+   ],
+   "n": "4/4",
+   "start": 41.5,
+   "pal": "peach",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Technology makes our lives more convenient.",
+    "Social media helps me keep up with the news.",
+    "This film is really popular with teenagers.",
+    "My video has ten thousand views."
+   ],
+   "hl": [
+    "makes our lives more convenient",
+    "keep up with the news",
+    "popular with",
+    "ten thousand views"
+   ],
+   "start": 53.5,
+   "pal": "lemon",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn mắc lỗi nào?",
+    "👇 Comment số câu cho thầy biết!"
+   ],
+   "start": 62.5,
+   "pal": "mint",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Nói về công nghệ và mạng xã hội mà toàn “Vietlish”? 💻 4 câu người Việt hay nói sai và cách nói tự nhiên.\nBạn mắc lỗi nào? Comment số câu nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• Technology makes our life more convenience. ❌ → Technology makes our lives more convenient. ✅\n• Social media helps me update news. ❌ → Social media helps me keep up with the news. ✅\n• This film is very famous with teenagers. ❌ → This film is really popular with teenagers. ✅\n• My video has 10 thousands views. ❌ → My video has ten thousand views. ✅\n🔥 Sửa câu: “I have 2 thousands followers.”",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-09-12-vietlish-cong-nghe-mxh.mp3"
+}
