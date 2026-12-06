@@ -1,0 +1,178 @@
+{
+ "id": "v2-2027-06-11-this-or-that-lie-breath-lonely",
+ "date": "2027-06-11",
+ "slug": "this-or-that-lie-breath-lonely",
+ "series": "thisorthat",
+ "level": "Mind Boost",
+ "title": "This or That: lie/lay, breath/breathe, lonely/alone",
+ "bpm": 124,
+ "style": "jersey",
+ "key": "B",
+ "seed": 245,
+ "palettes": [
+  "sunset",
+  "cream",
+  "lime",
+  "ocean"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "This or That?",
+    "3 cặp từ",
+    "hay nhầm nhất"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🤔",
+   "sub": "Chủ đề sức khoẻ",
+   "start": 0.0,
+   "pal": "sunset",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "choice",
+   "label": "THIS OR THAT",
+   "q": "I feel dizzy. I need to ___ down for a while.",
+   "options": [
+    "lie",
+    "lay"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "lie down = nằm xuống • lay + tân ngữ = đặt cái gì xuống",
+   "ex": "Lay your mat on the floor, then lie down.",
+   "exHl": [
+    "Lay your mat",
+    "lie down"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "cream",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 12.5,
+   "explainAt": 14.0,
+   "exAt": 16.0,
+   "beats": 19.5,
+   "flash": [
+    12.5
+   ]
+  },
+  {
+   "type": "choice",
+   "label": "THIS OR THAT",
+   "q": "I was out of ___ after running up the stairs.",
+   "options": [
+    "breathe",
+    "breath"
+   ],
+   "answer": 1,
+   "think": 4,
+   "explain": "breath (n) = hơi thở • breathe (v) = thở",
+   "ex": "Try to breathe slowly through your nose.",
+   "exHl": [
+    "breathe slowly"
+   ],
+   "n": "2/3",
+   "start": 25.0,
+   "pal": "lime",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 12.5,
+   "explainAt": 14.0,
+   "exAt": 16.0,
+   "beats": 19.5,
+   "flash": [
+    12.5
+   ]
+  },
+  {
+   "type": "choice",
+   "label": "THIS OR THAT",
+   "q": "Many elderly people feel ___ and isolated.",
+   "options": [
+    "alone",
+    "lonely"
+   ],
+   "answer": 1,
+   "think": 4,
+   "explain": "lonely = cô đơn (cảm xúc) • alone = một mình (trạng thái)",
+   "ex": "I live alone, but I never feel lonely.",
+   "exHl": [
+    "live alone",
+    "feel lonely"
+   ],
+   "n": "3/3",
+   "start": 44.5,
+   "pal": "ocean",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 12.5,
+   "explainAt": 14.0,
+   "exAt": 16.0,
+   "beats": 19.5,
+   "flash": [
+    12.5
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "lie down • lay something",
+    "out of breath • breathe",
+    "feel lonely • live alone"
+   ],
+   "hl": [
+    "lie down",
+    "out of breath",
+    "feel lonely"
+   ],
+   "title": "Nhớ 3 cặp",
+   "start": 64.0,
+   "pal": "ocean",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5
+   ],
+   "beats": 8.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn chọn đúng mấy câu?",
+    "👇 Comment đáp án nhé!"
+   ],
+   "start": 72.0,
+   "pal": "sunset",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "This or That? 🤔 3 cặp từ hay nhầm nhất khi nói về sức khoẻ: lie/lay, breath/breathe, lonely/alone.\nBạn chọn đúng mấy câu? Comment nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• I feel dizzy. I need to lie down for a while.\n• I was out of breath after running up the stairs.\n• Many elderly people feel lonely and isolated.\n🔥 Đặt 1 câu với “feel lonely”!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 78.0,
+ "audio": "v2/v2-2027-06-11-this-or-that-lie-breath-lonely.mp3"
+}

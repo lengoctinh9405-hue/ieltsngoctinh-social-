@@ -1,0 +1,136 @@
+{
+ "id": "v2-2027-06-15-wordle-hurdle-exhale",
+ "date": "2027-06-15",
+ "slug": "wordle-hurdle-exhale",
+ "series": "wordle",
+ "level": "Mind Boost",
+ "title": "Đoán từ 6 chữ kiểu Wordle: hurdle & exhale – thể thao",
+ "bpm": 124,
+ "style": "chip",
+ "key": "A",
+ "seed": 814,
+ "palettes": [
+  "forest",
+  "graph",
+  "lime",
+  "candy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Wordle IELTS",
+    "bản thể thao",
+    "đoán từ 6 chữ!"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🟨",
+   "sub": "Đoán từ qua ô màu",
+   "start": 0.0,
+   "pal": "forest",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "wordle",
+   "answer": "HURDLE",
+   "guesses": [
+    "HUNTER",
+    "HUDDLE"
+   ],
+   "hint": "rào cản (cũng là môn chạy vượt rào)",
+   "vi": "rào cản",
+   "ex": "Lack of time is a major hurdle for people who want to exercise.",
+   "exHl": "a major hurdle",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "graph",
+   "rowAt": [
+    0.75,
+    3.0
+   ],
+   "hintAt": 5.25,
+   "thinkAt": 6.0,
+   "revealAt": 16.5,
+   "beats": 25.0,
+   "flash": [
+    16.5
+   ],
+   "viAt": 19.0,
+   "exAt": 20.75
+  },
+  {
+   "type": "wordle",
+   "answer": "EXHALE",
+   "guesses": [
+    "EXCITE",
+    "INHALE"
+   ],
+   "hint": "thở ra (động từ)",
+   "vi": "thở ra",
+   "ex": "Inhale deeply, then exhale slowly.",
+   "exHl": "exhale slowly",
+   "n": "2/2",
+   "start": 30.5,
+   "pal": "lime",
+   "rowAt": [
+    0.75,
+    3.0
+   ],
+   "hintAt": 5.25,
+   "thinkAt": 6.0,
+   "revealAt": 16.5,
+   "beats": 25.0,
+   "flash": [
+    16.5
+   ],
+   "viAt": 19.0,
+   "exAt": 20.75
+  },
+  {
+   "type": "recap",
+   "items": [
+    "a major hurdle = rào cản lớn",
+    "inhale – exhale = hít vào – thở ra"
+   ],
+   "hl": [
+    "a major hurdle",
+    "inhale – exhale"
+   ],
+   "title": "Lưu lại 2 từ",
+   "start": 55.5,
+   "pal": "candy",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đoán ra ở lượt mấy?",
+    "👇 Comment đáp án nhé!"
+   ],
+   "start": 62.5,
+   "pal": "forest",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Wordle IELTS – bản thể thao 🟨 2 từ 6 chữ: 1 từ “đắt” cho Writing Task 2 và 1 từ bạn gặp mỗi buổi tập yoga.\nBạn đoán ra ở lượt mấy? Comment nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n🟩 HURDLE – rào cản\n🟩 EXHALE – thở ra\n🔥 Viết 1 câu với “overcome a hurdle”!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-06-15-wordle-hurdle-exhale.mp3"
+}

@@ -1,0 +1,193 @@
+{
+ "id": "v2-2027-05-17-tier-list-difficult",
+ "date": "2027-05-17",
+ "slug": "tier-list-difficult",
+ "series": "tier",
+ "level": "Mind Boost",
+ "title": "Tier list: thay cho “difficult” – chủ đề sức khoẻ & lối sống",
+ "bpm": 116,
+ "style": "funk",
+ "key": "D",
+ "seed": 215,
+ "palettes": [
+  "graph",
+  "peach",
+  "lime",
+  "candy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Tier list",
+    "thay cho “difficult”",
+    "bạn đang hạng mấy?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🏋️",
+   "sub": "Chủ đề sức khoẻ & lối sống",
+   "start": 0.0,
+   "pal": "graph",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "tier",
+   "title": "Thay cho “difficult”",
+   "items": [
+    {
+     "t": "difficult",
+     "tier": "C"
+    },
+    {
+     "t": "hard",
+     "tier": "C"
+    },
+    {
+     "t": "tough",
+     "tier": "B"
+    },
+    {
+     "t": "challenging",
+     "tier": "B"
+    },
+    {
+     "t": "demanding",
+     "tier": "A",
+     "vi": "đòi hỏi nhiều công sức"
+    },
+    {
+     "t": "daunting",
+     "tier": "A",
+     "vi": "khiến người ta e ngại"
+    },
+    {
+     "t": "arduous",
+     "tier": "S",
+     "vi": "gian khổ, vất vả kéo dài"
+    }
+   ],
+   "note": "daunting / arduous dùng cho việc, quá trình – không dùng cho người",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "peach",
+   "itemAt": [
+    1.5,
+    3.25,
+    5.0,
+    6.75,
+    8.5,
+    10.25,
+    12.0
+   ],
+   "noteAt": 14.25,
+   "beats": 18.75
+  },
+  {
+   "type": "choice",
+   "q": "For many people, giving up sugar is a ___ task.",
+   "options": [
+    "daunting",
+    "daunted"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "daunting = (việc) gây nản • daunted = (người) cảm thấy nản",
+   "n": "2/3",
+   "start": 24.25,
+   "pal": "lime",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 11.5,
+   "explainAt": 13.0,
+   "beats": 16.5,
+   "flash": [
+    11.5
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Training for a marathon is physically ___.",
+   "options": [
+    "demanding",
+    "demanded"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "physically demanding = đòi hỏi nhiều thể lực",
+   "ex": "Nursing is a physically demanding job.",
+   "exHl": [
+    "physically demanding"
+   ],
+   "n": "3/3",
+   "start": 40.75,
+   "pal": "candy",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 11.5,
+   "explainAt": 13.0,
+   "exAt": 15.0,
+   "beats": 18.5,
+   "flash": [
+    11.5
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "a challenging / tough decision",
+    "physically demanding",
+    "a daunting task",
+    "an arduous journey"
+   ],
+   "hl": [
+    "challenging",
+    "physically demanding",
+    "daunting task",
+    "arduous journey"
+   ],
+   "title": "Lưu lại 4 cụm",
+   "start": 59.25,
+   "pal": "candy",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại tier list này",
+    "👇 Comment 1 câu với “physically demanding”"
+   ],
+   "start": 68.25,
+   "pal": "graph",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Tier list từ thay thế cho “difficult” 🏋️ Từ nào chỉ ở hạng C, từ nào lên hạng S khi nói về sức khoẻ và lối sống?\nComment 1 câu với “physically demanding” để thầy xem nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nS: arduous | A: demanding, daunting | B: tough, challenging | C: difficult, hard\n• For many people, giving up sugar is a daunting task.\n• Training for a marathon is physically demanding.\n🔥 Viết 1 câu về việc bỏ đồ ngọt với “a daunting task”!",
+ "tags": "#IELTSWriting #HocIELTS",
+ "totalBeats": 74.25,
+ "audio": "v2/v2-2027-05-17-tier-list-difficult.mp3"
+}

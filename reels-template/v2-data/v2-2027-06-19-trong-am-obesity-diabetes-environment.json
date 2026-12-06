@@ -1,0 +1,185 @@
+{
+ "id": "v2-2027-06-19-trong-am-obesity-diabetes-environment",
+ "date": "2027-06-19",
+ "slug": "trong-am-obesity-diabetes-environment",
+ "series": "stress",
+ "level": "Mind Boost",
+ "title": "Trọng âm: obesity, diabetes, environment – từ Task 2 Health",
+ "bpm": 112,
+ "style": "synthwave",
+ "key": "E",
+ "seed": 498,
+ "palettes": [
+  "candy",
+  "forest",
+  "peach",
+  "graph"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "3 từ Task 2",
+    "Health & Environment",
+    "bạn nhấn đúng chưa?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🎙️",
+   "sub": "Dùng nhiều – đọc sai cũng nhiều",
+   "start": 0.0,
+   "pal": "candy",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "stress",
+   "think": 4,
+   "word": "obesity",
+   "vi": "béo phì",
+   "syll": [
+    "o",
+    "be",
+    "si",
+    "ty"
+   ],
+   "stress": 1,
+   "tip": "o-BE-si-ty: đuôi -ity nhấn âm ngay trước nó",
+   "tipHl": [
+    "o-BE-si-ty"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "forest",
+   "syllAt": [
+    0.75,
+    1.25,
+    1.75,
+    2.25
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 11.5,
+   "beats": 19.0,
+   "flash": [
+    11.5
+   ],
+   "readAt": 12.5,
+   "tipAt": 15.0
+  },
+  {
+   "type": "stress",
+   "think": 4,
+   "word": "diabetes",
+   "vi": "bệnh tiểu đường",
+   "syll": [
+    "di",
+    "a",
+    "be",
+    "tes"
+   ],
+   "stress": 2,
+   "tip": "di-a-BE-tes: nhấn âm thứ 3",
+   "tipHl": [
+    "di-a-BE-tes"
+   ],
+   "n": "2/3",
+   "start": 24.5,
+   "pal": "peach",
+   "syllAt": [
+    0.75,
+    1.25,
+    1.75,
+    2.25
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 11.5,
+   "beats": 19.0,
+   "flash": [
+    11.5
+   ],
+   "readAt": 12.5,
+   "tipAt": 15.0
+  },
+  {
+   "type": "stress",
+   "think": 4,
+   "word": "environment",
+   "vi": "môi trường",
+   "syll": [
+    "en",
+    "vi",
+    "ron",
+    "ment"
+   ],
+   "stress": 1,
+   "tip": "en-VI-ron-ment: nhấn âm thứ 2, không nhấn “ment”",
+   "tipHl": [
+    "en-VI-ron-ment"
+   ],
+   "n": "3/3",
+   "start": 43.5,
+   "pal": "graph",
+   "syllAt": [
+    0.75,
+    1.25,
+    1.75,
+    2.25
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 11.5,
+   "beats": 19.0,
+   "flash": [
+    11.5
+   ],
+   "readAt": 12.5,
+   "tipAt": 15.0
+  },
+  {
+   "type": "recap",
+   "items": [
+    "o-BE-si-ty  (obesity)",
+    "di-a-BE-tes  (diabetes)",
+    "en-VI-ron-ment  (environment)"
+   ],
+   "hl": [
+    "BE",
+    "BE",
+    "VI"
+   ],
+   "title": "Nhớ trọng âm",
+   "start": 62.5,
+   "pal": "graph",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5
+   ],
+   "beats": 8.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đọc đúng cả 3 không?",
+    "👇 Comment “BE – BE – VI” nhé!"
+   ],
+   "start": 70.5,
+   "pal": "candy",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "3 từ cực hay dùng trong Task 2 Health & Environment – nhưng đọc sai trọng âm cũng cực nhiều 🎙️ obesity, diabetes, environment: bạn nhấn đúng chưa?\nComment “BE – BE – VI” nếu bạn đọc đúng cả 3 nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• obesity: o-BE-si-ty\n• diabetes: di-a-BE-tes\n• environment: en-VI-ron-ment\n🔥 Trọng âm của “nutrition” và “pollution” rơi vào âm tiết nào?",
+ "tags": "#IELTSSpeaking #PhatAm",
+ "totalBeats": 76.5,
+ "audio": "v2/v2-2027-06-19-trong-am-obesity-diabetes-environment.mp3"
+}

@@ -1,0 +1,193 @@
+{
+ "id": "v2-2027-06-18-vietlish-mot-ngay-cua-toi",
+ "date": "2027-06-18",
+ "slug": "vietlish-mot-ngay-cua-toi",
+ "series": "vietlish",
+ "level": "Mind Solid",
+ "title": "Người Việt nói vs bản xứ nói – kể một ngày của bạn",
+ "bpm": 120,
+ "style": "latin",
+ "key": "D",
+ "seed": 643,
+ "palettes": [
+  "lemon",
+  "sky",
+  "blush",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Kể một ngày",
+    "của bạn",
+    "4 lỗi rất cơ bản"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "⏰",
+   "sub": "Speaking Part 1 – Daily routine",
+   "start": 0.0,
+   "pal": "lemon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chat",
+   "bad": "I take shower at 6 a.m.",
+   "good": "I take a shower at 6 a.m.",
+   "hl": [
+    "take a shower"
+   ],
+   "note": "take / have a shower (cần “a”)",
+   "ex": "I usually have a quick shower after football.",
+   "exHl": [
+    "have a quick shower"
+   ],
+   "n": "1/4",
+   "start": 5.5,
+   "pal": "sky",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "Then I brush teeth.",
+   "good": "Then I brush my teeth.",
+   "hl": [
+    "brush my teeth"
+   ],
+   "note": "brush my teeth / wash my face – cần tính từ sở hữu",
+   "ex": "I wash my face with cold water to wake up.",
+   "exHl": [
+    "wash my face"
+   ],
+   "n": "2/4",
+   "start": 17.5,
+   "pal": "blush",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I haven't time to exercise.",
+   "good": "I don't have time to exercise.",
+   "hl": [
+    "don't have time"
+   ],
+   "note": "Không có thời gian = don't have time",
+   "ex": "I don't have time for breakfast on weekdays.",
+   "exHl": [
+    "don't have time"
+   ],
+   "n": "3/4",
+   "start": 29.5,
+   "pal": "mint",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "Every morning I drink one glass milk.",
+   "good": "Every morning I drink a glass of milk.",
+   "hl": [
+    "a glass of milk"
+   ],
+   "note": "a glass / cup / bottle OF + danh từ",
+   "ex": "I always carry a bottle of water.",
+   "exHl": [
+    "a bottle of water"
+   ],
+   "n": "4/4",
+   "start": 41.5,
+   "pal": "sky",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "I take a shower at 6 a.m.",
+    "Then I brush my teeth.",
+    "I don't have time to exercise.",
+    "Every morning I drink a glass of milk."
+   ],
+   "hl": [
+    "take a shower",
+    "brush my teeth",
+    "don't have time",
+    "a glass of milk"
+   ],
+   "start": 53.5,
+   "pal": "mint",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn thức dậy lúc mấy giờ? ⏰",
+    "👇 Comment bằng tiếng Anh nhé!"
+   ],
+   "start": 62.5,
+   "pal": "lemon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Kể một ngày của bạn bằng tiếng Anh – 4 lỗi rất cơ bản ⏰ Speaking Part 1 chủ đề Daily routine mà sai mấy chỗ này là mất điểm đáng tiếc!\nBạn thức dậy lúc mấy giờ? Comment bằng tiếng Anh nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• I take shower at 6 a.m. ❌ → I take a shower at 6 a.m. ✅\n• Then I brush teeth. ❌ → Then I brush my teeth. ✅\n• I haven't time to exercise. ❌ → I don't have time to exercise. ✅\n• Every morning I drink one glass milk. ❌ → Every morning I drink a glass of milk. ✅\n🔥 Kể buổi sáng của bạn bằng 2 câu tiếng Anh!",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-06-18-vietlish-mot-ngay-cua-toi.mp3"
+}

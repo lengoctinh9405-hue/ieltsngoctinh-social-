@@ -1,0 +1,152 @@
+{
+ "id": "v2-2027-06-22-xep-hang-band-health-master",
+ "date": "2027-06-22",
+ "slug": "xep-hang-band-health-master",
+ "series": "rank",
+ "level": "Mind Master",
+ "title": "Xếp hạng Band: mở bài Task 2 Health & Speaking Part 3",
+ "bpm": 108,
+ "style": "funk",
+ "key": "B",
+ "seed": 715,
+ "palettes": [
+  "graph",
+  "navy",
+  "peach",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Xếp hạng Band",
+    "chủ đề Health",
+    "câu nào lên Band 7+?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🏅",
+   "sub": "Task 2 & Speaking Part 3",
+   "start": 0.0,
+   "pal": "graph",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "rank",
+   "question": "Mở bài: “Should governments tax unhealthy food?”",
+   "items": [
+    {
+     "t": "Nowadays, unhealthy food is a big problem.",
+     "band": "5",
+     "why": "chung chung, chưa nêu quan điểm"
+    },
+    {
+     "t": "Some people believe unhealthy food should be taxed, and I agree with this.",
+     "band": "6",
+     "why": "rõ quan điểm nhưng sát đề"
+    },
+    {
+     "t": "It is often argued that a levy on junk food would curb obesity; I largely agree, provided that healthy alternatives are affordable.",
+     "band": "7.5",
+     "why": "paraphrase tốt, quan điểm có điều kiện",
+     "hl": [
+      "a levy on junk food",
+      "curb obesity",
+      "provided that"
+     ]
+    }
+   ],
+   "order": [
+    2,
+    0,
+    1
+   ],
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "navy",
+   "itemAt": [
+    1.25,
+    2.0,
+    2.75
+   ],
+   "thinkAt": 3.75,
+   "revealAt": 13.75,
+   "beats": 22.25,
+   "flash": [
+    13.75
+   ],
+   "whyAt": 15.25
+  },
+  {
+   "type": "rank",
+   "question": "Part 3: “Why do some people not exercise?”",
+   "items": [
+    {
+     "t": "Because they are lazy.",
+     "band": "5",
+     "why": "quá ngắn, quy chụp"
+    },
+    {
+     "t": "I think the main reason is that they don't have enough time because of work.",
+     "band": "6",
+     "why": "rõ ý, chưa phát triển"
+    },
+    {
+     "t": "I'd say it's largely down to time constraints – after a long day at work, a workout is the last thing on people's minds.",
+     "band": "7.5",
+     "why": "cụm tự nhiên, lý giải rõ",
+     "hl": [
+      "largely down to time constraints",
+      "the last thing on people's minds"
+     ]
+    }
+   ],
+   "order": [
+    1,
+    2,
+    0
+   ],
+   "n": "2/2",
+   "start": 27.75,
+   "pal": "peach",
+   "itemAt": [
+    1.25,
+    2.0,
+    2.75
+   ],
+   "thinkAt": 3.75,
+   "revealAt": 13.75,
+   "beats": 22.25,
+   "flash": [
+    13.75
+   ],
+   "whyAt": 15.25
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn xếp đúng không?",
+    "👇 Comment thứ tự của bạn!"
+   ],
+   "start": 50.0,
+   "pal": "graph",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Xếp hạng Band – chủ đề Health 🏅 1 câu mở bài Task 2 về đánh thuế đồ ăn không lành mạnh và 1 câu trả lời Speaking Part 3: câu nào lên được Band 7+?\nComment thứ tự bạn đoán nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nBand 5: Nowadays, unhealthy food is a big problem. → Band 6: Some people believe unhealthy food should be taxed, and I agree with this. → Band 7.5: It is often argued that a levy on junk food would curb obesity; I largely agree, provided that healthy alternatives are affordable.\nBand 5: Because they are lazy. → Band 6: I think the main reason is that they don't have enough time because of work. → Band 7.5: I'd say it's largely down to time constraints – after a long day at work, a workout is the last thing on people's minds.\n🔥 Viết 1 câu với “provided that” về chủ đề sức khoẻ!",
+ "tags": "#IELTSWriting #IELTSSpeaking",
+ "totalBeats": 56.0,
+ "audio": "v2/v2-2027-06-22-xep-hang-band-health-master.mp3"
+}

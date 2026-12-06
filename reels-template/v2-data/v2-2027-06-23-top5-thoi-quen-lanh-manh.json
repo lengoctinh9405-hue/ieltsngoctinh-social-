@@ -1,0 +1,150 @@
+{
+ "id": "v2-2027-06-23-top5-thoi-quen-lanh-manh",
+ "date": "2027-06-23",
+ "slug": "top5-thoi-quen-lanh-manh",
+ "series": "top5",
+ "level": "Mind Solid",
+ "title": "Top 5 câu nói về thói quen lành mạnh cho Speaking Part 1",
+ "bpm": 112,
+ "style": "dance",
+ "key": "C",
+ "seed": 672,
+ "palettes": [
+  "peach",
+  "navy",
+  "candy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Nói về",
+    "thói quen lành mạnh",
+    "5 câu dùng ngay!"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🥗",
+   "sub": "Speaking Part 1 – Health",
+   "start": 0.0,
+   "pal": "peach",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "top5",
+   "title": "5 câu về thói quen lành mạnh",
+   "items": [
+    {
+     "t": "I try to go to bed before 11.",
+     "sub": "→ try to + V = cố gắng làm gì"
+    },
+    {
+     "t": "I go jogging three times a week.",
+     "sub": "→ once / twice / three times a week"
+    },
+    {
+     "t": "I drink at least two litres of water a day.",
+     "sub": "→ at least = ít nhất"
+    },
+    {
+     "t": "I hardly ever eat fast food.",
+     "sub": "→ hardly ever = hầu như không"
+    },
+    {
+     "t": "I take the stairs instead of the lift.",
+     "sub": "→ instead of + N / V-ing = thay vì"
+    }
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "navy",
+   "itemAt": [
+    1.5,
+    4.0,
+    6.5,
+    9.0,
+    11.5
+   ],
+   "beats": 15.5,
+   "flash": [
+    11.5
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "I go jogging ___ a week.",
+   "options": [
+    "three times",
+    "three time"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "time (lần) đếm được → three times",
+   "n": "2/3",
+   "start": 21.0,
+   "pal": "candy",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 11.5,
+   "explainAt": 13.0,
+   "beats": 16.5,
+   "flash": [
+    11.5
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "I ___ eat fast food – maybe once a month.",
+   "options": [
+    "hardly ever",
+    "always"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "once a month = rất hiếm → hardly ever",
+   "n": "3/3",
+   "start": 37.5,
+   "pal": "navy",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 11.5,
+   "explainAt": 13.0,
+   "beats": 16.5,
+   "flash": [
+    11.5
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại cho Speaking",
+    "👇 Comment thói quen lành mạnh của bạn!"
+   ],
+   "start": 54.0,
+   "pal": "peach",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Nói về thói quen lành mạnh trong Speaking Part 1 🥗 5 câu đơn giản, đúng ngữ pháp, dùng được ngay khi gặp chủ đề Health.\nComment 1 thói quen lành mạnh của bạn bằng tiếng Anh nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nI try to go to bed before 11. → try to + V = cố gắng làm gì • I go jogging three times a week. → once / twice / three times a week • I drink at least two litres of water a day. → at least = ít nhất • I hardly ever eat fast food. → hardly ever = hầu như không • I take the stairs instead of the lift. → instead of + N / V-ing = thay vì\n• I go jogging three times a week.\n• I hardly ever eat fast food – maybe once a month.\n🔥 Trả lời “How often do you exercise?” bằng 1 câu có tần suất!",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 60.0,
+ "audio": "v2/v2-2027-06-23-top5-thoi-quen-lanh-manh.mp3"
+}

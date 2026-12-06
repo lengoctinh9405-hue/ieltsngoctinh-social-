@@ -1,0 +1,133 @@
+{
+ "id": "v2-2027-06-09-myth-fact-reading-speaking",
+ "date": "2027-06-09",
+ "slug": "myth-fact-reading-speaking",
+ "series": "myth",
+ "level": "Mind Boost",
+ "title": "Myth hay Fact: Reading có giờ chép đáp án? Được nhờ giám khảo nhắc lại câu hỏi?",
+ "bpm": 120,
+ "style": "dance",
+ "key": "D",
+ "seed": 660,
+ "palettes": [
+  "lemon",
+  "navy",
+  "blush",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "2 lời đồn",
+    "về phòng thi IELTS",
+    "bạn tin cái nào?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🧐",
+   "sub": "MYTH hay FACT? Đoán trước nhé",
+   "start": 0.0,
+   "pal": "lemon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "myth",
+   "claim": "Thi giấy, Reading cũng có thêm 10 phút để chép đáp án như Listening.",
+   "answer": "MYTH",
+   "explain": [
+    "Reading kéo dài 60 phút, đã bao gồm thời gian ghi đáp án.",
+    "Chỉ Listening thi giấy mới có thêm 10 phút để chép đáp án.",
+    "Thi giấy: nên ghi đáp án thẳng vào answer sheet ngay khi làm bài."
+   ],
+   "source": "ielts.org – Test format",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "navy",
+   "btnAt": 2,
+   "thinkAt": 2.5,
+   "revealAt": 12.5,
+   "explainAt": [
+    14.0,
+    15.5,
+    17.0
+   ],
+   "sourceAt": 18.5,
+   "beats": 22.0,
+   "flash": [
+    12.5
+   ]
+  },
+  {
+   "type": "myth",
+   "claim": "Trong Speaking, bạn được nhờ giám khảo nhắc lại câu hỏi.",
+   "answer": "FACT",
+   "explain": [
+    "Không nghe rõ? Hãy lịch sự hỏi: “Could you repeat the question, please?”",
+    "Hỏi lại một cách tự nhiên là hoàn toàn bình thường.",
+    "Đừng hỏi lại quá nhiều lần – hãy tập trung nghe ngay từ đầu."
+   ],
+   "source": "ielts.org – Speaking test advice",
+   "n": "2/2",
+   "start": 27.5,
+   "pal": "blush",
+   "btnAt": 2,
+   "thinkAt": 2.5,
+   "revealAt": 12.5,
+   "explainAt": [
+    14.0,
+    15.5,
+    17.0
+   ],
+   "sourceAt": 18.5,
+   "beats": 22.0,
+   "flash": [
+    12.5
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Reading: 60 phút gồm cả ghi đáp án",
+    "Speaking: được nhờ nhắc lại câu hỏi"
+   ],
+   "hl": [
+    "60 phút",
+    "nhắc lại câu hỏi"
+   ],
+   "start": 49.5,
+   "pal": "mint",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn từng tin lời đồn nào?",
+    "👇 Comment để thầy giải đáp tiếp nhé!"
+   ],
+   "start": 56.5,
+   "pal": "lemon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "2 lời đồn về phòng thi IELTS mà nhiều bạn vẫn tin 🧐 Reading có thêm giờ chép đáp án không? Speaking có được hỏi lại giám khảo không?\nĐoán MYTH hay FACT trước rồi comment nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• “Thi giấy, Reading cũng có thêm 10 phút để chép đáp án như Listening.” → MYTH\n• “Trong Speaking, bạn được nhờ giám khảo nhắc lại câu hỏi.” → FACT\n🔥 Nói câu nhờ giám khảo nhắc lại câu hỏi một cách lịch sự!",
+ "tags": "#HocIELTS #IELTSReading",
+ "totalBeats": 62.5,
+ "audio": "v2/v2-2027-06-09-myth-fact-reading-speaking.mp3"
+}

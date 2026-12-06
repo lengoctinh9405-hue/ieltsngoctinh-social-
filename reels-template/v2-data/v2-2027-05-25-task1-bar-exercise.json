@@ -1,0 +1,215 @@
+{
+ "id": "v2-2027-05-25-task1-bar-exercise",
+ "date": "2027-05-25",
+ "slug": "task1-bar-exercise",
+ "series": "task1chart",
+ "level": "Mind Boost",
+ "title": "Task 1 Bar chart – thời gian tập thể dục theo độ tuổi, 3 câu mẫu",
+ "bpm": 112,
+ "style": "pop",
+ "key": "G",
+ "seed": 962,
+ "palettes": [
+  "sky",
+  "navy",
+  "cream"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Bar chart",
+    "chủ đề sức khoẻ",
+    "viết sao cho hay?"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "📊",
+   "sub": "Biểu đồ tự vẽ + 3 câu mẫu",
+   "start": 0.0,
+   "pal": "sky",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chart",
+   "kind": "bar",
+   "title": "Weekly exercise (hours) by age group, 2025",
+   "x": [
+    "15–24",
+    "25–44",
+    "45–64",
+    "65+"
+   ],
+   "yMax": 6,
+   "ticks": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "unit": "h",
+   "series": [
+    {
+     "name": "Men",
+     "color": "#2BA8E0",
+     "values": [
+      5.5,
+      4,
+      3,
+      2.5
+     ]
+    },
+    {
+     "name": "Women",
+     "color": "#FB8F2C",
+     "values": [
+      4,
+      3,
+      3.5,
+      2
+     ]
+    }
+   ],
+   "note": "Số liệu minh hoạ",
+   "start": 5.5,
+   "pal": "navy",
+   "beats": 8,
+   "axesAt": 0,
+   "drawFrom": 1,
+   "drawTo": 6
+  },
+  {
+   "type": "sentence",
+   "label": "OVERVIEW",
+   "focus": "all",
+   "text": "Overall, the youngest group exercised the most, and the amount of exercise generally declined with age.",
+   "hl": [
+    "exercised the most",
+    "generally declined with age"
+   ],
+   "explain": [
+    "decline with age = giảm dần theo độ tuổi"
+   ],
+   "n": "1/3",
+   "start": 13.5,
+   "pal": "cream",
+   "focusAt": 0,
+   "textAt": 0.5,
+   "hlAt": 4.5,
+   "explainAt": [
+    6.0
+   ],
+   "beats": 10.0,
+   "flash": [
+    4.5
+   ]
+  },
+  {
+   "type": "sentence",
+   "label": "CHI TIẾT 1",
+   "focus": 0,
+   "text": "Men aged 15–24 spent 5.5 hours a week exercising, the highest figure in the chart.",
+   "hl": [
+    "spent 5.5 hours a week exercising",
+    "the highest figure"
+   ],
+   "explain": [
+    "spend + thời gian + V-ing",
+    "the highest figure = số liệu cao nhất"
+   ],
+   "n": "2/3",
+   "start": 23.5,
+   "pal": "navy",
+   "focusAt": 0,
+   "textAt": 0.5,
+   "hlAt": 4.5,
+   "explainAt": [
+    6.0,
+    7.5
+   ],
+   "beats": 11.5,
+   "flash": [
+    4.5
+   ]
+  },
+  {
+   "type": "sentence",
+   "label": "CHI TIẾT 2",
+   "focus": "all",
+   "text": "Interestingly, women aged 45–64 exercised slightly more than their male counterparts, at 3.5 and 3 hours respectively.",
+   "hl": [
+    "slightly more than",
+    "their male counterparts"
+   ],
+   "explain": [
+    "counterparts = nhóm tương ứng để so sánh",
+    "slightly more = nhiều hơn một chút"
+   ],
+   "n": "3/3",
+   "start": 35.0,
+   "pal": "cream",
+   "focusAt": 0,
+   "textAt": 0.5,
+   "hlAt": 4.5,
+   "explainAt": [
+    6.0,
+    7.5
+   ],
+   "beats": 11.5,
+   "flash": [
+    4.5
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "generally declined with age",
+    "the highest figure in the chart",
+    "slightly more than",
+    "their male counterparts"
+   ],
+   "hl": [
+    "declined with age",
+    "the highest figure",
+    "slightly more than",
+    "counterparts"
+   ],
+   "title": "4 cụm ăn điểm",
+   "start": 46.5,
+   "pal": "cream",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại để viết Bar chart",
+    "👇 Comment 1 câu về nhóm 65+ nhé!"
+   ],
+   "start": 55.5,
+   "pal": "sky",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Bar chart chủ đề sức khoẻ viết sao cho hay? 📊 Biểu đồ tự vẽ về thời gian tập thể dục theo độ tuổi + 3 câu mẫu: overview và 2 câu chi tiết.\nThử viết 1 câu về nhóm 65+ trong phần bình luận nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• Overall, the youngest group exercised the most, and the amount of exercise generally declined with age.\n• Men aged 15–24 spent 5.5 hours a week exercising, the highest figure in the chart.\n• Interestingly, women aged 45–64 exercised slightly more than their male counterparts, at 3.5 and 3 hours respectively.\n🔥 Viết 1 câu so sánh nam và nữ nhóm 25–44 (4 và 3 giờ)!",
+ "tags": "#IELTSWriting #WritingTask1",
+ "totalBeats": 61.5,
+ "audio": "v2/v2-2027-05-25-task1-bar-exercise.mp3"
+}

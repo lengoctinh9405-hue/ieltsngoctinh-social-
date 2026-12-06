@@ -1,0 +1,193 @@
+{
+ "id": "v2-2027-05-30-vietlish-the-thao",
+ "date": "2027-05-30",
+ "slug": "vietlish-the-thao",
+ "series": "vietlish",
+ "level": "Mind Boost",
+ "title": "Người Việt nói vs bản xứ nói – chuyện thể thao",
+ "bpm": 118,
+ "style": "funk",
+ "key": "E",
+ "seed": 479,
+ "palettes": [
+  "sky",
+  "peach",
+  "mint",
+  "lemon"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Nói về thể thao",
+    "kiểu “Vietlish”",
+    "sửa ngay 4 câu"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "⚽",
+   "sub": "Speaking Part 1 – Sport",
+   "start": 0.0,
+   "pal": "sky",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chat",
+   "bad": "I'm a fan of football very much.",
+   "good": "I'm a huge football fan.",
+   "hl": [
+    "a huge football fan"
+   ],
+   "note": "a huge / big fan of… – không thêm “very much”",
+   "ex": "My brother is a huge fan of Formula 1.",
+   "exHl": [
+    "a huge fan of"
+   ],
+   "n": "1/4",
+   "start": 5.5,
+   "pal": "peach",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I play sport to keep my health.",
+   "good": "I play sport to stay in shape.",
+   "hl": [
+    "stay in shape"
+   ],
+   "note": "stay in shape = giữ dáng, giữ sức khoẻ",
+   "ex": "My mum goes dancing to stay in shape.",
+   "exHl": [
+    "stay in shape"
+   ],
+   "n": "2/4",
+   "start": 17.5,
+   "pal": "mint",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "Our team won Thailand 2–0.",
+   "good": "Our team beat Thailand 2–0.",
+   "hl": [
+    "beat Thailand"
+   ],
+   "note": "win + trận đấu/giải • beat + đối thủ",
+   "ex": "We won the final but lost the next tournament.",
+   "exHl": [
+    "won the final"
+   ],
+   "n": "3/4",
+   "start": 29.5,
+   "pal": "lemon",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I go to the gym for losing weight.",
+   "good": "I go to the gym to lose weight.",
+   "hl": [
+    "to lose weight"
+   ],
+   "note": "Chỉ mục đích: to + V (không dùng for + V-ing)",
+   "ex": "I cycle to school to save money.",
+   "exHl": [
+    "to save money"
+   ],
+   "n": "4/4",
+   "start": 41.5,
+   "pal": "peach",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "I'm a huge football fan.",
+    "I play sport to stay in shape.",
+    "Our team beat Thailand 2–0.",
+    "I go to the gym to lose weight."
+   ],
+   "hl": [
+    "a huge football fan",
+    "stay in shape",
+    "beat Thailand",
+    "to lose weight"
+   ],
+   "start": 53.5,
+   "pal": "lemon",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Đội tuyển bạn yêu thích là đội nào? ⚽",
+    "👇 Comment bằng tiếng Anh nhé!"
+   ],
+   "start": 62.5,
+   "pal": "sky",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Nói về thể thao kiểu “Vietlish” – sửa ngay 4 câu ⚽ Đặc biệt là win và beat: thắng trận khác với thắng đối thủ đó nha!\nĐội tuyển bạn yêu thích là đội nào? Comment bằng tiếng Anh nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• I'm a fan of football very much. ❌ → I'm a huge football fan. ✅\n• I play sport to keep my health. ❌ → I play sport to stay in shape. ✅\n• Our team won Thailand 2–0. ❌ → Our team beat Thailand 2–0. ✅\n• I go to the gym for losing weight. ❌ → I go to the gym to lose weight. ✅\n🔥 Điền: “Vietnam ___ Malaysia 3–1 and ___ the cup.” (win / beat)",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-05-30-vietlish-the-thao.mp3"
+}

@@ -1,0 +1,136 @@
+{
+ "id": "v2-2027-05-20-wordle-grain-greasy",
+ "date": "2027-05-20",
+ "slug": "wordle-grain-greasy",
+ "series": "wordle",
+ "level": "Mind Boost",
+ "title": "Đoán từ kiểu Wordle: grain & greasy – chủ đề ăn uống",
+ "bpm": 124,
+ "style": "chip",
+ "key": "C",
+ "seed": 961,
+ "palettes": [
+  "lime",
+  "navy",
+  "peach",
+  "forest"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Wordle IELTS",
+    "chủ đề ăn uống",
+    "đoán từ qua ô màu!"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🟩",
+   "sub": "2 từ cho Speaking & Writing",
+   "start": 0.0,
+   "pal": "lime",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "wordle",
+   "answer": "GRAIN",
+   "guesses": [
+    "STAIR",
+    "GRAPE"
+   ],
+   "hint": "hạt, ngũ cốc (danh từ)",
+   "vi": "ngũ cốc",
+   "ex": "Doctors recommend eating more whole grains.",
+   "exHl": "whole grains",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "navy",
+   "rowAt": [
+    0.75,
+    2.75
+   ],
+   "hintAt": 4.75,
+   "thinkAt": 5.5,
+   "revealAt": 16.0,
+   "beats": 24.25,
+   "flash": [
+    16.0
+   ],
+   "viAt": 18.25,
+   "exAt": 20.0
+  },
+  {
+   "type": "wordle",
+   "answer": "GREASY",
+   "guesses": [
+    "SPEEDY",
+    "GREENS"
+   ],
+   "hint": "nhiều dầu mỡ (tính từ – đồ ăn)",
+   "vi": "nhiều dầu mỡ, béo ngậy",
+   "ex": "I try to avoid greasy food before exams.",
+   "exHl": "greasy food",
+   "n": "2/2",
+   "start": 29.75,
+   "pal": "peach",
+   "rowAt": [
+    0.75,
+    3.0
+   ],
+   "hintAt": 5.25,
+   "thinkAt": 6.0,
+   "revealAt": 16.5,
+   "beats": 25.0,
+   "flash": [
+    16.5
+   ],
+   "viAt": 19.0,
+   "exAt": 20.75
+  },
+  {
+   "type": "recap",
+   "items": [
+    "whole grains = ngũ cốc nguyên hạt",
+    "greasy food = đồ ăn nhiều dầu mỡ"
+   ],
+   "hl": [
+    "whole grains",
+    "greasy food"
+   ],
+   "title": "Lưu lại 2 từ",
+   "start": 54.75,
+   "pal": "forest",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đoán ra ở lượt mấy?",
+    "👇 Comment đáp án nhé!"
+   ],
+   "start": 61.75,
+   "pal": "lime",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Wordle IELTS – chủ đề ăn uống 🟩 Đoán từ qua các ô màu: 1 từ 5 chữ, 1 từ 6 chữ, dùng được cả Speaking lẫn Writing về Health.\nBạn đoán ra ở lượt mấy? Comment nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n🟩 GRAIN – ngũ cốc\n🟩 GREASY – nhiều dầu mỡ, béo ngậy\n🔥 Viết 1 câu với “greasy food”!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 67.75,
+ "audio": "v2/v2-2027-05-20-wordle-grain-greasy.mp3"
+}

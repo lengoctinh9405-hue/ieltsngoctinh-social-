@@ -1,0 +1,136 @@
+{
+ "id": "v2-2027-06-04-wordle-fossil-flood",
+ "date": "2027-06-04",
+ "slug": "wordle-fossil-flood",
+ "series": "wordle",
+ "level": "Mind Boost",
+ "title": "Đoán từ kiểu Wordle: fossil & flood – chủ đề môi trường",
+ "bpm": 124,
+ "style": "chip",
+ "key": "E",
+ "seed": 600,
+ "palettes": [
+  "neon",
+  "peach",
+  "forest",
+  "lime"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Wordle IELTS",
+    "chủ đề môi trường",
+    "đoán từ qua ô màu!"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🌍",
+   "sub": "2 từ cho Task 2 Environment",
+   "start": 0.0,
+   "pal": "neon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "wordle",
+   "answer": "FOSSIL",
+   "guesses": [
+    "FOREST",
+    "FOSTER"
+   ],
+   "hint": "hoá thạch (fossil fuels)",
+   "vi": "hoá thạch",
+   "ex": "Many countries still rely heavily on fossil fuels.",
+   "exHl": "rely heavily on fossil fuels",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "peach",
+   "rowAt": [
+    0.75,
+    3.0
+   ],
+   "hintAt": 5.25,
+   "thinkAt": 6.0,
+   "revealAt": 16.5,
+   "beats": 25.0,
+   "flash": [
+    16.5
+   ],
+   "viAt": 19.0,
+   "exAt": 20.75
+  },
+  {
+   "type": "wordle",
+   "answer": "FLOOD",
+   "guesses": [
+    "FIELD",
+    "PROUD"
+   ],
+   "hint": "lũ lụt (danh từ / động từ)",
+   "vi": "lũ lụt",
+   "ex": "Heavy rain caused severe flooding in the city centre.",
+   "exHl": "severe flooding",
+   "n": "2/2",
+   "start": 30.5,
+   "pal": "forest",
+   "rowAt": [
+    0.75,
+    2.75
+   ],
+   "hintAt": 4.75,
+   "thinkAt": 5.5,
+   "revealAt": 16.0,
+   "beats": 24.25,
+   "flash": [
+    16.0
+   ],
+   "viAt": 18.25,
+   "exAt": 20.0
+  },
+  {
+   "type": "recap",
+   "items": [
+    "rely heavily on fossil fuels",
+    "severe flooding"
+   ],
+   "hl": [
+    "fossil fuels",
+    "severe flooding"
+   ],
+   "title": "Lưu lại 2 cụm",
+   "start": 54.75,
+   "pal": "lime",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đoán ra ở lượt mấy?",
+    "👇 Comment đáp án nhé!"
+   ],
+   "start": 61.75,
+   "pal": "neon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Wordle IELTS – chủ đề môi trường 🌍 2 từ rất hay gặp trong Writing Task 2 Environment: fossil và flood.\nBạn đoán ra ở lượt mấy? Comment nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n🟩 FOSSIL – hoá thạch\n🟩 FLOOD – lũ lụt\n🔥 Viết 1 câu Task 2 với “rely heavily on fossil fuels”!",
+ "tags": "#IELTSWriting #HocIELTS",
+ "totalBeats": 67.75,
+ "audio": "v2/v2-2027-06-04-wordle-fossil-flood.mp3"
+}

@@ -1,0 +1,168 @@
+{
+ "id": "v2-2027-05-28-tier-list-decrease",
+ "date": "2027-05-28",
+ "slug": "tier-list-decrease",
+ "series": "tier",
+ "level": "Mind Master",
+ "title": "Tier list: thay cho “decrease” – Band 7+ dùng từ nào?",
+ "bpm": 124,
+ "style": "kpop",
+ "key": "B",
+ "seed": 931,
+ "palettes": [
+  "retro",
+  "graph",
+  "peach",
+  "neon"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Tier list",
+    "thay cho “decrease”",
+    "Band 7+ dùng từ nào?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "📉",
+   "sub": "Task 1 & Task 2 – Health & Environment",
+   "start": 0.0,
+   "pal": "retro",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "tier",
+   "title": "Thay cho “decrease”",
+   "items": [
+    {
+     "t": "decrease",
+     "tier": "C"
+    },
+    {
+     "t": "go down",
+     "tier": "C"
+    },
+    {
+     "t": "fall",
+     "tier": "B"
+    },
+    {
+     "t": "decline",
+     "tier": "B"
+    },
+    {
+     "t": "diminish",
+     "tier": "A",
+     "vi": "giảm bớt (mức độ, rủi ro)"
+    },
+    {
+     "t": "taper off",
+     "tier": "A",
+     "vi": "giảm dần rồi chững lại"
+    },
+    {
+     "t": "plunge",
+     "tier": "S",
+     "vi": "lao dốc, giảm đột ngột"
+    }
+   ],
+   "note": "diminish thường đi với mức độ, rủi ro, tầm quan trọng",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "graph",
+   "itemAt": [
+    1.5,
+    3.25,
+    5.0,
+    6.75,
+    8.5,
+    10.25,
+    12.0
+   ],
+   "noteAt": 14.25,
+   "beats": 18.75
+  },
+  {
+   "type": "choice",
+   "q": "Sales of sugary drinks ___ by 30% last year.",
+   "options": [
+    "plunged",
+    "were plunged"
+   ],
+   "answer": 0,
+   "think": 4.5,
+   "explain": "plunge (giảm mạnh) là nội động từ → không dùng bị động",
+   "n": "2/3",
+   "start": 24.25,
+   "pal": "peach",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 13.5,
+   "explainAt": 15.0,
+   "beats": 18.5,
+   "flash": [
+    13.5
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Demand for gym memberships began to ___ off after January.",
+   "options": [
+    "taper",
+    "diminish"
+   ],
+   "answer": 0,
+   "think": 4.5,
+   "explain": "taper off = giảm dần (phrasal verb với off) • diminish không đi với off",
+   "ex": "The risk of injury diminishes with proper warm-ups.",
+   "exHl": [
+    "diminishes"
+   ],
+   "n": "3/3",
+   "start": 42.75,
+   "pal": "neon",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 13.5,
+   "explainAt": 15.0,
+   "exAt": 17.0,
+   "beats": 20.5,
+   "flash": [
+    13.5
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại tier list này",
+    "👇 Comment 1 câu với “taper off”"
+   ],
+   "start": 63.25,
+   "pal": "retro",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Tier list từ thay thế cho “decrease” 📉 Band 7+ không chỉ đổi từ mà còn phải dùng đúng ngữ cảnh: diminish cho mức độ, taper off cho xu hướng giảm dần, plunge cho cú giảm đột ngột.\nComment 1 câu với “taper off” nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nS: plunge | A: diminish, taper off | B: fall, decline | C: decrease, go down\n• Sales of sugary drinks plunged by 30% last year.\n• Demand for gym memberships began to taper off after January.\n🔥 Viết 1 câu Task 1 với “plunge” (nhớ: không dùng bị động)!",
+ "tags": "#IELTSWriting #HocIELTS",
+ "totalBeats": 69.25,
+ "audio": "v2/v2-2027-05-28-tier-list-decrease.mp3"
+}

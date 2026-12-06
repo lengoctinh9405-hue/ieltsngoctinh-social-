@@ -1,0 +1,177 @@
+{
+ "id": "v2-2027-05-29-trong-am-vegetable-chocolate-tomato",
+ "date": "2027-05-29",
+ "slug": "trong-am-vegetable-chocolate-tomato",
+ "series": "stress",
+ "level": "Mind Solid",
+ "title": "Trọng âm: vegetable, chocolate, tomato – món ăn hay đọc sai",
+ "bpm": 120,
+ "style": "afro",
+ "key": "C",
+ "seed": 536,
+ "palettes": [
+  "mint",
+  "sunset",
+  "lemon",
+  "grape"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "3 món ăn",
+    "người Việt hay",
+    "đọc sai trọng âm"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "🥦",
+   "sub": "Sửa ngay cho Speaking",
+   "start": 0.0,
+   "pal": "mint",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "stress",
+   "think": 4,
+   "word": "vegetable",
+   "vi": "rau củ",
+   "syll": [
+    "veg",
+    "ta",
+    "ble"
+   ],
+   "stress": 0,
+   "tip": "VEG-ta-ble: chỉ 3 âm tiết, không đọc “ve-giơ-tê-bồ”",
+   "tipHl": [
+    "VEG-ta-ble"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "sunset",
+   "syllAt": [
+    0.75,
+    1.25,
+    1.75
+   ],
+   "thinkAt": 2.5,
+   "revealAt": 11.5,
+   "beats": 18.5,
+   "flash": [
+    11.5
+   ],
+   "readAt": 12.5,
+   "tipAt": 14.5
+  },
+  {
+   "type": "stress",
+   "think": 4,
+   "word": "chocolate",
+   "vi": "sô-cô-la",
+   "syll": [
+    "choc",
+    "late"
+   ],
+   "stress": 0,
+   "tip": "CHOC-late: thường đọc 2 âm tiết, nhấn âm đầu",
+   "tipHl": [
+    "CHOC-late"
+   ],
+   "n": "2/3",
+   "start": 24.0,
+   "pal": "lemon",
+   "syllAt": [
+    0.75,
+    1.25
+   ],
+   "thinkAt": 2.0,
+   "revealAt": 11.0,
+   "beats": 17.5,
+   "flash": [
+    11.0
+   ],
+   "readAt": 12.0,
+   "tipAt": 13.5
+  },
+  {
+   "type": "stress",
+   "think": 4,
+   "word": "tomato",
+   "vi": "cà chua",
+   "syll": [
+    "to",
+    "ma",
+    "to"
+   ],
+   "stress": 1,
+   "tip": "to-MA-to: nhấn âm giữa, không nhấn âm đầu",
+   "tipHl": [
+    "to-MA-to"
+   ],
+   "n": "3/3",
+   "start": 41.5,
+   "pal": "grape",
+   "syllAt": [
+    0.75,
+    1.25,
+    1.75
+   ],
+   "thinkAt": 2.5,
+   "revealAt": 11.5,
+   "beats": 18.5,
+   "flash": [
+    11.5
+   ],
+   "readAt": 12.5,
+   "tipAt": 14.5
+  },
+  {
+   "type": "recap",
+   "items": [
+    "VEG-ta-ble  (vegetable)",
+    "CHOC-late  (chocolate)",
+    "to-MA-to  (tomato)"
+   ],
+   "hl": [
+    "VEG",
+    "CHOC",
+    "MA"
+   ],
+   "title": "Nhớ trọng âm 🥦",
+   "start": 60.0,
+   "pal": "grape",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5
+   ],
+   "beats": 8.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đọc đúng mấy từ?",
+    "👇 Comment từ bạn hay đọc sai nhất!"
+   ],
+   "start": 68.0,
+   "pal": "mint",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "3 món ăn người Việt hay đọc sai trọng âm nhất 🥦 vegetable, chocolate, tomato – bạn đọc đúng chưa?\nComment từ bạn hay đọc sai nhất nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• vegetable: VEG-ta-ble\n• chocolate: CHOC-late\n• tomato: to-MA-to\n🔥 Trọng âm của “banana” và “potato” rơi vào âm tiết nào?",
+ "tags": "#IELTSSpeaking #PhatAm",
+ "totalBeats": 74.0,
+ "audio": "v2/v2-2027-05-29-trong-am-vegetable-chocolate-tomato.mp3"
+}

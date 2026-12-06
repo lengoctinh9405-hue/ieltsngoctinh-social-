@@ -1,0 +1,193 @@
+{
+ "id": "v2-2027-06-10-vietlish-loi-song",
+ "date": "2027-06-10",
+ "slug": "vietlish-loi-song",
+ "series": "vietlish",
+ "level": "Mind Boost",
+ "title": "Người Việt nói vs bản xứ nói – lối sống sinh viên",
+ "bpm": 118,
+ "style": "afro",
+ "key": "G",
+ "seed": 349,
+ "palettes": [
+  "mint",
+  "blush",
+  "sky",
+  "cream"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Thiếu ngủ,",
+    "căng thẳng, mê trà sữa",
+    "nói sao cho đúng?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "😵",
+   "sub": "4 câu lối sống hay nói sai",
+   "start": 0.0,
+   "pal": "mint",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chat",
+   "bad": "I'm very stress these days.",
+   "good": "I've been really stressed out lately.",
+   "hl": [
+    "stressed out"
+   ],
+   "note": "stress (n/v) • stressed (out) = cảm thấy căng thẳng",
+   "ex": "Exams always stress me out.",
+   "exHl": [
+    "stress me out"
+   ],
+   "n": "1/4",
+   "start": 5.5,
+   "pal": "blush",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I sleep not enough.",
+   "good": "I don't get enough sleep.",
+   "hl": [
+    "don't get enough sleep"
+   ],
+   "note": "Phủ định cần trợ động từ: don't + V • get enough sleep = ngủ đủ",
+   "ex": "Teenagers who don't get enough sleep often struggle to focus.",
+   "exHl": [
+    "don't get enough sleep"
+   ],
+   "n": "2/4",
+   "start": 17.5,
+   "pal": "sky",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I have a habit to drink coffee.",
+   "good": "I'm in the habit of drinking coffee.",
+   "hl": [
+    "in the habit of drinking"
+   ],
+   "note": "be in the habit of + V-ing",
+   "ex": "I'm trying to get into the habit of reading before bed.",
+   "exHl": [
+    "get into the habit of reading"
+   ],
+   "n": "3/4",
+   "start": 29.5,
+   "pal": "cream",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I'm crazy milk tea.",
+   "good": "I'm crazy about milk tea.",
+   "hl": [
+    "crazy about"
+   ],
+   "note": "be crazy about = mê tít (văn nói)",
+   "ex": "My little brother is crazy about football.",
+   "exHl": [
+    "crazy about"
+   ],
+   "n": "4/4",
+   "start": 41.5,
+   "pal": "blush",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "I've been really stressed out lately.",
+    "I don't get enough sleep.",
+    "I'm in the habit of drinking coffee.",
+    "I'm crazy about milk tea."
+   ],
+   "hl": [
+    "stressed out",
+    "don't get enough sleep",
+    "in the habit of drinking",
+    "crazy about"
+   ],
+   "start": 53.5,
+   "pal": "cream",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn có “crazy about” trà sữa không? 🧋",
+    "👇 Comment bằng tiếng Anh nhé!"
+   ],
+   "start": 62.5,
+   "pal": "mint",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Thiếu ngủ, căng thẳng, mê trà sữa… nói bằng tiếng Anh sao cho đúng? 😵 4 câu về lối sống sinh viên mà người Việt hay nói sai – đặc biệt “I'm very stress” là sai ngay từ loại từ đó nha!\nComment bằng tiếng Anh nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• I'm very stress these days. ❌ → I've been really stressed out lately. ✅\n• I sleep not enough. ❌ → I don't get enough sleep. ✅\n• I have a habit to drink coffee. ❌ → I'm in the habit of drinking coffee. ✅\n• I'm crazy milk tea. ❌ → I'm crazy about milk tea. ✅\n🔥 Kể 1 thói quen của bạn với “I'm in the habit of…”!",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-06-10-vietlish-loi-song.mp3"
+}

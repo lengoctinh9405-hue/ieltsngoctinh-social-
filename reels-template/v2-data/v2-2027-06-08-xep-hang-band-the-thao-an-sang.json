@@ -1,0 +1,151 @@
+{
+ "id": "v2-2027-06-08-xep-hang-band-the-thao-an-sang",
+ "date": "2027-06-08",
+ "slug": "xep-hang-band-the-thao-an-sang",
+ "series": "rank",
+ "level": "Mind Solid",
+ "title": "Xếp hạng Band: Speaking Part 1 – thể thao & bữa sáng",
+ "bpm": 108,
+ "style": "latin",
+ "key": "B",
+ "seed": 58,
+ "palettes": [
+  "peach",
+  "graph",
+  "mint",
+  "navy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Xếp hạng Band",
+    "Speaking Part 1",
+    "câu nào điểm cao nhất?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🏅",
+   "sub": "Thể thao & bữa sáng",
+   "start": 0.0,
+   "pal": "peach",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "rank",
+   "question": "“Do you like sports?” – xếp từ thấp → cao",
+   "items": [
+    {
+     "t": "Yes, I like sport. It is good.",
+     "band": "4.5",
+     "why": "quá ngắn, ý nghèo"
+    },
+    {
+     "t": "Yes, I like playing table tennis because it helps me relax.",
+     "band": "6",
+     "why": "đúng, có lý do"
+    },
+    {
+     "t": "Absolutely – I play table tennis twice a week; it's a great way to blow off steam after school.",
+     "band": "7",
+     "why": "tự nhiên, có chi tiết",
+     "hl": [
+      "twice a week",
+      "blow off steam"
+     ]
+    }
+   ],
+   "order": [
+    2,
+    0,
+    1
+   ],
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "graph",
+   "itemAt": [
+    1.25,
+    2.0,
+    2.75
+   ],
+   "thinkAt": 3.75,
+   "revealAt": 13.75,
+   "beats": 22.25,
+   "flash": [
+    13.75
+   ],
+   "whyAt": 15.25
+  },
+  {
+   "type": "rank",
+   "question": "“What do you usually have for breakfast?”",
+   "items": [
+    {
+     "t": "I eat bread.",
+     "band": "4.5",
+     "why": "quá ngắn"
+    },
+    {
+     "t": "I usually eat banh mi because it is cheap and delicious.",
+     "band": "6",
+     "why": "đúng, có lý do"
+    },
+    {
+     "t": "I usually grab a banh mi on my way to school – it's quick, cheap and keeps me full until lunch.",
+     "band": "7",
+     "why": "cụm tự nhiên, ý rõ",
+     "hl": [
+      "grab a banh mi on my way to school",
+      "keeps me full until lunch"
+     ]
+    }
+   ],
+   "order": [
+    1,
+    2,
+    0
+   ],
+   "n": "2/2",
+   "start": 27.75,
+   "pal": "mint",
+   "itemAt": [
+    1.25,
+    2.0,
+    2.75
+   ],
+   "thinkAt": 3.75,
+   "revealAt": 13.75,
+   "beats": 22.25,
+   "flash": [
+    13.75
+   ],
+   "whyAt": 15.25
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn xếp đúng không?",
+    "👇 Comment thứ tự của bạn nhé!"
+   ],
+   "start": 50.0,
+   "pal": "peach",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Xếp hạng Band: Speaking Part 1 chủ đề thể thao và bữa sáng 🏅 Câu nào chỉ 4.5, câu nào lên được Band 7?\nComment thứ tự bạn đoán trước khi xem đáp án nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nBand 4.5: Yes, I like sport. It is good. → Band 6: Yes, I like playing table tennis because it helps me relax. → Band 7: Absolutely – I play table tennis twice a week; it's a great way to blow off steam after school.\nBand 4.5: I eat bread. → Band 6: I usually eat banh mi because it is cheap and delicious. → Band 7: I usually grab a banh mi on my way to school – it's quick, cheap and keeps me full until lunch.\n🔥 Nâng cấp câu “I like running. It is good.” lên Band 7!",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 56.0,
+ "audio": "v2/v2-2027-06-08-xep-hang-band-the-thao-an-sang.mp3"
+}

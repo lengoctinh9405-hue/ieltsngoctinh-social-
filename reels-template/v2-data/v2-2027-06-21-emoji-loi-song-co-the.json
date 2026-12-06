@@ -1,0 +1,174 @@
+{
+ "id": "v2-2027-06-21-emoji-loi-song-co-the",
+ "date": "2027-06-21",
+ "slug": "emoji-loi-song-co-the",
+ "series": "emoji",
+ "level": "Mind Boost",
+ "title": "Đoán cụm từ qua emoji – lối sống: put my feet up, I'm all ears, a pain in the neck",
+ "bpm": 120,
+ "style": "pop",
+ "key": "F",
+ "seed": 21,
+ "palettes": [
+  "sunset",
+  "lime",
+  "grape",
+  "ocean"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Đoán cụm từ",
+    "qua EMOJI",
+    "bản lối sống"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🛋️",
+   "sub": "3 idiom có bộ phận cơ thể",
+   "start": 0.0,
+   "pal": "sunset",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🦶",
+    "🛋️",
+    "😌"
+   ],
+   "answer": "put my feet up",
+   "hint": "4 từ",
+   "think": 4,
+   "vi": "nghỉ ngơi, thư giãn",
+   "ex": "After a long week, I just want to put my feet up.",
+   "exHl": "put my feet up",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "lime",
+   "emojiAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "thinkAt": 2,
+   "revealAt": 11.0,
+   "meaningAt": 12.5,
+   "exAt": 14.0,
+   "beats": 20.0,
+   "flash": [
+    11.0
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "👂",
+    "👂",
+    "😃"
+   ],
+   "answer": "I'm all ears",
+   "hint": "3 từ",
+   "think": 4,
+   "vi": "mình đang nghe đây (rất háo hức)",
+   "ex": "Tell me about your trip – I'm all ears!",
+   "exHl": "I'm all ears",
+   "n": "2/3",
+   "start": 25.5,
+   "pal": "grape",
+   "emojiAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "thinkAt": 2,
+   "revealAt": 11.0,
+   "meaningAt": 12.5,
+   "exAt": 14.0,
+   "beats": 20.0,
+   "flash": [
+    11.0
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "😣",
+    "🦒",
+    "💢"
+   ],
+   "answer": "a pain in the neck",
+   "hint": "5 từ",
+   "think": 4.5,
+   "vi": "điều / người gây phiền phức",
+   "ex": "Doing the dishes every night is a pain in the neck.",
+   "exHl": "a pain in the neck",
+   "n": "3/3",
+   "start": 45.5,
+   "pal": "ocean",
+   "emojiAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "thinkAt": 2,
+   "revealAt": 12.0,
+   "meaningAt": 13.5,
+   "exAt": 15.0,
+   "beats": 21.0,
+   "flash": [
+    12.0
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "put my feet up = nghỉ ngơi, thư giãn",
+    "I'm all ears = mình đang nghe đây (rất háo hức)",
+    "a pain in the neck = điều / người gây phiền phức"
+   ],
+   "hl": [
+    "put my feet up",
+    "I'm all ears",
+    "a pain in the neck"
+   ],
+   "title": "Lưu lại 3 cụm",
+   "sub": "Dùng cho Speaking, tránh Writing Task 2",
+   "start": 66.5,
+   "pal": "ocean",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5
+   ],
+   "beats": 8.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Việc nhà nào là “a pain in the neck”? 😆",
+    "👇 Comment số câu đoán đúng!"
+   ],
+   "start": 74.5,
+   "pal": "sunset",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Đoán cụm từ qua EMOJI – bản lối sống 🛋️ 3 idiom có bộ phận cơ thể (feet, ears, neck) cực tự nhiên khi kể chuyện hằng ngày.\nComment số câu bạn đoán đúng nhé 👇 (Dùng cho Speaking, tránh Writing Task 2.)",
+ "comment": "✅ Đáp án / tóm tắt:\n🦶🛋️😌 put my feet up – nghỉ ngơi, thư giãn\n👂👂😃 I'm all ears – mình đang nghe đây (rất háo hức)\n😣🦒💢 a pain in the neck – điều / người gây phiền phức\n🔥 Kể 1 việc bạn thấy là “a pain in the neck” bằng 1 câu tiếng Anh!",
+ "tags": "#IELTSSpeaking #Idioms",
+ "totalBeats": 80.5,
+ "audio": "v2/v2-2027-06-21-emoji-loi-song-co-the.mp3"
+}

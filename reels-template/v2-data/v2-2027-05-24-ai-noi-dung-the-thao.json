@@ -1,0 +1,189 @@
+{
+ "id": "v2-2027-05-24-ai-noi-dung-the-thao",
+ "date": "2027-05-24",
+ "slug": "ai-noi-dung-the-thao",
+ "series": "versus",
+ "level": "Mind Solid",
+ "title": "Ai nói chuẩn hơn? play football, do yoga, a sore throat",
+ "bpm": 118,
+ "style": "funk",
+ "key": "B",
+ "seed": 769,
+ "palettes": [
+  "blush",
+  "lime",
+  "sky",
+  "peach"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Ai nói",
+    "chuẩn hơn?",
+    "bản thể thao & sức khoẻ"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "⚔️",
+   "sub": "3 lỗi cơ bản – 4 giây mỗi câu",
+   "start": 0.0,
+   "pal": "blush",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "versus",
+   "q": "Rủ bạn đi đá bóng",
+   "a": {
+    "name": "Tuấn",
+    "emoji": "👦",
+    "text": "Let's play football this afternoon!"
+   },
+   "b": {
+    "name": "Linh",
+    "emoji": "👧",
+    "text": "Let's play the football this afternoon!"
+   },
+   "answer": "a",
+   "explain": "play + môn thể thao (KHÔNG có “the”)",
+   "ex": "I play badminton twice a week.",
+   "exHl": [
+    "play badminton"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "lime",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 13.5,
+   "beats": 19.5,
+   "flash": [
+    13.5
+   ],
+   "explainAt": 15.0,
+   "exAt": 17.0
+  },
+  {
+   "type": "versus",
+   "q": "Kể về thói quen buổi sáng",
+   "a": {
+    "name": "Minh",
+    "emoji": "🧑",
+    "text": "I play yoga every morning."
+   },
+   "b": {
+    "name": "Vy",
+    "emoji": "👩",
+    "text": "I do yoga every morning."
+   },
+   "answer": "b",
+   "explain": "do + yoga / karate / aerobics (môn không dùng bóng)",
+   "ex": "My grandma does tai chi in the park.",
+   "exHl": [
+    "does tai chi"
+   ],
+   "n": "2/3",
+   "start": 25.0,
+   "pal": "sky",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 13.5,
+   "beats": 19.5,
+   "flash": [
+    13.5
+   ],
+   "explainAt": 15.0,
+   "exAt": 17.0
+  },
+  {
+   "type": "versus",
+   "q": "Xin nghỉ tập vì ốm",
+   "a": {
+    "name": "Huy",
+    "emoji": "👦",
+    "text": "I have sore throat today."
+   },
+   "b": {
+    "name": "An",
+    "emoji": "👧",
+    "text": "I have a sore throat today."
+   },
+   "answer": "b",
+   "explain": "have a sore throat / a cold / a fever (có “a”)",
+   "ex": "She's got a runny nose and a fever.",
+   "exHl": [
+    "a runny nose",
+    "a fever"
+   ],
+   "n": "3/3",
+   "start": 44.5,
+   "pal": "peach",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 13.5,
+   "beats": 19.5,
+   "flash": [
+    13.5
+   ],
+   "explainAt": 15.0,
+   "exAt": 17.0
+  },
+  {
+   "type": "recap",
+   "items": [
+    "play football (không “the”)",
+    "do yoga / do karate",
+    "have a sore throat"
+   ],
+   "hl": [
+    "play football",
+    "do yoga",
+    "a sore throat"
+   ],
+   "title": "Nhớ 3 điểm",
+   "start": 64.0,
+   "pal": "peach",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5
+   ],
+   "beats": 8.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn chọn đúng mấy câu?",
+    "👇 Comment đáp án A/B nhé!"
+   ],
+   "start": 72.0,
+   "pal": "blush",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Ai nói chuẩn hơn? ⚔️ 3 tình huống thể thao & sức khoẻ – bạn có 4 giây để chọn!\nComment đáp án của bạn nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• Đúng: Tuấn – “Let's play football this afternoon!” (play + môn thể thao (KHÔNG có “the”))\n• Đúng: Vy – “I do yoga every morning.” (do + yoga / karate / aerobics (môn không dùng bóng))\n• Đúng: An – “I have a sore throat today.” (have a sore throat / a cold / a fever (có “a”))\n🔥 Kể môn thể thao bạn chơi bằng 1 câu với “play” hoặc “do”!",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 78.0,
+ "audio": "v2/v2-2027-05-24-ai-noi-dung-the-thao.mp3"
+}

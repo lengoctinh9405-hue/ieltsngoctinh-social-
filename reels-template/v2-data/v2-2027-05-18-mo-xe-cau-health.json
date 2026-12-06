@@ -1,0 +1,170 @@
+{
+ "id": "v2-2027-05-18-mo-xe-cau-health",
+ "date": "2027-05-18",
+ "slug": "mo-xe-cau-health",
+ "series": "dissect",
+ "level": "Mind Master",
+ "title": "Mổ xẻ câu Band 8 – Health: coupled with… / would do well to…",
+ "bpm": 108,
+ "style": "pop",
+ "key": "Bb",
+ "seed": 27,
+ "palettes": [
+  "chalk",
+  "cream",
+  "navy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Câu Band 8",
+    "chủ đề Health",
+    "mổ xẻ từng cụm"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🔍",
+   "sub": "Writing Task 2 – nguyên nhân & giải pháp",
+   "start": 0.0,
+   "pal": "chalk",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "dissect",
+   "label": "CÂU 1 – NGUYÊN NHÂN",
+   "sentence": "Desk-bound lifestyles, coupled with an over-reliance on fast food, are largely responsible for the sharp rise in childhood obesity.",
+   "chunks": [
+    {
+     "t": "Desk-bound lifestyles",
+     "label": "Collocation",
+     "vi": "lối sống ngồi nhiều, ít vận động"
+    },
+    {
+     "t": "coupled with",
+     "label": "Liên kết nâng cao",
+     "vi": "cùng với, kết hợp với"
+    },
+    {
+     "t": "an over-reliance on",
+     "label": "Cụm C1",
+     "vi": "sự phụ thuộc quá mức vào"
+    },
+    {
+     "t": "are largely responsible for",
+     "label": "Cụm học thuật",
+     "vi": "là nguyên nhân chính của"
+    }
+   ],
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "cream",
+   "chunkAt": [
+    2.5,
+    6.5,
+    10.5,
+    14.5
+   ],
+   "allAt": 18.5,
+   "beats": 22.0,
+   "flash": [
+    18.5
+   ]
+  },
+  {
+   "type": "dissect",
+   "label": "CÂU 2 – GIẢI PHÁP",
+   "sentence": "Governments would do well to promote active lifestyles, for instance by investing in public sports facilities.",
+   "chunks": [
+    {
+     "t": "would do well to",
+     "label": "Khuyến nghị trang trọng",
+     "vi": "nên (thì sẽ tốt) – mềm hơn “should”"
+    },
+    {
+     "t": "promote active lifestyles",
+     "label": "Collocation",
+     "vi": "khuyến khích lối sống năng động"
+    },
+    {
+     "t": "for instance by investing in",
+     "label": "Đưa ví dụ",
+     "vi": "ví dụ như bằng cách đầu tư vào… (by + V-ing)"
+    },
+    {
+     "t": "public sports facilities",
+     "label": "Cụm danh từ",
+     "vi": "cơ sở thể thao công cộng"
+    }
+   ],
+   "n": "2/2",
+   "start": 27.5,
+   "pal": "navy",
+   "chunkAt": [
+    2.5,
+    6.5,
+    10.5,
+    14.5
+   ],
+   "allAt": 18.5,
+   "beats": 22.0,
+   "flash": [
+    18.5
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "desk-bound lifestyles",
+    "A, coupled with B, …",
+    "be largely responsible for",
+    "would do well to + V",
+    "promote active lifestyles"
+   ],
+   "hl": [
+    "desk-bound lifestyles",
+    "coupled with",
+    "largely responsible for",
+    "would do well to",
+    "promote active lifestyles"
+   ],
+   "title": "5 điểm ăn tiền",
+   "start": 49.5,
+   "pal": "navy",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5,
+    5.5
+   ],
+   "beats": 10.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại cho Writing Task 2",
+    "👇 Thử viết 1 câu với “coupled with” nhé!"
+   ],
+   "start": 59.5,
+   "pal": "chalk",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Câu Band 8 chủ đề Health có gì đặc biệt? 🔍 Thầy mổ xẻ từng cụm trong 2 câu Writing Task 2: 1 câu nêu nguyên nhân, 1 câu đưa giải pháp.\nLưu lại và thử viết 1 câu với “coupled with” trong phần bình luận nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• Desk-bound lifestyles, coupled with an over-reliance on fast food, are largely responsible for the sharp rise in childhood obesity.\n• Governments would do well to promote active lifestyles, for instance by investing in public sports facilities.\n🔥 Viết 1 câu về ô nhiễm không khí với “be largely responsible for”!",
+ "tags": "#IELTSWriting #WritingTask2",
+ "totalBeats": 65.5,
+ "audio": "v2/v2-2027-05-18-mo-xe-cau-health.mp3"
+}

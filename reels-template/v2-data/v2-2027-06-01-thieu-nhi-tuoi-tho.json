@@ -1,0 +1,211 @@
+{
+ "id": "v2-2027-06-01-thieu-nhi-tuoi-tho",
+ "date": "2027-06-01",
+ "slug": "thieu-nhi-tuoi-tho",
+ "series": "convo",
+ "level": "Mind Boost",
+ "title": "1/6 Quốc tế Thiếu nhi: nói về tuổi thơ bằng tiếng Anh",
+ "bpm": 116,
+ "style": "pop",
+ "key": "D",
+ "seed": 416,
+ "palettes": [
+  "candy",
+  "lemon",
+  "sky",
+  "peach"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "1/6",
+    "Quốc tế Thiếu nhi",
+    "nói về tuổi thơ bằng tiếng Anh"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🎈",
+   "sub": "Speaking Part 1 – Childhood",
+   "start": 0.0,
+   "pal": "candy",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "convo",
+   "name": "Bạn cùng lớp",
+   "avatar": "🧒",
+   "msgs": [
+    {
+     "side": "l",
+     "text": "Happy Children's Day! Do you still celebrate it?"
+    },
+    {
+     "side": "r",
+     "text": "Haha, I'm a bit too old for that, but I miss being a kid.",
+     "hl": [
+      "miss being a kid"
+     ]
+    },
+    {
+     "side": "l",
+     "text": "Same! What did you love most as a child?"
+    },
+    {
+     "side": "r",
+     "text": "Playing hide-and-seek with my cousins – those were the days!",
+     "hl": [
+      "those were the days"
+     ]
+    }
+   ],
+   "notes": [
+    "miss being a kid = nhớ hồi còn bé",
+    "those were the days = hồi đó vui thật (hoài niệm)"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "lemon",
+   "msgAt": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "notesAt": [
+    8.25,
+    10.0
+   ],
+   "beats": 14.25,
+   "flash": [
+    8.25
+   ]
+  },
+  {
+   "type": "convo",
+   "name": "Giám khảo Speaking",
+   "avatar": "🧑‍💼",
+   "msgs": [
+    {
+     "side": "l",
+     "text": "What games did you play as a child?"
+    },
+    {
+     "side": "r",
+     "text": "I used to play hopscotch with the kids in my neighbourhood.",
+     "hl": [
+      "used to play"
+     ]
+    },
+    {
+     "side": "l",
+     "text": "Do children today play outside enough?"
+    },
+    {
+     "side": "r",
+     "text": "Not really – many of them spend most of their free time indoors.",
+     "hl": [
+      "spend most of their free time indoors"
+     ]
+    }
+   ],
+   "notes": [
+    "used to + V = đã từng (thói quen trong quá khứ)",
+    "hopscotch = trò nhảy lò cò"
+   ],
+   "n": "2/3",
+   "start": 19.75,
+   "pal": "sky",
+   "msgAt": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "notesAt": [
+    8.25,
+    10.0
+   ],
+   "beats": 14.25,
+   "flash": [
+    8.25
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "When I was a kid, I ___ play outside every afternoon.",
+   "options": [
+    "used to",
+    "was used to"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "used to + V = thói quen trong quá khứ • be used to + V-ing = quen với",
+   "n": "3/3",
+   "start": 34.0,
+   "pal": "peach",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 11.5,
+   "explainAt": 13.0,
+   "beats": 16.5,
+   "flash": [
+    11.5
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "I miss being a kid.",
+    "Those were the days!",
+    "I used to play hopscotch.",
+    "spend most of their free time indoors"
+   ],
+   "hl": [
+    "miss being a kid",
+    "Those were the days",
+    "used to play",
+    "spend most of their free time"
+   ],
+   "title": "Lưu lại 4 câu 🎈",
+   "start": 50.5,
+   "pal": "peach",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Chúc bạn một ngày 1/6 thật vui! 🎈",
+    "👇 Comment trò chơi tuổi thơ bằng tiếng Anh"
+   ],
+   "start": 59.5,
+   "pal": "candy",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "1/6 Quốc tế Thiếu nhi 🎈 Cùng ôn chủ đề Childhood trong Speaking Part 1 qua 2 đoạn chat: hoài niệm tuổi thơ và trả lời giám khảo với “used to”.\nTuổi thơ bạn mê trò gì nhất? Comment bằng tiếng Anh nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nmiss being a kid = nhớ hồi còn bé • those were the days = hồi đó vui thật (hoài niệm)\nused to + V = đã từng (thói quen trong quá khứ) • hopscotch = trò nhảy lò cò\n• When I was a kid, I used to play outside every afternoon.\n🔥 Trả lời “What did you enjoy doing as a child?” bằng 2 câu với “used to”!",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 65.5,
+ "audio": "v2/v2-2027-06-01-thieu-nhi-tuoi-tho.mp3"
+}

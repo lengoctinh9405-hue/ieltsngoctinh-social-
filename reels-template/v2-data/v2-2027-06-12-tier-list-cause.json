@@ -1,0 +1,168 @@
+{
+ "id": "v2-2027-06-12-tier-list-cause",
+ "date": "2027-06-12",
+ "slug": "tier-list-cause",
+ "series": "tier",
+ "level": "Mind Master",
+ "title": "Tier list: thay cho “cause” – Writing Task 2 Health & Environment",
+ "bpm": 124,
+ "style": "kpop",
+ "key": "E",
+ "seed": 623,
+ "palettes": [
+  "candy",
+  "retro",
+  "graph",
+  "peach"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Tier list",
+    "thay cho “cause”",
+    "lên hạng S thế nào?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🏆",
+   "sub": "Writing Task 2 – Band 7+",
+   "start": 0.0,
+   "pal": "candy",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "tier",
+   "title": "Thay cho “cause”",
+   "items": [
+    {
+     "t": "cause",
+     "tier": "C"
+    },
+    {
+     "t": "make",
+     "tier": "C"
+    },
+    {
+     "t": "result in",
+     "tier": "B"
+    },
+    {
+     "t": "bring about",
+     "tier": "B"
+    },
+    {
+     "t": "trigger",
+     "tier": "A",
+     "vi": "gây ra (đột ngột)"
+    },
+    {
+     "t": "fuel",
+     "tier": "A",
+     "vi": "đổ thêm dầu vào lửa, thúc đẩy"
+    },
+    {
+     "t": "be a key driver of",
+     "tier": "S",
+     "vi": "là nguyên nhân thúc đẩy chính"
+    }
+   ],
+   "note": "fuel thường đi với điều tiêu cực: fuel concerns / anxiety",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "retro",
+   "itemAt": [
+    1.5,
+    3.25,
+    5.0,
+    6.75,
+    8.5,
+    10.25,
+    12.0
+   ],
+   "noteAt": 14.25,
+   "beats": 18.75
+  },
+  {
+   "type": "choice",
+   "q": "Sugary snacks are a key ___ of rising obesity rates.",
+   "options": [
+    "driver",
+    "driving"
+   ],
+   "answer": 0,
+   "think": 4.5,
+   "explain": "a key driver of + N = nguyên nhân thúc đẩy chính (danh từ)",
+   "n": "2/3",
+   "start": 24.25,
+   "pal": "graph",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 13.5,
+   "explainAt": 15.0,
+   "beats": 18.5,
+   "flash": [
+    13.5
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "The new policy ___ about significant changes in eating habits.",
+   "options": [
+    "brought",
+    "caused"
+   ],
+   "answer": 0,
+   "think": 4.5,
+   "explain": "bring about = mang lại, tạo ra (thay đổi) • cause không đi với “about”",
+   "ex": "Pollen can trigger asthma attacks in some children.",
+   "exHl": [
+    "trigger asthma attacks"
+   ],
+   "n": "3/3",
+   "start": 42.75,
+   "pal": "peach",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 13.5,
+   "explainAt": 15.0,
+   "exAt": 17.0,
+   "beats": 20.5,
+   "flash": [
+    13.5
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại tier list này",
+    "👇 Comment 1 câu với “a key driver of”"
+   ],
+   "start": 63.25,
+   "pal": "candy",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Tier list từ thay thế cho “cause” 🏆 Bài Task 2 chủ đề Health & Environment của bạn đang dùng hạng C hay đã lên hạng S?\nComment 1 câu với “a key driver of” nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nS: be a key driver of | A: trigger, fuel | B: result in, bring about | C: cause, make\n• Sugary snacks are a key driver of rising obesity rates.\n• The new policy brought about significant changes in eating habits.\n🔥 Viết 1 câu về ô nhiễm không khí với “trigger”!",
+ "tags": "#IELTSWriting #HocIELTS",
+ "totalBeats": 69.25,
+ "audio": "v2/v2-2027-06-12-tier-list-cause.mp3"
+}

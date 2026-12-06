@@ -1,0 +1,186 @@
+{
+ "id": "v2-2027-06-07-listening-phong-gym",
+ "date": "2027-06-07",
+ "slug": "listening-phong-gym",
+ "series": "listening",
+ "level": "Mind Master",
+ "title": "Bẫy Listening: giờ học bị dời & “at first… but…”",
+ "bpm": 112,
+ "style": "pop",
+ "key": "C",
+ "seed": 278,
+ "palettes": [
+  "navy",
+  "cream",
+  "lemon",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Nghe thấy rồi",
+    "mà vẫn sai?",
+    "2 bẫy Listening ở phòng gym"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🎧",
+   "sub": "Đọc lời thoại – đoán đáp án",
+   "start": 0.0,
+   "pal": "navy",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "evidence",
+   "label": "LISTENING • BẪY TÍNH GIỜ",
+   "mode": "transcript",
+   "lines": [
+    {
+     "who": "A",
+     "name": "Receptionist",
+     "text": "The yoga class used to start at 6:30, but from this month it starts half an hour later."
+    },
+    {
+     "who": "B",
+     "name": "Student",
+     "text": "And does it still finish at 8?"
+    },
+    {
+     "who": "A",
+     "name": "Receptionist",
+     "text": "Yes, the finishing time hasn't changed."
+    }
+   ],
+   "question": "What time does the yoga class start now?",
+   "options": [
+    "6:30",
+    "7:00",
+    "7:30"
+   ],
+   "answer": 1,
+   "evidence": "half an hour later",
+   "trap": "6:30",
+   "explain": "“used to start at 6:30” là giờ cũ; muộn hơn nửa tiếng → 7:00. 8:00 là giờ kết thúc.",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "cream",
+   "lineAt": [
+    0.5,
+    1.75,
+    3.0
+   ],
+   "qAt": 4.75,
+   "optAt": [
+    5.5,
+    5.9,
+    6.3
+   ],
+   "thinkAt": 6.75,
+   "revealAt": 16.25,
+   "explainAt": 17.75,
+   "beats": 23.25,
+   "flash": [
+    16.25
+   ]
+  },
+  {
+   "type": "evidence",
+   "label": "LISTENING • MULTIPLE CHOICE",
+   "mode": "transcript",
+   "lines": [
+    {
+     "who": "A",
+     "name": "Coach",
+     "text": "Most members join to lose weight – or at least that's what they tell us at first."
+    },
+    {
+     "who": "B",
+     "name": "Interviewer",
+     "text": "So is that why they stay?"
+    },
+    {
+     "who": "A",
+     "name": "Coach",
+     "text": "Not really. What keeps them coming back is the social side – the friends they make here."
+    }
+   ],
+   "question": "According to the coach, why do members keep coming back?",
+   "options": [
+    "to lose weight",
+    "to make friends",
+    "low fees"
+   ],
+   "answer": 1,
+   "evidence": "the friends they make here",
+   "trap": "to lose weight",
+   "explain": "Giảm cân chỉ là lý do lúc đầu (at first); “Not really…” → lý do ở lại là bạn bè.",
+   "n": "2/2",
+   "start": 28.75,
+   "pal": "lemon",
+   "lineAt": [
+    0.5,
+    1.75,
+    3.0
+   ],
+   "qAt": 4.75,
+   "optAt": [
+    5.5,
+    5.9,
+    6.3
+   ],
+   "thinkAt": 6.75,
+   "revealAt": 16.25,
+   "explainAt": 17.75,
+   "beats": 23.25,
+   "flash": [
+    16.25
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Bẫy giờ: used to / from this month → tính lại",
+    "Bẫy ý: at first… Not really… → chờ ý sau"
+   ],
+   "hl": [
+    "used to / from this month",
+    "at first… Not really…"
+   ],
+   "title": "Nhớ 2 bẫy này",
+   "start": 52.0,
+   "pal": "mint",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn có bị “lừa” không?",
+    "👇 Comment đáp án 2 câu nhé!"
+   ],
+   "start": 59.0,
+   "pal": "navy",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Nghe thấy đáp án rồi mà vẫn sai? 🎧 2 bẫy Listening trong bối cảnh phòng gym: giờ học bị dời và ý “lúc đầu… nhưng thật ra…”.\nĐọc lời thoại, đoán trước rồi comment đáp án nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• What time does the yoga class start now? → 7:00 (“used to start at 6:30” là giờ cũ; muộn hơn nửa tiếng → 7:00. 8:00 là giờ kết thúc.)\n• According to the coach, why do members keep coming back? → to make friends (Giảm cân chỉ là lý do lúc đầu (at first); “Not really…” → lý do ở lại là bạn bè.)\n🔥 Nếu lớp yoga bắt đầu sớm hơn 45 phút so với 7:30 thì là mấy giờ? Trả lời bằng tiếng Anh!",
+ "tags": "#IELTSListening #HocIELTS",
+ "totalBeats": 65.0,
+ "audio": "v2/v2-2027-06-07-listening-phong-gym.mp3"
+}

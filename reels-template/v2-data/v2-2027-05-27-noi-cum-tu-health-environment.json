@@ -1,0 +1,174 @@
+{
+ "id": "v2-2027-05-27-noi-cum-tu-health-environment",
+ "date": "2027-05-27",
+ "slug": "noi-cum-tu-health-environment",
+ "series": "match",
+ "level": "Mind Boost",
+ "title": "Nối cụm từ: collocation sức khoẻ & môi trường",
+ "bpm": 108,
+ "style": "amapiano",
+ "key": "F",
+ "seed": 684,
+ "palettes": [
+  "candy",
+  "ocean",
+  "lemon"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Nối cụm từ",
+    "với nghĩa",
+    "4 giây thôi!"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🔗",
+   "sub": "Health & Environment",
+   "start": 0.0,
+   "pal": "candy",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "match",
+   "title": "Collocation sức khoẻ",
+   "pairs": [
+    [
+     "strengthen your immune system",
+     "tăng cường hệ miễn dịch"
+    ],
+    [
+     "stay hydrated",
+     "uống đủ nước"
+    ],
+    [
+     "build muscle",
+     "tăng cơ"
+    ],
+    [
+     "have a balanced diet",
+     "ăn uống cân bằng"
+    ]
+   ],
+   "order": [
+    2,
+    0,
+    3,
+    1
+   ],
+   "note": "Athletes need to stay hydrated during training.",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "ocean",
+   "leftAt": [
+    0.75,
+    1.15,
+    1.55,
+    1.9500000000000002
+   ],
+   "rightAt": [
+    2.55,
+    2.95,
+    3.35,
+    3.7500000000000004
+   ],
+   "thinkAt": 4.5,
+   "revealAt": 13.5,
+   "beats": 22.5,
+   "flash": [
+    13.5
+   ],
+   "lineAt": [
+    13.5,
+    14.25,
+    15.0,
+    15.75
+   ],
+   "noteAt": 17.25
+  },
+  {
+   "type": "match",
+   "title": "Collocation môi trường (Task 2)",
+   "pairs": [
+    [
+     "reduce carbon emissions",
+     "giảm khí thải carbon"
+    ],
+    [
+     "rising sea levels",
+     "mực nước biển dâng"
+    ],
+    [
+     "tackle deforestation",
+     "giải quyết nạn phá rừng"
+    ],
+    [
+     "the greenhouse effect",
+     "hiệu ứng nhà kính"
+    ]
+   ],
+   "order": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "note": "tackle + vấn đề = giải quyết (dứt khoát)",
+   "n": "2/2",
+   "start": 28.0,
+   "pal": "lemon",
+   "leftAt": [
+    0.75,
+    1.15,
+    1.55,
+    1.9500000000000002
+   ],
+   "rightAt": [
+    2.55,
+    2.95,
+    3.35,
+    3.7500000000000004
+   ],
+   "thinkAt": 4.5,
+   "revealAt": 13.5,
+   "beats": 22.5,
+   "flash": [
+    13.5
+   ],
+   "lineAt": [
+    13.5,
+    14.25,
+    15.0,
+    15.75
+   ],
+   "noteAt": 17.25
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn nối đúng mấy cặp?",
+    "👇 Comment số cặp đúng!"
+   ],
+   "start": 50.5,
+   "pal": "candy",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Nối cụm từ với nghĩa 🔗 4 collocation về sức khoẻ cho Speaking và 4 collocation môi trường “ăn điểm” cho Writing Task 2.\nComment số cặp bạn nối đúng nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nstrengthen your immune system = tăng cường hệ miễn dịch • stay hydrated = uống đủ nước • build muscle = tăng cơ • have a balanced diet = ăn uống cân bằng\nreduce carbon emissions = giảm khí thải carbon • rising sea levels = mực nước biển dâng • tackle deforestation = giải quyết nạn phá rừng • the greenhouse effect = hiệu ứng nhà kính\n🔥 Viết 1 câu Task 2 với “tackle deforestation”!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 56.5,
+ "audio": "v2/v2-2027-05-27-noi-cum-tu-health-environment.mp3"
+}

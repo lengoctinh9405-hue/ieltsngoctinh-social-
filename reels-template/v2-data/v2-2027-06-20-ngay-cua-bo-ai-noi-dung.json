@@ -1,0 +1,188 @@
+{
+ "id": "v2-2027-06-20-ngay-cua-bo-ai-noi-dung",
+ "date": "2027-06-20",
+ "slug": "ngay-cua-bo-ai-noi-dung",
+ "series": "versus",
+ "level": "Mind Boost",
+ "title": "Ngày của Bố: nói lời yêu thương bằng tiếng Anh – ai nói chuẩn?",
+ "bpm": 120,
+ "style": "afro",
+ "key": "A",
+ "seed": 661,
+ "palettes": [
+  "navy",
+  "cream",
+  "sky",
+  "peach"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Ngày của Bố",
+    "nói lời yêu thương",
+    "bằng tiếng Anh"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "👨‍👧",
+   "sub": "Chủ nhật 20/6 – chọn câu chuẩn",
+   "start": 0.0,
+   "pal": "navy",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "versus",
+   "q": "Chúc mừng bố",
+   "a": {
+    "name": "Tuấn",
+    "emoji": "👦",
+    "text": "Happy Father's Day, Dad! You're the best."
+   },
+   "b": {
+    "name": "Đạt",
+    "emoji": "🧑",
+    "text": "Happy Fathers Day, Dad! You're the most best."
+   },
+   "answer": "a",
+   "explain": "Father's Day (có ’s) • the best (không thêm “most”)",
+   "ex": "Happy Father's Day to all the amazing dads out there!",
+   "exHl": [
+    "Father's Day"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "cream",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 13.5,
+   "beats": 19.5,
+   "flash": [
+    13.5
+   ],
+   "explainAt": 15.0,
+   "exAt": 17.0
+  },
+  {
+   "type": "versus",
+   "q": "Cảm ơn bố",
+   "a": {
+    "name": "Vy",
+    "emoji": "👧",
+    "text": "Thanks for always be there for me."
+   },
+   "b": {
+    "name": "Khang",
+    "emoji": "👦",
+    "text": "Thanks for always being there for me."
+   },
+   "answer": "b",
+   "explain": "Thanks for + V-ing • be there for sb = luôn bên cạnh ai",
+   "ex": "My dad is always there for me when I need him.",
+   "exHl": [
+    "always there for me"
+   ],
+   "n": "2/3",
+   "start": 25.0,
+   "pal": "sky",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 13.5,
+   "beats": 19.5,
+   "flash": [
+    13.5
+   ],
+   "explainAt": 15.0,
+   "exAt": 17.0
+  },
+  {
+   "type": "versus",
+   "q": "Khen bố",
+   "a": {
+    "name": "Minh",
+    "emoji": "🧑",
+    "text": "You have a heart of gold, Dad."
+   },
+   "b": {
+    "name": "Lan",
+    "emoji": "👩",
+    "text": "You have a heart of golden, Dad."
+   },
+   "answer": "a",
+   "explain": "a heart of gold = tấm lòng vàng (idiom cố định)",
+   "ex": "My dad has a heart of gold – he helps everyone in the neighbourhood.",
+   "exHl": [
+    "a heart of gold"
+   ],
+   "n": "3/3",
+   "start": 44.5,
+   "pal": "peach",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 13.5,
+   "beats": 19.5,
+   "flash": [
+    13.5
+   ],
+   "explainAt": 15.0,
+   "exAt": 17.0
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Happy Father's Day, Dad!",
+    "Thanks for always being there for me.",
+    "You have a heart of gold."
+   ],
+   "hl": [
+    "Father's Day",
+    "being there for me",
+    "a heart of gold"
+   ],
+   "title": "Lưu lại để gửi bố 💙",
+   "start": 64.0,
+   "pal": "peach",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5
+   ],
+   "beats": 8.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Happy Father's Day! 👨‍👧",
+    "👇 Comment lời chúc bố bằng tiếng Anh"
+   ],
+   "start": 72.0,
+   "pal": "navy",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Ngày của Bố (Chủ nhật 20/6) – nói lời yêu thương bằng tiếng Anh sao cho chuẩn? 👨‍👧 3 câu ngắn, dùng được ngay hôm nay để nhắn cho bố.\nComment lời chúc bố bằng tiếng Anh nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• Đúng: Tuấn – “Happy Father's Day, Dad! You're the best.” (Father's Day (có ’s) • the best (không thêm “most”))\n• Đúng: Khang – “Thanks for always being there for me.” (Thanks for + V-ing • be there for sb = luôn bên cạnh ai)\n• Đúng: Minh – “You have a heart of gold, Dad.” (a heart of gold = tấm lòng vàng (idiom cố định))\n🔥 Viết 1 lời cảm ơn bố bằng tiếng Anh!",
+ "tags": "#TiengAnhGiaoTiep #FathersDay",
+ "totalBeats": 78.0,
+ "audio": "v2/v2-2027-06-20-ngay-cua-bo-ai-noi-dung.mp3"
+}

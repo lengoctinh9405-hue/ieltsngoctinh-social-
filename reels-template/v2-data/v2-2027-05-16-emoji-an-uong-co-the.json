@@ -1,0 +1,176 @@
+{
+ "id": "v2-2027-05-16-emoji-an-uong-co-the",
+ "date": "2027-05-16",
+ "slug": "emoji-an-uong-co-the",
+ "series": "emoji",
+ "level": "Mind Boost",
+ "title": "Đoán cụm từ qua emoji – ăn uống & sức khoẻ: have a sweet tooth, make my mouth water, get back on my feet",
+ "bpm": 120,
+ "style": "afro",
+ "key": "G",
+ "seed": 300,
+ "palettes": [
+  "sunset",
+  "lemon",
+  "mint",
+  "ocean"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Đoán cụm từ",
+    "qua EMOJI",
+    "bản ăn uống & sức khoẻ"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🍰",
+   "sub": "3 idiom có bộ phận cơ thể",
+   "start": 0.0,
+   "pal": "sunset",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "👅",
+    "🍰",
+    "🍭"
+   ],
+   "answer": "have a sweet tooth",
+   "hint": "4 từ",
+   "think": 4,
+   "vi": "hảo ngọt, mê đồ ngọt",
+   "ex": "I have a sweet tooth, so I can never say no to cake.",
+   "exHl": "have a sweet tooth",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "lemon",
+   "emojiAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "thinkAt": 2,
+   "revealAt": 11.0,
+   "meaningAt": 12.5,
+   "exAt": 14.0,
+   "beats": 20.0,
+   "flash": [
+    11.0
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🍜",
+    "👄",
+    "💧"
+   ],
+   "answer": "make my mouth water",
+   "hint": "4 từ",
+   "think": 4,
+   "vi": "làm tôi thèm chảy nước miếng",
+   "ex": "The smell of pho always makes my mouth water.",
+   "exHl": "makes my mouth water",
+   "n": "2/3",
+   "start": 25.5,
+   "pal": "mint",
+   "emojiAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "thinkAt": 2,
+   "revealAt": 11.0,
+   "meaningAt": 12.5,
+   "exAt": 14.0,
+   "beats": 20.0,
+   "flash": [
+    11.0
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🤒",
+    "➡️",
+    "🦶",
+    "💪"
+   ],
+   "answer": "get back on my feet",
+   "hint": "5 từ",
+   "think": 4.5,
+   "vi": "khoẻ lại, hồi phục",
+   "ex": "It took me a week to get back on my feet after the flu.",
+   "exHl": "get back on my feet",
+   "n": "3/3",
+   "start": 45.5,
+   "pal": "ocean",
+   "emojiAt": [
+    0.0,
+    0.5,
+    1.0,
+    1.5
+   ],
+   "thinkAt": 2,
+   "revealAt": 12.0,
+   "meaningAt": 13.5,
+   "exAt": 15.0,
+   "beats": 21.0,
+   "flash": [
+    12.0
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "have a sweet tooth = hảo ngọt, mê đồ ngọt",
+    "make my mouth water = làm tôi thèm chảy nước miếng",
+    "get back on my feet = khoẻ lại, hồi phục"
+   ],
+   "hl": [
+    "have a sweet tooth",
+    "make my mouth water",
+    "get back on my feet"
+   ],
+   "title": "Lưu lại 3 cụm",
+   "sub": "Dùng cho Speaking, tránh Writing Task 2",
+   "start": 66.5,
+   "pal": "ocean",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5
+   ],
+   "beats": 8.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn có “sweet tooth” không? 🍰",
+    "👇 Comment số câu đoán đúng!"
+   ],
+   "start": 74.5,
+   "pal": "sunset",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Đoán cụm từ qua EMOJI – bản ăn uống & sức khoẻ 🍰 3 idiom có bộ phận cơ thể, dùng cực hợp khi nói về món ăn và chuyện ốm đau trong Speaking.\nComment số câu bạn đoán đúng nhé 👇 (Dùng cho Speaking, tránh Writing Task 2.)",
+ "comment": "✅ Đáp án / tóm tắt:\n👅🍰🍭 have a sweet tooth – hảo ngọt, mê đồ ngọt\n🍜👄💧 make my mouth water – làm tôi thèm chảy nước miếng\n🤒➡️🦶💪 get back on my feet – khoẻ lại, hồi phục\n🔥 Kể 1 món ăn “makes your mouth water” bằng 1 câu tiếng Anh!",
+ "tags": "#IELTSSpeaking #Idioms",
+ "totalBeats": 80.5,
+ "audio": "v2/v2-2027-05-16-emoji-an-uong-co-the.mp3"
+}

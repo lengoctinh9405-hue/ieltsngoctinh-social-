@@ -1,0 +1,193 @@
+{
+ "id": "v2-2027-05-19-vietlish-an-uong",
+ "date": "2027-05-19",
+ "slug": "vietlish-an-uong",
+ "series": "vietlish",
+ "level": "Mind Solid",
+ "title": "Người Việt nói vs bản xứ nói – chuyện ăn uống",
+ "bpm": 120,
+ "style": "latin",
+ "key": "A",
+ "seed": 417,
+ "palettes": [
+  "lemon",
+  "sky",
+  "blush",
+  "cream"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Nói về ăn uống",
+    "bằng tiếng Anh",
+    "4 lỗi cơ bản"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🍜",
+   "sub": "Speaking Part 1 – Food",
+   "start": 0.0,
+   "pal": "lemon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chat",
+   "bad": "I eat breakfast at 6 o'clock morning.",
+   "good": "I have breakfast at 6 in the morning.",
+   "hl": [
+    "at 6 in the morning"
+   ],
+   "note": "6 giờ sáng = at 6 in the morning",
+   "ex": "We usually have dinner at 7 in the evening.",
+   "exHl": [
+    "at 7 in the evening"
+   ],
+   "n": "1/4",
+   "start": 5.5,
+   "pal": "sky",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "My mother is a good cooker.",
+   "good": "My mother is a good cook.",
+   "hl": [
+    "a good cook"
+   ],
+   "note": "cook = người nấu ăn • cooker = cái bếp!",
+   "ex": "My dad is a terrible cook, to be honest.",
+   "exHl": [
+    "a terrible cook"
+   ],
+   "n": "2/4",
+   "start": 17.5,
+   "pal": "blush",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I drink coffee every days.",
+   "good": "I drink coffee every day.",
+   "hl": [
+    "every day"
+   ],
+   "note": "every + danh từ số ít",
+   "ex": "I try to walk 5,000 steps every day.",
+   "exHl": [
+    "every day"
+   ],
+   "n": "3/4",
+   "start": 29.5,
+   "pal": "cream",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "Give me the menu.",
+   "good": "Could I see the menu, please?",
+   "hl": [
+    "Could I see the menu"
+   ],
+   "note": "Gọi món lịch sự: Could I…, please?",
+   "ex": "Could I have some more water, please?",
+   "exHl": [
+    "Could I have"
+   ],
+   "n": "4/4",
+   "start": 41.5,
+   "pal": "sky",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "I have breakfast at 6 in the morning.",
+    "My mother is a good cook.",
+    "I drink coffee every day.",
+    "Could I see the menu, please?"
+   ],
+   "hl": [
+    "at 6 in the morning",
+    "a good cook",
+    "every day",
+    "Could I see the menu"
+   ],
+   "start": 53.5,
+   "pal": "cream",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn ăn sáng lúc mấy giờ? 🍳",
+    "👇 Comment bằng tiếng Anh nhé!"
+   ],
+   "start": 62.5,
+   "pal": "lemon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Nói về ăn uống bằng tiếng Anh – 4 lỗi cơ bản rất hay gặp 🍜 Đặc biệt là “cooker”: nói nhầm là thành… cái bếp đó nha!\nBạn ăn sáng lúc mấy giờ? Comment bằng tiếng Anh nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• I eat breakfast at 6 o'clock morning. ❌ → I have breakfast at 6 in the morning. ✅\n• My mother is a good cooker. ❌ → My mother is a good cook. ✅\n• I drink coffee every days. ❌ → I drink coffee every day. ✅\n• Give me the menu. ❌ → Could I see the menu, please? ✅\n🔥 Trả lời “What do you usually have for breakfast?” bằng 1 câu!",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-05-19-vietlish-an-uong.mp3"
+}
