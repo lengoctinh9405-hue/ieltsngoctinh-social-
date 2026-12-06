@@ -36,3 +36,9 @@ Hiệu ứng (sfx/): Pixabay 382717 (whoosh) + pop tự tạo. BẮT BUỘC: anh
 - Bảng màu/nền trong src/ReelsV2/theme.tsx (navy, cream, sunset, mint, grape, ocean, chalk, lemon, blush, neon, xmas, tet, sky); mỗi Reel 2–4 bảng màu, nền đổi theo cảnh bằng wipe tròn.
 - Kiểu nhạc beat.py: pop, dance, latin, afro, funk, chip, house, future, trap, xmas, tet. Anh Tỉnh thích funk/afro/latin/pop vui tươi nhất; SFX khớp từng nhịp (bắt buộc).
 - Anh Tỉnh duyệt (06/12/2026): đoán 4–5 giây, Reel 30–40 giây, có cảnh tóm tắt để người xem kịp tiêu hoá, đa dạng nền và nhạc.
+
+### Reels v2 – đợt 2 (05/02 → 05/04/2027, làm 06/12/2026)
+- Thêm 10 loại cảnh (src/ReelsV2/scenes3.tsx): spot (Sai ở đâu?), match (nối cặp), rank (xếp hạng Band), convo (học qua tin nhắn), wheel (vòng quay từ vựng), wordle (đoán từ ô màu), tier (tier list S/A/B/C), versus (Ai nói đúng?), stress (trọng âm), top5 (đếm ngược).
+- Thêm 6 thể loại nhạc tự sáng tác trong beat.py (không tải nhạc ngoài được vì môi trường chỉ mở registry gói): jersey (jersey club, có tiếng “bed squeak”), amapiano (log drum), kpop (brass stab), disco (nu-disco, bass quãng tám), citypop (slap bass + e-piano), synthwave (arp 16 nốt). SFX mới: flip (lật ô Wordle), spin (vòng quay), whip, squeak.
+- Thêm bảng màu: peach, lime, retro, candy, graph, valentine, forest; nền mới: blobs, zigzag, retro (mặt trời sọc + lưới neon), grid (giấy kẻ ô), hearts.
+- Soạn nhanh bằng v2/kit.py (tự gán level theo chu kỳ S-B-B-B-M, id, bình luận đầu tiên). Nội dung: v2/batch_b6.py, batch_b7.py, batch_b8.py.
