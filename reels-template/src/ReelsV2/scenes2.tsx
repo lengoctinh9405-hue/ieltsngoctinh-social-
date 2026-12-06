@@ -3,6 +3,7 @@ import { AbsoluteFill, interpolate } from "remotion";
 import { FONT } from "../ReviewHocVien/fonts";
 import { SceneProps, Pop, Hl, Chip, shakeAt, breathe, clamp, DO, cardHl } from "./ui";
 import { Pal } from "./theme";
+import { SCENES3 } from "./scenes3";
 
 // ===== Các loại cảnh bổ sung cho Reels v2 =====
 const XANH = "#1FB86A";
@@ -407,4 +408,5 @@ const MissionScene: React.FC<SceneProps> = ({ s, fpb, lb, p }) => {
 export const EXTRA_SCENES: Record<string, React.FC<SceneProps>> = {
   pov: PovScene, swap: SwapScene, myth: MythScene, dissect: DissectScene, evidence: EvidenceScene,
   family: FamilyScene, choice: ChoiceScene, scale: ScaleScene, card: CardScene, mission: MissionScene,
+  ...SCENES3,
 };

@@ -1,0 +1,183 @@
+{
+ "id": "v2-2027-02-12-trong-am-photograph",
+ "date": "2027-02-12",
+ "slug": "trong-am-photograph",
+ "series": "stress",
+ "level": "Mind Master",
+ "title": "Trọng âm: photograph – photography – photographic",
+ "bpm": 112,
+ "style": "synthwave",
+ "key": "A",
+ "seed": 973,
+ "palettes": [
+  "retro",
+  "peach",
+  "graph",
+  "neon"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "1 họ từ",
+    "3 trọng âm khác nhau!",
+    "bạn đọc đúng chưa?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🎵",
+   "sub": "Pronunciation – lỗi rất hay gặp",
+   "start": 0.0,
+   "pal": "retro",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "stress",
+   "word": "photograph",
+   "vi": "bức ảnh",
+   "syll": [
+    "pho",
+    "to",
+    "graph"
+   ],
+   "stress": 0,
+   "think": 4,
+   "tip": "PHO-to-graph: nhấn âm tiết đầu",
+   "tipHl": [
+    "PHO-to-graph"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "peach",
+   "syllAt": [
+    0.75,
+    1.25,
+    1.75
+   ],
+   "thinkAt": 2.5,
+   "revealAt": 11.0,
+   "beats": 18.0,
+   "flash": [
+    11.0
+   ],
+   "readAt": 12.0,
+   "tipAt": 14.0
+  },
+  {
+   "type": "stress",
+   "word": "photography",
+   "vi": "nhiếp ảnh",
+   "syll": [
+    "pho",
+    "tog",
+    "ra",
+    "phy"
+   ],
+   "stress": 1,
+   "think": 4,
+   "tip": "pho-TOG-ra-phy: đuôi -graphy nhấn âm ngay trước nó",
+   "tipHl": [
+    "pho-TOG-ra-phy"
+   ],
+   "n": "2/3",
+   "start": 23.5,
+   "pal": "graph",
+   "syllAt": [
+    0.75,
+    1.25,
+    1.75,
+    2.25
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 11.5,
+   "beats": 19.0,
+   "flash": [
+    11.5
+   ],
+   "readAt": 12.5,
+   "tipAt": 15.0
+  },
+  {
+   "type": "stress",
+   "word": "photographic",
+   "vi": "thuộc nhiếp ảnh",
+   "syll": [
+    "pho",
+    "to",
+    "graph",
+    "ic"
+   ],
+   "stress": 2,
+   "think": 4,
+   "tip": "pho-to-GRAPH-ic: đuôi -ic nhấn âm ngay trước -ic",
+   "tipHl": [
+    "pho-to-GRAPH-ic"
+   ],
+   "n": "3/3",
+   "start": 42.5,
+   "pal": "neon",
+   "syllAt": [
+    0.75,
+    1.25,
+    1.75,
+    2.25
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 11.5,
+   "beats": 19.0,
+   "flash": [
+    11.5
+   ],
+   "readAt": 12.5,
+   "tipAt": 15.0
+  },
+  {
+   "type": "recap",
+   "items": [
+    "PHO-to-graph",
+    "pho-TOG-ra-phy",
+    "pho-to-GRAPH-ic"
+   ],
+   "hl": [
+    "PHO",
+    "TOG",
+    "GRAPH"
+   ],
+   "title": "Nhớ quy tắc 📌",
+   "start": 61.5,
+   "pal": "neon",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5
+   ],
+   "beats": 8.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đọc đúng cả 3 không?",
+    "👇 Comment “PHO – TOG – GRAPH” nhé!"
+   ],
+   "start": 69.5,
+   "pal": "retro",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "1 họ từ mà 3 trọng âm khác nhau! 🎵 photograph – photography – photographic: bạn đọc đúng chưa?\nComment “PHO – TOG – GRAPH” nếu bạn đọc đúng cả 3 nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• photograph: PHO-to-graph\n• photography: pho-TOG-ra-phy\n• photographic: pho-to-GRAPH-ic\n🔥 Trọng âm của “economy” và “economic” nằm ở đâu?",
+ "tags": "#IELTSSpeaking #PhatAm",
+ "totalBeats": 75.5,
+ "audio": "v2/v2-2027-02-12-trong-am-photograph.mp3"
+}

@@ -298,6 +298,31 @@ def sfx(name):
         t = np.arange(n) / SR
         f = 220 + 160 * np.sin(2 * np.pi * 14 * t) * np.exp(-t * 6)
         return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 9) * 0.6
+    if name == "squeak":  # tiếng "bed squeak" đặc trưng jersey club
+        n = int(0.12 * SR)
+        t = np.arange(n) / SR
+        f = 1800 + 900 * np.sin(np.pi * t / t[-1])
+        return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.pi * t / t[-1]) * 0.5
+    if name == "flip":  # lật ô chữ (Wordle)
+        n = int(0.09 * SR)
+        t = np.arange(n) / SR
+        return (bp(noise(n), 1200, 4000) * np.exp(-t * 60) + np.sin(2 * np.pi * 900 * t) * np.exp(-t * 50) * 0.4) * 0.8
+    if name == "spin":  # vòng quay
+        n = int(2.0 * SR)
+        out = np.zeros(n)
+        k = sfx("tick")
+        tt = 0.0
+        gap = 0.05
+        while int(tt * SR) < n - len(k):
+            i = int(tt * SR)
+            out[i:i + len(k)] += k * 0.8
+            tt += gap
+            gap *= 1.12
+        return out
+    if name == "whip":  # chuyển cảnh nhanh
+        n = int(0.22 * SR)
+        t = np.arange(n) / SR
+        return bp(noise(n), 2000, 9000) * np.sin(np.pi * t / t[-1]) ** 3 * 1.2
     if name == "firework":
         n = int(1.5 * SR)
         t = np.arange(n) / SR
@@ -321,6 +346,13 @@ STYLES = {
     "house":  dict(drums="house", lead="pluck", chords="epiano", prog=[1, 4, 0, 5], mode="minor", bass="offsub"),
     "afro":   dict(drums="afro", lead="marimba", chords="marimba", prog=[0, 3, 4, 3], mode="major", bass="log"),
     "chip":   dict(drums="chip", lead="square", chords="square", prog=[0, 5, 3, 4], mode="major", bass="sub"),
+    # --- đợt 2 (02/2027): thể loại đang hot với Gen Z ---
+    "jersey":    dict(drums="jersey", lead="pluck", chords="saw", prog=[5, 3, 0, 4], mode="minor", bass="808", squeak=True),
+    "amapiano":  dict(drums="amapiano", lead="marimba", chords="epiano", prog=[1, 4, 0, 5], mode="minor", bass="log"),
+    "kpop":      dict(drums="four", lead="pluck", chords="brass", prog=[0, 4, 5, 3], mode="major", bass="octave"),
+    "disco":     dict(drums="disco", lead="bell", chords="strings", prog=[1, 4, 0, 5], mode="minor", bass="octave"),
+    "citypop":   dict(drums="funk", lead="marimba", chords="epiano", prog=[3, 4, 2, 5], mode="major", bass="slap"),
+    "synthwave": dict(drums="synthwave", lead="square", chords="arp16", prog=[5, 3, 0, 4], mode="minor", bass="octave"),
 }
 
 
@@ -450,6 +482,39 @@ def render(spec):
             put("drum", SH, b, 0.5 if pos % 4 == 2 else 0.3)
             if not light and pos in (4, 12):
                 put("drum", CL, b, 0.4)
+        elif dp == "jersey":
+            if pos in (0, 3, 6, 8, 10, 13):
+                put("drum", K, b, 0.95); kick_times.append(b)
+            if pos in (4, 12):
+                put("drum", CL, b, 0.8)
+            if pos % 2 == 0:
+                put("drum", HC, b, 0.35)
+            if not light and st.get("squeak") and pos in (6, 14):
+                put("drum", sfx("squeak"), b, 0.35)
+        elif dp == "amapiano":
+            if pos % 4 == 0:
+                put("drum", K, b, 0.7); kick_times.append(b)
+            put("drum", SH, b, 0.45 if pos % 2 else 0.25)
+            if pos in (2, 6, 10, 14):
+                put("drum", RM, b, 0.4)
+            if not light and pos == 12:
+                put("drum", CL, b, 0.5)
+        elif dp == "disco":
+            if pos % 4 == 0:
+                put("drum", K, b, 1.0); kick_times.append(b)
+            if pos in (4, 12):
+                put("drum", CL, b, 0.7); put("drum", SN, b, 0.3)
+            if pos % 4 == 2:
+                put("drum", HO, b, 0.6)
+            elif not light:
+                put("drum", HC, b, 0.3)
+        elif dp == "synthwave":
+            if pos in (0, 8, 10):
+                put("drum", K, b, 1.0); kick_times.append(b)
+            if pos in (4, 12):
+                put("drum", SN, b, 0.95); put("drum", CL, b, 0.5)
+            if pos % 2 == 0:
+                put("drum", HC, b, 0.3)
         elif dp == "chip":
             if pos in (0, 8, 10):
                 put("drum", K, b, 0.9); kick_times.append(b)
@@ -522,6 +587,22 @@ def render(spec):
             arp = [0, 1, 2, 1, 2, 0, 1, 2] if not think else [0, 2]
             for i, k in enumerate(arp):
                 put("chord", marimba(ch[k] + 12, int(0.5 * SR)), b0 + i * (4 / len(arp)), 0.35)
+        elif cs == "brass":
+            offs = [0, 0.75, 1.5, 3, 3.5] if not think else [0]
+            for off in offs:
+                y = chord_pad([m + 12 for m in ch[:3]], int(0.2 * SR), bright + 2500) * env_adsr(int(0.2 * SR), 0.004, 0.06, 0.5, 0.05)
+                put("chord", y, b0 + off, 0.8)
+        elif cs == "strings":
+            n2 = n_bar
+            y = chord_pad([m + 12 for m in ch[:3]], n2, bright) * np.minimum(np.arange(n2) / (0.35 * SR), 1)
+            put("chord", y, b0, 0.5)
+        elif cs == "arp16":
+            seq = [0, 1, 2, 1, 2, 3, 2, 1] if not think else [0]
+            step = 0.25 if not think else 4
+            for i in range(int(4 / step)):
+                m = ch[seq[i % len(seq)] % len(ch)] + 12
+                y = lp(saw(hz(m), int(0.18 * SR)), bright) * env_adsr(int(0.18 * SR), 0.002, 0.08, 0.3, 0.04)
+                put("chord", y, b0 + i * step, 0.3)
         elif cs == "square":
             arp = [0, 1, 2, 3, 2, 1, 0, 1] if not think else [0]
             for i, k in enumerate(arp):
@@ -538,7 +619,15 @@ def render(spec):
             put("chord", pad, b0, 0.5)
         # bass
         if not think or kd == "think":
-            if st["bass"] == "log":
+            if st["bass"] == "octave" and not think:
+                for i in range(8):
+                    put("bass", sub(bass_root + (12 if i % 2 else 0), int(0.42 * spb * SR)), b0 + i * 0.5, 0.7)
+            elif st["bass"] == "slap" and not think:
+                for off, oc in ((0, 0), (0.75, 12), (1.5, 0), (2.5, 0), (2.75, 12), (3.5, 7)):
+                    put("bass", sub(bass_root + oc, int(0.3 * spb * SR)), b0 + off, 0.75)
+            elif st["bass"] in ("octave", "slap"):
+                put("bass", sub(bass_root, int(3.8 * spb * SR)) * np.linspace(0.6, 0.15, int(3.8 * spb * SR)), b0, 0.3)
+            elif st["bass"] == "log":
                 for off in ([0, 1.5, 2.5, 3.25] if not think else [0]):
                     put("bass", logdrum(bass_root + 12, int(0.5 * SR)), b0 + off, 0.75)
             elif st["bass"] == "offsub":

@@ -1,0 +1,136 @@
+{
+ "id": "v2-2027-02-19-wordle-skill-boost",
+ "date": "2027-02-19",
+ "slug": "wordle-skill-boost",
+ "series": "wordle",
+ "level": "Mind Boost",
+ "title": "Đoán từ 5 chữ kiểu Wordle: skill & boost",
+ "bpm": 128,
+ "style": "jersey",
+ "key": "G",
+ "seed": 501,
+ "palettes": [
+  "neon",
+  "peach",
+  "forest",
+  "lime"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Wordle IELTS",
+    "lần 2",
+    "khó hơn chút!"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "🟨",
+   "sub": "Đoán từ 5 chữ qua ô màu",
+   "start": 0.0,
+   "pal": "neon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "wordle",
+   "answer": "SKILL",
+   "guesses": [
+    "SHELL",
+    "STILL"
+   ],
+   "hint": "kỹ năng (danh từ)",
+   "vi": "kỹ năng",
+   "ex": "Time management is an essential skill for students.",
+   "exHl": "essential skill",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "peach",
+   "rowAt": [
+    0.75,
+    2.75
+   ],
+   "hintAt": 4.75,
+   "thinkAt": 5.5,
+   "revealAt": 16.0,
+   "beats": 24.25,
+   "flash": [
+    16.0
+   ],
+   "viAt": 18.25,
+   "exAt": 20.0
+  },
+  {
+   "type": "wordle",
+   "answer": "BOOST",
+   "guesses": [
+    "BOARD",
+    "BOOKS"
+   ],
+   "hint": "thúc đẩy, tăng cường (động từ)",
+   "vi": "thúc đẩy, tăng",
+   "ex": "Regular exercise can boost your mood.",
+   "exHl": "boost your mood",
+   "n": "2/2",
+   "start": 29.75,
+   "pal": "forest",
+   "rowAt": [
+    0.75,
+    2.75
+   ],
+   "hintAt": 4.75,
+   "thinkAt": 5.5,
+   "revealAt": 16.0,
+   "beats": 24.25,
+   "flash": [
+    16.0
+   ],
+   "viAt": 18.25,
+   "exAt": 20.0
+  },
+  {
+   "type": "recap",
+   "items": [
+    "an essential skill",
+    "boost + confidence / mood / sales"
+   ],
+   "hl": [
+    "essential skill",
+    "boost"
+   ],
+   "title": "Lưu lại 2 từ",
+   "start": 54.0,
+   "pal": "lime",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đoán ra ở lượt mấy?",
+    "👇 Comment đáp án nhé!"
+   ],
+   "start": 61.0,
+   "pal": "neon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Wordle IELTS lần 2 🟨 Đoán từ 5 chữ qua ô màu – 2 từ rất hợp cho chủ đề học tập và sức khoẻ.\nComment đáp án của bạn nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n🟩 SKILL – kỹ năng\n🟩 BOOST – thúc đẩy, tăng\n🔥 Viết 1 câu với “boost your confidence”!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 67.0,
+ "audio": "v2/v2-2027-02-19-wordle-skill-boost.mp3"
+}

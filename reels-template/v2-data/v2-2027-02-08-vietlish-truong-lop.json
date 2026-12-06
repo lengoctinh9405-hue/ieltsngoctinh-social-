@@ -1,0 +1,193 @@
+{
+ "id": "v2-2027-02-08-vietlish-truong-lop",
+ "date": "2027-02-08",
+ "slug": "vietlish-truong-lop",
+ "series": "vietlish",
+ "level": "Mind Solid",
+ "title": "Người Việt nói vs bản xứ nói – giới thiệu trường lớp",
+ "bpm": 118,
+ "style": "funk",
+ "key": "A",
+ "seed": 180,
+ "palettes": [
+  "sunset",
+  "mint",
+  "cream",
+  "sky"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "4 lỗi",
+    "ngay câu giới thiệu",
+    "về trường lớp"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🎒",
+   "sub": "Speaking Part 1 – Study",
+   "start": 0.0,
+   "pal": "sunset",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chat",
+   "bad": "I am student.",
+   "good": "I'm a student.",
+   "hl": [
+    "a student"
+   ],
+   "note": "Danh từ đếm được số ít cần a / an",
+   "ex": "My brother is an engineer.",
+   "exHl": [
+    "an engineer"
+   ],
+   "n": "1/4",
+   "start": 5.5,
+   "pal": "mint",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "My teacher very kind.",
+   "good": "My teacher is very kind.",
+   "hl": [
+    "is very kind"
+   ],
+   "note": "Thiếu động từ to be",
+   "ex": "Our classroom is really bright.",
+   "exHl": [
+    "is really bright"
+   ],
+   "n": "2/4",
+   "start": 17.5,
+   "pal": "cream",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I go to school every day morning.",
+   "good": "I go to school every morning.",
+   "hl": [
+    "every morning"
+   ],
+   "note": "every morning, không nói “every day morning”",
+   "ex": "I usually revise every evening.",
+   "exHl": [
+    "every evening"
+   ],
+   "n": "3/4",
+   "start": 29.5,
+   "pal": "sky",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "Yesterday I don't go to school.",
+   "good": "Yesterday I didn't go to school.",
+   "hl": [
+    "didn't go"
+   ],
+   "note": "Yesterday → quá khứ: didn't + V",
+   "ex": "I didn't sleep well last night.",
+   "exHl": [
+    "didn't sleep"
+   ],
+   "n": "4/4",
+   "start": 41.5,
+   "pal": "mint",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "I'm a student.",
+    "My teacher is very kind.",
+    "I go to school every morning.",
+    "Yesterday I didn't go to school."
+   ],
+   "hl": [
+    "a student",
+    "is very kind",
+    "every morning",
+    "didn't go"
+   ],
+   "start": 53.5,
+   "pal": "sky",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn còn mắc lỗi nào?",
+    "👇 Comment số câu cho thầy biết!"
+   ],
+   "start": 62.5,
+   "pal": "sunset",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "4 lỗi rất hay gặp ngay khi giới thiệu về trường lớp 🎒 Speaking Part 1 mà sai từ câu đầu là mất điểm đáng tiếc!\nBạn từng mắc lỗi nào? Comment số câu 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• I am student. ❌ → I'm a student. ✅\n• My teacher very kind. ❌ → My teacher is very kind. ✅\n• I go to school every day morning. ❌ → I go to school every morning. ✅\n• Yesterday I don't go to school. ❌ → Yesterday I didn't go to school. ✅\n🔥 Giới thiệu trường của bạn bằng 2 câu tiếng Anh!",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-02-08-vietlish-truong-lop.mp3"
+}

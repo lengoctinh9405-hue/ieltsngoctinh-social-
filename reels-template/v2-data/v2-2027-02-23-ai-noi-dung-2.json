@@ -1,0 +1,166 @@
+{
+ "id": "v2-2027-02-23-ai-noi-dung-2",
+ "date": "2027-02-23",
+ "slug": "ai-noi-dung-2",
+ "series": "versus",
+ "level": "Mind Solid",
+ "title": "Ai nói chuẩn hơn? like + V-ing, My friend and I, on Monday",
+ "bpm": 118,
+ "style": "funk",
+ "key": "A",
+ "seed": 651,
+ "palettes": [
+  "blush",
+  "lime",
+  "sky",
+  "peach"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Ai nói",
+    "chuẩn hơn?",
+    "lần 2 nè!"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🥊",
+   "sub": "3 lỗi cơ bản rất hay gặp",
+   "start": 0.0,
+   "pal": "blush",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "versus",
+   "q": "Giới thiệu sở thích",
+   "a": {
+    "name": "Khoa",
+    "emoji": "👦",
+    "text": "I like play games."
+   },
+   "b": {
+    "name": "Mai",
+    "emoji": "👧",
+    "text": "I like playing games."
+   },
+   "answer": "b",
+   "explain": "like + V-ing (hoặc like to + V)",
+   "ex": "I like listening to music before bed.",
+   "exHl": [
+    "like listening"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "lime",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 13.5,
+   "beats": 19.5,
+   "flash": [
+    13.5
+   ],
+   "explainAt": 15.0,
+   "exAt": 17.0
+  },
+  {
+   "type": "versus",
+   "q": "Kể chuyện đi xem phim",
+   "a": {
+    "name": "Nam",
+    "emoji": "🧑",
+    "text": "I and my friend went to the cinema."
+   },
+   "b": {
+    "name": "Hà",
+    "emoji": "👩",
+    "text": "My friend and I went to the cinema."
+   },
+   "answer": "b",
+   "explain": "Lịch sự: nhắc người khác trước, “I” sau",
+   "ex": "My sister and I share a room.",
+   "exHl": [
+    "My sister and I"
+   ],
+   "n": "2/3",
+   "start": 25.0,
+   "pal": "sky",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 13.5,
+   "beats": 19.5,
+   "flash": [
+    13.5
+   ],
+   "explainAt": 15.0,
+   "exAt": 17.0
+  },
+  {
+   "type": "versus",
+   "q": "Hẹn lịch học",
+   "a": {
+    "name": "Long",
+    "emoji": "👦",
+    "text": "See you on Monday!"
+   },
+   "b": {
+    "name": "Thư",
+    "emoji": "👧",
+    "text": "See you in Monday!"
+   },
+   "answer": "a",
+   "explain": "on + thứ trong tuần",
+   "ex": "The test is on Friday morning.",
+   "exHl": [
+    "on Friday morning"
+   ],
+   "n": "3/3",
+   "start": 44.5,
+   "pal": "peach",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 13.5,
+   "beats": 19.5,
+   "flash": [
+    13.5
+   ],
+   "explainAt": 15.0,
+   "exAt": 17.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn chọn đúng mấy câu?",
+    "👇 Comment đáp án nhé!"
+   ],
+   "start": 64.0,
+   "pal": "blush",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Ai nói chuẩn hơn? – lần 2 🥊 3 lỗi cơ bản mà rất nhiều bạn vẫn mắc khi nói nhanh.\nComment đáp án của bạn nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• Đúng: Mai – “I like playing games.” (like + V-ing (hoặc like to + V))\n• Đúng: Hà – “My friend and I went to the cinema.” (Lịch sự: nhắc người khác trước, “I” sau)\n• Đúng: Long – “See you on Monday!” (on + thứ trong tuần)\n🔥 Điền giới từ: “I was born ___ 2008, ___ 15th May.”",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 70.0,
+ "audio": "v2/v2-2027-02-23-ai-noi-dung-2.mp3"
+}

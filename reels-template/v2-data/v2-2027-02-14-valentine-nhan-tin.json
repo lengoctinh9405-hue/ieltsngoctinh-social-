@@ -1,0 +1,214 @@
+{
+ "id": "v2-2027-02-14-valentine-nhan-tin",
+ "date": "2027-02-14",
+ "slug": "valentine-nhan-tin",
+ "series": "convo",
+ "level": "Mind Boost",
+ "title": "Valentine: nhắn tin tiếng Anh sao cho “mượt”",
+ "bpm": 118,
+ "style": "disco",
+ "key": "F",
+ "seed": 840,
+ "palettes": [
+  "valentine",
+  "cream",
+  "valentine",
+  "candy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Valentine",
+    "nhắn tin tiếng Anh",
+    "sao cho “mượt”?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "💌",
+   "sub": "2 đoạn chat mẫu siêu tự nhiên",
+   "start": 0.0,
+   "pal": "valentine",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "convo",
+   "name": "Crush 💘",
+   "avatar": "😊",
+   "msgs": [
+    {
+     "side": "l",
+     "text": "Happy Valentine's Day! 🌹"
+    },
+    {
+     "side": "r",
+     "text": "Aww, thank you! You made my day.",
+     "hl": [
+      "You made my day"
+     ]
+    },
+    {
+     "side": "l",
+     "text": "Do you want to grab a bubble tea after school?",
+     "hl": [
+      "grab a bubble tea"
+     ]
+    },
+    {
+     "side": "r",
+     "text": "I'd love to!",
+     "hl": [
+      "I'd love to"
+     ]
+    }
+   ],
+   "notes": [
+    "You made my day = bạn làm mình vui cả ngày",
+    "I'd love to = mình rất muốn"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "cream",
+   "msgAt": [
+    1.0,
+    2.75,
+    4.5,
+    6.25
+   ],
+   "notesAt": [
+    7.5,
+    9.0
+   ],
+   "beats": 13.0,
+   "flash": [
+    7.5
+   ]
+  },
+  {
+   "type": "convo",
+   "name": "Bạn thân",
+   "avatar": "🧑",
+   "msgs": [
+    {
+     "side": "l",
+     "text": "Are you doing anything for Valentine's Day?"
+    },
+    {
+     "side": "r",
+     "text": "Not really. I'm just going to chill at home.",
+     "hl": [
+      "chill at home"
+     ]
+    },
+    {
+     "side": "l",
+     "text": "Same here! Let's watch a movie together then."
+    },
+    {
+     "side": "r",
+     "text": "Sounds like a plan!",
+     "hl": [
+      "Sounds like a plan"
+     ]
+    }
+   ],
+   "notes": [
+    "chill = thư giãn",
+    "Sounds like a plan! = Chốt kèo!"
+   ],
+   "n": "2/3",
+   "start": 18.5,
+   "pal": "valentine",
+   "msgAt": [
+    1.0,
+    2.75,
+    4.5,
+    6.25
+   ],
+   "notesAt": [
+    7.5,
+    9.0
+   ],
+   "beats": 13.0,
+   "flash": [
+    7.5
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Do you want to ___ a bubble tea after school?",
+   "options": [
+    "grab",
+    "catch"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "grab a coffee / a bite / a bubble tea = đi uống, ăn nhanh",
+   "n": "3/3",
+   "start": 31.5,
+   "pal": "candy",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 12.0,
+   "explainAt": 13.5,
+   "beats": 17.0,
+   "flash": [
+    12.0
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "You made my day!",
+    "Do you want to grab a bubble tea?",
+    "I'd love to!",
+    "Sounds like a plan!"
+   ],
+   "hl": [
+    "made my day",
+    "grab a bubble tea",
+    "I'd love to",
+    "Sounds like a plan"
+   ],
+   "title": "Lưu lại 4 câu 💌",
+   "start": 48.5,
+   "pal": "candy",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Happy Valentine's Day! 💘",
+    "👇 Tag người bạn muốn rủ đi trà sữa"
+   ],
+   "start": 57.5,
+   "pal": "valentine",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Valentine nhắn tin tiếng Anh sao cho “mượt”? 💌 2 đoạn chat mẫu: với crush và với bạn thân – toàn câu người bản xứ dùng hằng ngày.\nTag người bạn muốn rủ đi trà sữa nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nYou made my day = bạn làm mình vui cả ngày • I'd love to = mình rất muốn\nchill = thư giãn • Sounds like a plan! = Chốt kèo!\n• Do you want to grab a bubble tea after school?\n🔥 Trả lời tin nhắn “Do you want to hang out tonight?” bằng 1 câu!",
+ "tags": "#TiengAnhGiaoTiep #Valentine",
+ "totalBeats": 63.5,
+ "audio": "v2/v2-2027-02-14-valentine-nhan-tin.mp3"
+}

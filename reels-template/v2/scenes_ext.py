@@ -228,3 +228,202 @@ def x_mission(s, B, sec, fx):
     if s.get("tip"):
         fx(s["tipAt"], "pop")
     fx(s["beats"] - 0.5, "whoosh", 0.7)
+
+
+# ===== Đợt 2 (02/2027) =====
+def _guess(s, think_from, B, sec, fx, end_after, default=4.5):
+    s["thinkAt"], s["revealAt"] = _think(s, think_from, B, default)
+    r = s["revealAt"]
+    s.setdefault("beats", r + end_after)
+    s.setdefault("flash", [r])
+    sec(0, s["thinkAt"], "groove")
+    sec(s["thinkAt"], r - 1, "think")
+    sec(r - 1, r, "build")
+    sec(r, s["beats"], "drop")
+    return r
+
+
+def x_spot(s, B, sec, fx):
+    n = len(s["sentence"].split(" "))
+    s["wordAt"] = [0.5 + 0.2 * i for i in range(n)]
+    t0 = s["wordAt"][-1] + 0.75
+    r = _guess(s, t0, B, sec, fx, 7)
+    s.update(fixAt=r + 1, explainAt=r + 2.5)
+    fx(0, "pop")
+    fx(0.5, "typing", 0.7)
+    fx(r, "buzz", 0.8)
+    fx(r, "impact", 0.5)
+    fx(r + 1, "correct")
+    fx(r + 2.5, "pop")
+    fx(s["beats"] - 0.5, "whoosh", 0.7)
+
+
+def x_match(s, B, sec, fx):
+    n = len(s["pairs"])
+    s["leftAt"] = [0.75 + 0.4 * i for i in range(n)]
+    s["rightAt"] = [0.95 + 0.4 * i + 0.4 * n for i in range(n)]
+    t0 = s["rightAt"][-1] + 0.75
+    end = 0.75 * n + 3 + (3 if s.get("note") else 0)
+    r = _guess(s, t0, B, sec, fx, end)
+    s["lineAt"] = [r + 0.75 * i for i in range(n)]
+    s["noteAt"] = r + 0.75 * n + 0.75
+    fx(0, "pop")
+    for b in s["leftAt"] + s["rightAt"]:
+        fx(b, "pop", 0.5)
+    for b in s["lineAt"]:
+        fx(b, "whip", 0.6)
+        fx(b + 0.4, "ding", 0.45)
+    if s.get("note"):
+        fx(s["noteAt"], "pop")
+    fx(s["beats"] - 0.5, "whoosh", 0.7)
+
+
+def x_rank(s, B, sec, fx):
+    n = len(s["items"])
+    s["itemAt"] = [1.25 + 0.75 * i for i in range(n)]
+    t0 = s["itemAt"][-1] + 1
+    r = _guess(s, t0, B, sec, fx, 8.5, 5)
+    s["whyAt"] = r + 1.5
+    fx(0, "pop")
+    for b in s["itemAt"]:
+        fx(b, "whoosh", 0.4)
+        fx(b, "pop", 0.6)
+    fx(r, "whip", 0.8)
+    fx(r + 0.4, "correct")
+    fx(r + 1.5, "sparkle", 0.6)
+    fx(s["beats"] - 0.5, "whoosh", 0.7)
+
+
+def x_convo(s, B, sec, fx):
+    n = len(s["msgs"])
+    s["msgAt"] = [1 + 2 * i for i in range(n)]
+    t = s["msgAt"][-1] + 1.25
+    s["notesAt"] = [t + 1.75 * i for i in range(len(s["notes"]))]
+    s.setdefault("beats", t + 1.75 * len(s["notes"]) + 2.5)
+    s["flash"] = [t]
+    sec(0, t, "groove")
+    sec(t, s["beats"], "drop")
+    for i, b in enumerate(s["msgAt"]):
+        fx(b - 0.6, "typing", 0.5)
+        fx(b, "send" if s["msgs"][i]["side"] == "r" else "pop", 0.7)
+    fx(t, "ding", 0.7)
+    for b in s["notesAt"]:
+        fx(b, "pop", 0.8)
+    fx(s["beats"] - 0.5, "whoosh", 0.7)
+
+
+def x_wheel(s, B, sec, fx):
+    s.update(spinFrom=1, spinTo=1 + B(2.0))
+    s["cardAt"] = s["spinTo"] + 1.5
+    s["exAt"] = s["cardAt"] + 2.5
+    s.setdefault("beats", s["exAt"] + 4.5)
+    s["flash"] = [s["spinTo"], s["cardAt"]]
+    sec(0, s["spinTo"] - 1, "groove")
+    sec(s["spinTo"] - 1, s["spinTo"], "build")
+    sec(s["spinTo"], s["beats"], "drop")
+    fx(0, "pop")
+    fx(1, "spin", 0.9)
+    fx(s["spinTo"], "impact", 0.6)
+    fx(s["spinTo"], "ding")
+    fx(s["cardAt"], "sparkle", 0.6)
+    fx(s["cardAt"] + 1, "pop")
+    fx(s["exAt"], "pop", 0.7)
+    fx(s["beats"] - 0.5, "whoosh", 0.7)
+
+
+def x_wordle(s, B, sec, fx):
+    k = len(s["answer"])
+    g = len(s["guesses"])
+    s["rowAt"] = [0.75 + (k * 0.25 + 0.75) * i for i in range(g)]
+    s["hintAt"] = s["rowAt"][-1] + k * 0.25 + 0.75
+    r = _guess(s, s["hintAt"] + 0.75, B, sec, fx, 0.25 * k + 7)
+    s["viAt"] = r + 0.25 * k + 1
+    s["exAt"] = s["viAt"] + 1.75
+    fx(0, "pop")
+    for a in s["rowAt"]:
+        for i in range(k):
+            fx(a + 0.25 * i, "flip", 0.7)
+    fx(s["hintAt"], "pop")
+    for i in range(k):
+        fx(r + 0.25 * i, "flip", 0.9)
+    fx(r + 0.25 * k, "correct")
+    fx(r + 0.25 * k, "impact", 0.5)
+    fx(s["viAt"], "pop")
+    fx(s["exAt"], "pop", 0.7)
+    fx(s["beats"] - 0.5, "whoosh", 0.7)
+
+
+def x_tier(s, B, sec, fx):
+    n = len(s["items"])
+    s["itemAt"] = [1.5 + 1.75 * i for i in range(n)]
+    s["noteAt"] = 1.5 + 1.75 * n + 0.5
+    s.setdefault("beats", s["noteAt"] + (4.5 if s.get("note") else 1.5))
+    sec(0, 1.5, "groove")
+    sec(1.5, s["beats"], "drop")
+    fx(0, "whoosh", 0.6)
+    for i, b in enumerate(s["itemAt"]):
+        tier = s["items"][i]["tier"]
+        fx(b, "stamp" if tier == "S" else "pop", 0.6 if tier == "S" else 0.8)
+        if tier == "C":
+            fx(b + 0.1, "buzz", 0.35)
+    if s.get("note"):
+        fx(s["noteAt"], "ding", 0.6)
+    fx(s["beats"] - 0.5, "whoosh", 0.7)
+
+
+def x_versus(s, B, sec, fx):
+    s["sayAt"] = [0.75, 2.25]
+    end = 6 if s.get("ex") else 4.5
+    r = _guess(s, 3.5, B, sec, fx, end)
+    s["explainAt"] = r + 1.5
+    s["exAt"] = r + 3.5
+    fx(0, "pop")
+    fx(0.75, "whoosh", 0.5)
+    fx(0.8, "pop", 0.7)
+    fx(2.25, "whoosh", 0.5)
+    fx(2.3, "pop", 0.7)
+    fx(r, "correct")
+    fx(r + 0.2, "buzz", 0.4)
+    fx(r, "impact", 0.5)
+    fx(r + 1.5, "pop")
+    if s.get("ex"):
+        fx(r + 3.5, "pop", 0.7)
+    fx(s["beats"] - 0.5, "whoosh", 0.7)
+
+
+def x_stress(s, B, sec, fx):
+    n = len(s["syll"])
+    s["syllAt"] = [0.75 + 0.5 * i for i in range(n)]
+    t0 = s["syllAt"][-1] + 0.75
+    r = _guess(s, t0, B, sec, fx, 0.5 * n + 5.5, 4)
+    s["readAt"] = r + 1
+    s["tipAt"] = r + 1 + 0.5 * (n + 1)
+    fx(0, "pop")
+    for b in s["syllAt"]:
+        fx(b, "pop", 0.6)
+    fx(r, "ding")
+    fx(r, "impact", 0.5)
+    for i in range(n):
+        fx(r + 1 + 0.5 * i, "tick" if i != s["stress"] else "boing", 0.9)
+    fx(s["tipAt"], "pop")
+    fx(s["beats"] - 0.5, "whoosh", 0.7)
+
+
+def x_top5(s, B, sec, fx):
+    n = len(s["items"])
+    s["itemAt"] = [1.5 + 2.5 * i for i in range(n)]
+    s.setdefault("beats", 1.5 + 2.5 * n + 1.5)
+    s["flash"] = [s["itemAt"][-1]]
+    sec(0, 1.5, "groove")
+    for i, a in enumerate(s["itemAt"]):
+        if i == n - 1:
+            sec(a - 1, a, "build")
+            sec(a, s["beats"], "drop")
+        else:
+            sec(a, a + 2.5 - (1 if i == n - 2 else 0), "drop")
+    fx(0, "pop")
+    for i, a in enumerate(s["itemAt"]):
+        fx(a, "stamp" if i == n - 1 else "whip", 0.7)
+        fx(a + 0.75, "pop", 0.6)
+    fx(s["itemAt"][-1], "impact", 0.6)
+    fx(s["beats"] - 0.5, "whoosh", 0.7)

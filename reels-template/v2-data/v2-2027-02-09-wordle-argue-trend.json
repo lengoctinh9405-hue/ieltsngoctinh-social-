@@ -1,0 +1,136 @@
+{
+ "id": "v2-2027-02-09-wordle-argue-trend",
+ "date": "2027-02-09",
+ "slug": "wordle-argue-trend",
+ "series": "wordle",
+ "level": "Mind Boost",
+ "title": "Đoán từ 5 chữ kiểu Wordle: argue & trend",
+ "bpm": 122,
+ "style": "chip",
+ "key": "C",
+ "seed": 698,
+ "palettes": [
+  "forest",
+  "graph",
+  "lime",
+  "candy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Wordle",
+    "phiên bản IELTS",
+    "đoán từ 5 chữ!"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🟩",
+   "sub": "2 từ dùng nhiều trong Writing",
+   "start": 0.0,
+   "pal": "forest",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "wordle",
+   "answer": "ARGUE",
+   "guesses": [
+    "HOUSE",
+    "GRADE"
+   ],
+   "hint": "cho rằng, lập luận (động từ)",
+   "vi": "cho rằng, lập luận",
+   "ex": "Some people argue that homework should be banned.",
+   "exHl": "argue",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "graph",
+   "rowAt": [
+    0.75,
+    2.75
+   ],
+   "hintAt": 4.75,
+   "thinkAt": 5.5,
+   "revealAt": 15.5,
+   "beats": 23.75,
+   "flash": [
+    15.5
+   ],
+   "viAt": 17.75,
+   "exAt": 19.5
+  },
+  {
+   "type": "wordle",
+   "answer": "TREND",
+   "guesses": [
+    "TRAIN",
+    "TREAT"
+   ],
+   "hint": "xu hướng (danh từ – Task 1)",
+   "vi": "xu hướng",
+   "ex": "There was an upward trend in online shopping.",
+   "exHl": "upward trend",
+   "n": "2/2",
+   "start": 29.25,
+   "pal": "lime",
+   "rowAt": [
+    0.75,
+    2.75
+   ],
+   "hintAt": 4.75,
+   "thinkAt": 5.5,
+   "revealAt": 15.5,
+   "beats": 23.75,
+   "flash": [
+    15.5
+   ],
+   "viAt": 17.75,
+   "exAt": 19.5
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Some people argue that + mệnh đề",
+    "an upward / downward trend"
+   ],
+   "hl": [
+    "argue that",
+    "upward / downward trend"
+   ],
+   "title": "Lưu lại 2 từ",
+   "start": 53.0,
+   "pal": "candy",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đoán ra từ ở lượt mấy?",
+    "👇 Comment đáp án nhé!"
+   ],
+   "start": 60.0,
+   "pal": "forest",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Wordle phiên bản IELTS 🟩 Đoán từ 5 chữ qua các ô màu – 2 từ dùng rất nhiều trong Writing.\nBạn đoán ra ở lượt mấy? Comment nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n🟩 ARGUE – cho rằng, lập luận\n🟩 TREND – xu hướng\n🔥 Viết 1 câu Task 1 với “a downward trend”!",
+ "tags": "#IELTSWriting #HocIELTS",
+ "totalBeats": 66.0,
+ "audio": "v2/v2-2027-02-09-wordle-argue-trend.mp3"
+}

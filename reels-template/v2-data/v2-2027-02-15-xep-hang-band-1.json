@@ -1,0 +1,151 @@
+{
+ "id": "v2-2027-02-15-xep-hang-band-1",
+ "date": "2027-02-15",
+ "slug": "xep-hang-band-1",
+ "series": "rank",
+ "level": "Mind Boost",
+ "title": "Xếp hạng Band: Speaking Part 1 & mở bài Task 2",
+ "bpm": 112,
+ "style": "pop",
+ "key": "G",
+ "seed": 28,
+ "palettes": [
+  "navy",
+  "graph",
+  "mint",
+  "peach"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Xếp hạng Band",
+    "3 câu – câu nào",
+    "điểm cao nhất?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🏅",
+   "sub": "Đoán trước rồi xem đáp án",
+   "start": 0.0,
+   "pal": "navy",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "rank",
+   "question": "“Do you like your hometown?” – xếp từ thấp → cao",
+   "items": [
+    {
+     "t": "Yes, I like.",
+     "band": "4.5",
+     "why": "sai ngữ pháp, quá ngắn"
+    },
+    {
+     "t": "Yes, I like it because it is beautiful.",
+     "band": "5.5",
+     "why": "đúng nhưng đơn giản"
+    },
+    {
+     "t": "Yes, I really do – it's a peaceful place with friendly people.",
+     "band": "7",
+     "why": "tự nhiên, có chi tiết",
+     "hl": [
+      "I really do",
+      "a peaceful place with friendly people"
+     ]
+    }
+   ],
+   "order": [
+    2,
+    0,
+    1
+   ],
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "graph",
+   "itemAt": [
+    1.25,
+    2.0,
+    2.75
+   ],
+   "thinkAt": 3.75,
+   "revealAt": 14.25,
+   "beats": 22.75,
+   "flash": [
+    14.25
+   ],
+   "whyAt": 15.75
+  },
+  {
+   "type": "rank",
+   "question": "Câu mở bài về ô nhiễm – xếp từ thấp → cao",
+   "items": [
+    {
+     "t": "Pollution is a bad problem in the world.",
+     "band": "5",
+     "why": "chung chung"
+    },
+    {
+     "t": "Pollution is becoming a serious problem in many cities.",
+     "band": "6.5",
+     "why": "rõ ràng hơn"
+    },
+    {
+     "t": "Air pollution has become a pressing issue in many urban areas.",
+     "band": "7.5",
+     "why": "collocation chính xác",
+     "hl": [
+      "a pressing issue",
+      "urban areas"
+     ]
+    }
+   ],
+   "order": [
+    1,
+    2,
+    0
+   ],
+   "n": "2/2",
+   "start": 28.25,
+   "pal": "mint",
+   "itemAt": [
+    1.25,
+    2.0,
+    2.75
+   ],
+   "thinkAt": 3.75,
+   "revealAt": 14.25,
+   "beats": 22.75,
+   "flash": [
+    14.25
+   ],
+   "whyAt": 15.75
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn xếp đúng không?",
+    "👇 Comment thứ tự của bạn nhé!"
+   ],
+   "start": 51.0,
+   "pal": "navy",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Xếp hạng Band: 3 câu – câu nào điểm cao nhất? 🏅 1 câu trả lời Speaking Part 1 và 1 câu mở bài Writing Task 2.\nComment thứ tự bạn đoán trước khi xem đáp án nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nBand 4.5: Yes, I like. → Band 5.5: Yes, I like it because it is beautiful. → Band 7: Yes, I really do – it's a peaceful place with friendly people.\nBand 5: Pollution is a bad problem in the world. → Band 6.5: Pollution is becoming a serious problem in many cities. → Band 7.5: Air pollution has become a pressing issue in many urban areas.\n🔥 Nâng cấp câu “My city is very nice.” lên Band 7!",
+ "tags": "#IELTSSpeaking #IELTSWriting",
+ "totalBeats": 57.0,
+ "audio": "v2/v2-2027-02-15-xep-hang-band-1.mp3"
+}

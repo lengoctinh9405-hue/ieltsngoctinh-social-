@@ -1,0 +1,184 @@
+{
+ "id": "v2-2027-02-07-tier-list-important-problem",
+ "date": "2027-02-07",
+ "slug": "tier-list-important-problem",
+ "series": "tier",
+ "level": "Mind Master",
+ "title": "Tier list: thay cho “important” và “problem”",
+ "bpm": 124,
+ "style": "kpop",
+ "key": "E",
+ "seed": 208,
+ "palettes": [
+  "retro",
+  "graph",
+  "peach",
+  "neon"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Tier list",
+    "từ thay thế",
+    "“important” & “problem”"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🏆",
+   "sub": "Từ nào ăn điểm nhất?",
+   "start": 0.0,
+   "pal": "retro",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "tier",
+   "title": "Thay cho “important”",
+   "items": [
+    {
+     "t": "important",
+     "tier": "C"
+    },
+    {
+     "t": "very important",
+     "tier": "C"
+    },
+    {
+     "t": "significant",
+     "tier": "B"
+    },
+    {
+     "t": "essential",
+     "tier": "B"
+    },
+    {
+     "t": "crucial",
+     "tier": "A",
+     "vi": "then chốt"
+    },
+    {
+     "t": "vital",
+     "tier": "A",
+     "vi": "sống còn"
+    },
+    {
+     "t": "of paramount importance",
+     "tier": "S",
+     "vi": "quan trọng bậc nhất"
+    }
+   ],
+   "note": "Từ càng mạnh càng phải đúng ngữ cảnh – đừng lạm dụng",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "graph",
+   "itemAt": [
+    1.5,
+    3.25,
+    5.0,
+    6.75,
+    8.5,
+    10.25,
+    12.0
+   ],
+   "noteAt": 14.25,
+   "beats": 18.75
+  },
+  {
+   "type": "tier",
+   "title": "Thay cho “problem”",
+   "items": [
+    {
+     "t": "problem",
+     "tier": "C"
+    },
+    {
+     "t": "issue",
+     "tier": "B"
+    },
+    {
+     "t": "challenge",
+     "tier": "B"
+    },
+    {
+     "t": "concern",
+     "tier": "A",
+     "vi": "mối lo ngại"
+    },
+    {
+     "t": "a pressing issue",
+     "tier": "S",
+     "vi": "vấn đề cấp bách"
+    }
+   ],
+   "note": "a pressing issue = vấn đề cấp bách, cần giải quyết ngay",
+   "n": "2/3",
+   "start": 24.25,
+   "pal": "peach",
+   "itemAt": [
+    1.5,
+    3.25,
+    5.0,
+    6.75,
+    8.5
+   ],
+   "noteAt": 10.75,
+   "beats": 15.25
+  },
+  {
+   "type": "choice",
+   "q": "Access to clean water is ___ to human survival.",
+   "options": [
+    "vital",
+    "significant"
+   ],
+   "answer": 0,
+   "think": 4.5,
+   "explain": "vital to/for = thiết yếu cho sự sống còn",
+   "ex": "Sleep is vital for good health.",
+   "exHl": [
+    "vital for"
+   ],
+   "n": "3/3",
+   "start": 39.5,
+   "pal": "neon",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 13.5,
+   "explainAt": 15.0,
+   "exAt": 17.0,
+   "beats": 20.5,
+   "flash": [
+    13.5
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại tier list này",
+    "👇 Comment 1 câu với “a pressing issue”"
+   ],
+   "start": 60.0,
+   "pal": "retro",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Tier list từ thay thế cho “important” và “problem” 🏆 Từ nào chỉ ở mức C, từ nào lên hạng S trong Writing?\nComment 1 câu với “a pressing issue” để thầy xem nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nS: of paramount importance | A: crucial, vital | B: significant, essential | C: important, very important\nS: a pressing issue | A: concern | B: issue, challenge | C: problem\n• Access to clean water is vital to human survival.\n🔥 Viết 1 câu Task 2 với “of paramount importance”!",
+ "tags": "#IELTSWriting #HocIELTS",
+ "totalBeats": 66.0,
+ "audio": "v2/v2-2027-02-07-tier-list-important-problem.mp3"
+}

@@ -26,6 +26,13 @@ export const PALS: Record<string, Pal> = {
   neon:   { bg: "neongrid", c1: "#0B0F2A", c2: "#1A0F3D", fg: "#FFFFFF", muted: "rgba(255,255,255,0.75)", accent: "#00F0B5", onAccent: "#0B0F2A", card: "#161B45", cardFg: "#FFFFFF", chip: "#FF3DCB", chipFg: "#FFFFFF" },
   xmas:   { bg: "snow", c1: "#0F5A3A", c2: "#073322", fg: "#FFFFFF", muted: "rgba(255,255,255,0.8)", accent: "#FFD23F", onAccent: "#7A0016", card: "#FFFFFF", cardFg: "#7A0016", chip: "#D6203A", chipFg: "#FFFFFF" },
   tet:    { bg: "blossom", c1: "#D0102E", c2: "#8E0019", fg: "#FFF3C4", muted: "rgba(255,243,196,0.85)", accent: "#FFD23F", onAccent: "#8E0019", card: "#FFF8E1", cardFg: "#8E0019", chip: "#FFD23F", chipFg: "#8E0019" },
+  peach:  { bg: "blobs", c1: "#FFE8D6", c2: "#FFD3B5", fg: "#3B1F0E", muted: "#7A5440", accent: "#FF6B3D", onAccent: "#FFFFFF", card: "#FFFFFF", cardFg: "#3B1F0E", chip: "#3B1F0E", chipFg: "#FFE8D6" },
+  lime:   { bg: "zigzag", c1: "#D9F99D", c2: "#BEF264", fg: "#1A2E05", muted: "#3F5A1A", accent: "#7C3AED", onAccent: "#FFFFFF", card: "#FFFFFF", cardFg: "#1A2E05", chip: "#1A2E05", chipFg: "#D9F99D" },
+  retro:  { bg: "retro", c1: "#2D0B59", c2: "#FF3D8B", fg: "#FFFFFF", muted: "rgba(255,255,255,0.8)", accent: "#FFE14D", onAccent: "#2D0B59", card: "#FFFFFF", cardFg: "#2D0B59", chip: "#00E5FF", chipFg: "#2D0B59" },
+  candy:  { bg: "blobs", c1: "#FCE7F3", c2: "#DBEAFE", fg: "#3B0764", muted: "#6B4C8A", accent: "#DB2777", onAccent: "#FFFFFF", card: "#FFFFFF", cardFg: "#3B0764", chip: "#3B0764", chipFg: "#FCE7F3" },
+  graph:  { bg: "grid", c1: "#F8FAFC", c2: "#E2E8F0", fg: "#0F172A", muted: "#475569", accent: "#2563EB", onAccent: "#FFFFFF", card: "#FFFFFF", cardFg: "#0F172A", chip: "#2563EB", chipFg: "#FFFFFF" },
+  valentine: { bg: "hearts", c1: "#FF5C8A", c2: "#C9184A", fg: "#FFFFFF", muted: "rgba(255,255,255,0.85)", accent: "#FFE14D", onAccent: "#7A0A2E", card: "#FFFFFF", cardFg: "#7A0A2E", chip: "#FFFFFF", chipFg: "#C9184A" },
+  forest: { bg: "gradient", c1: "#14532D", c2: "#052E16", fg: "#FFFFFF", muted: "rgba(255,255,255,0.8)", accent: "#FACC15", onAccent: "#14532D", card: "#FFFFFF", cardFg: "#14532D", chip: "#FACC15", chipFg: "#14532D" },
   sky:    { bg: "gradient", c1: "#E8F1FF", c2: "#BFD7FF", fg: "#0B2550", muted: "#4A5F85", accent: "#FB8F2C", onAccent: "#FFFFFF", card: "#FFFFFF", cardFg: "#0B2550", chip: "#0B2550", chipFg: "#FFFFFF" },
 };
 
@@ -142,6 +149,38 @@ export const Bg: React.FC<{ p: Pal; f: number; beat: number }> = ({ p, f, beat }
           position: "absolute", left: R(i, 1) * 1080 + Math.sin(f / 25 + i) * 20, top: ((R(i, 2) * 2000 + f * (1.5 + R(i, 3) * 2.5)) % 2000) - 60,
           width: 8 + R(i, 4) * 14, height: 8 + R(i, 4) * 14, borderRadius: 20, background: "rgba(255,255,255,0.8)",
         }} />
+      ));
+      break;
+    case "blobs":
+      layer = ["#FF9A62", "#FF5C8A", "#5AD1FF", "#FFD23F", "#8B5CF6"].map((c, i) => (
+        <div key={i} style={{
+          position: "absolute", width: 520, height: 520, borderRadius: 260, filter: "blur(70px)", opacity: 0.45,
+          left: 280 + Math.sin(f / (50 + i * 9) + i * 1.7) * 420 - 260, top: 200 + i * 340 + Math.cos(f / (60 + i * 7) + i) * 140,
+          background: c, transform: `scale(${pulse})`,
+        }} />
+      ));
+      break;
+    case "zigzag":
+      layer = <AbsoluteFill style={{ backgroundImage: `linear-gradient(135deg, ${p.c2} 25%, transparent 25%), linear-gradient(225deg, ${p.c2} 25%, transparent 25%), linear-gradient(45deg, ${p.c2} 25%, transparent 25%), linear-gradient(315deg, ${p.c2} 25%, ${p.c1} 25%)`, backgroundPosition: `${f * 0.8}px 0, ${f * 0.8}px 0, ${f * 0.8}px 0, ${f * 0.8}px 0`, backgroundSize: "80px 80px", opacity: 0.7 }} />;
+      break;
+    case "retro":
+      layer = (
+        <>
+          <AbsoluteFill style={{ background: `linear-gradient(180deg, ${p.c1} 0%, #6A11CB 45%, ${p.c2} 100%)` }} />
+          <div style={{ position: "absolute", left: 260, top: 1560, width: 560, height: 560, borderRadius: 280, opacity: 0.85, background: "linear-gradient(180deg, #FFE14D, #FF7A59)", transform: `scale(${pulse})`, WebkitMaskImage: "repeating-linear-gradient(180deg, #000 0 34px, transparent 34px 46px)" }} />
+          <div style={{ position: "absolute", left: -540, right: -540, top: 1620, height: 900, transform: "perspective(500px) rotateX(60deg)", backgroundImage: "linear-gradient(rgba(0,229,255,0.6) 3px, transparent 3px), linear-gradient(90deg, rgba(0,229,255,0.6) 3px, transparent 3px)", backgroundSize: "110px 110px", backgroundPosition: `0 ${f * 4}px` }} />
+        </>
+      );
+      break;
+    case "grid":
+      layer = <AbsoluteFill style={{ backgroundImage: "linear-gradient(rgba(37,99,235,0.10) 2px, transparent 2px), linear-gradient(90deg, rgba(37,99,235,0.10) 2px, transparent 2px), linear-gradient(rgba(37,99,235,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(37,99,235,0.05) 1px, transparent 1px)", backgroundSize: "120px 120px, 120px 120px, 24px 24px, 24px 24px", backgroundPosition: `0 ${f * 0.5}px` }} />;
+      break;
+    case "hearts":
+      layer = Array.from({ length: 18 }, (_, i) => (
+        <div key={i} style={{
+          position: "absolute", left: R(i, 1) * 1080 + Math.sin(f / 22 + i) * 30, top: (((R(i, 2) * 2100 - f * (1.5 + R(i, 3) * 2)) % 2100) + 2100) % 2100 - 80,
+          fontSize: 34 + R(i, 4) * 40, opacity: 0.35, transform: `scale(${pulse})`,
+        }}>💗</div>
       ));
       break;
     case "blossom":

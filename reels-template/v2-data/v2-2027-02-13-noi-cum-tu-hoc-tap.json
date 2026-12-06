@@ -1,0 +1,174 @@
+{
+ "id": "v2-2027-02-13-noi-cum-tu-hoc-tap",
+ "date": "2027-02-13",
+ "slug": "noi-cum-tu-hoc-tap",
+ "series": "match",
+ "level": "Mind Solid",
+ "title": "Nối cụm từ với nghĩa – phrasal verbs học tập & make/do/take",
+ "bpm": 112,
+ "style": "afro",
+ "key": "D",
+ "seed": 37,
+ "palettes": [
+  "candy",
+  "ocean",
+  "lemon"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Nối cụm từ",
+    "với nghĩa",
+    "trong 4 giây"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🧩",
+   "sub": "Chủ đề học tập",
+   "start": 0.0,
+   "pal": "candy",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "match",
+   "title": "Phrasal verbs về việc học",
+   "pairs": [
+    [
+     "hand in",
+     "nộp (bài)"
+    ],
+    [
+     "catch up on",
+     "học bù, bắt kịp"
+    ],
+    [
+     "drop out",
+     "bỏ học"
+    ],
+    [
+     "sign up for",
+     "đăng ký"
+    ]
+   ],
+   "order": [
+    2,
+    0,
+    3,
+    1
+   ],
+   "note": "I need to catch up on my reading this weekend.",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "ocean",
+   "leftAt": [
+    0.75,
+    1.15,
+    1.55,
+    1.9500000000000002
+   ],
+   "rightAt": [
+    2.55,
+    2.95,
+    3.35,
+    3.7500000000000004
+   ],
+   "thinkAt": 4.5,
+   "revealAt": 14.0,
+   "beats": 23.0,
+   "flash": [
+    14.0
+   ],
+   "lineAt": [
+    14.0,
+    14.75,
+    15.5,
+    16.25
+   ],
+   "noteAt": 17.75
+  },
+  {
+   "type": "match",
+   "title": "make / do / take",
+   "pairs": [
+    [
+     "make progress",
+     "tiến bộ"
+    ],
+    [
+     "do homework",
+     "làm bài tập"
+    ],
+    [
+     "take notes",
+     "ghi chép"
+    ],
+    [
+     "make a mistake",
+     "mắc lỗi"
+    ]
+   ],
+   "order": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "note": "make progress – KHÔNG nói “do progress”",
+   "n": "2/2",
+   "start": 28.5,
+   "pal": "lemon",
+   "leftAt": [
+    0.75,
+    1.15,
+    1.55,
+    1.9500000000000002
+   ],
+   "rightAt": [
+    2.55,
+    2.95,
+    3.35,
+    3.7500000000000004
+   ],
+   "thinkAt": 4.5,
+   "revealAt": 14.0,
+   "beats": 23.0,
+   "flash": [
+    14.0
+   ],
+   "lineAt": [
+    14.0,
+    14.75,
+    15.5,
+    16.25
+   ],
+   "noteAt": 17.75
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn nối đúng mấy cặp?",
+    "👇 Comment số cặp đúng nhé!"
+   ],
+   "start": 51.5,
+   "pal": "candy",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Nối cụm từ với nghĩa trong 4 giây 🧩 Phrasal verbs về việc học và cặp make/do/take hay nhầm.\nComment số cặp bạn nối đúng nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nhand in = nộp (bài) • catch up on = học bù, bắt kịp • drop out = bỏ học • sign up for = đăng ký\nmake progress = tiến bộ • do homework = làm bài tập • take notes = ghi chép • make a mistake = mắc lỗi\n🔥 Đặt 1 câu với “make progress”!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 57.5,
+ "audio": "v2/v2-2027-02-13-noi-cum-tu-hoc-tap.mp3"
+}

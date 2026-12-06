@@ -1,0 +1,150 @@
+{
+ "id": "v2-2027-02-17-top5-cau-cuu-nguy-speaking",
+ "date": "2027-02-17",
+ "slug": "top5-cau-cuu-nguy-speaking",
+ "series": "top5",
+ "level": "Mind Master",
+ "title": "Top 5 câu “cứu nguy” khi bí ý Speaking",
+ "bpm": 118,
+ "style": "citypop",
+ "key": "E",
+ "seed": 396,
+ "palettes": [
+  "peach",
+  "navy",
+  "candy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Bí ý",
+    "khi thi Speaking?",
+    "5 câu cứu nguy!"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🆘",
+   "sub": "Nói trôi chảy mà vẫn kịp nghĩ",
+   "start": 0.0,
+   "pal": "peach",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "top5",
+   "title": "5 câu giúp bạn kịp suy nghĩ",
+   "items": [
+    {
+     "t": "That's an interesting question…",
+     "sub": "→ mở đầu để có thời gian nghĩ"
+    },
+    {
+     "t": "Let me think…",
+     "sub": "→ thay cho “ừm… à…”"
+    },
+    {
+     "t": "I've never really thought about it, but…",
+     "sub": "→ thành thật mà vẫn trôi chảy"
+    },
+    {
+     "t": "To be honest, …",
+     "sub": "→ dẫn vào ý kiến cá nhân"
+    },
+    {
+     "t": "What I mean is…",
+     "sub": "→ diễn đạt lại khi nói vấp"
+    }
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "navy",
+   "itemAt": [
+    1.5,
+    4.0,
+    6.5,
+    9.0,
+    11.5
+   ],
+   "beats": 15.5,
+   "flash": [
+    11.5
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "___, I've never really thought about it.",
+   "options": [
+    "To be honest",
+    "Honest"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "To be honest, … = thành thật mà nói",
+   "n": "2/3",
+   "start": 21.0,
+   "pal": "candy",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 12.0,
+   "explainAt": 13.5,
+   "beats": 17.0,
+   "flash": [
+    12.0
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Sorry, ___ is that I prefer studying alone.",
+   "options": [
+    "what I mean",
+    "what I means"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "What I mean is… = ý mình là… (I + mean)",
+   "n": "3/3",
+   "start": 38.0,
+   "pal": "navy",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 12.0,
+   "explainAt": 13.5,
+   "beats": 17.0,
+   "flash": [
+    12.0
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại cho Speaking",
+    "👇 Comment câu bạn hay dùng nhất!"
+   ],
+   "start": 55.0,
+   "pal": "peach",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Bí ý khi thi Speaking? 🆘 5 câu “cứu nguy” giúp bạn có thời gian suy nghĩ mà vẫn nói trôi chảy, không “ừm… à…”.\nComment câu bạn hay dùng nhất nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nThat's an interesting question… → mở đầu để có thời gian nghĩ • Let me think… → thay cho “ừm… à…” • I've never really thought about it, but… → thành thật mà vẫn trôi chảy • To be honest, … → dẫn vào ý kiến cá nhân • What I mean is… → diễn đạt lại khi nói vấp\n• To be honest, I've never really thought about it.\n• Sorry, what I mean is that I prefer studying alone.\n🔥 Trả lời “Do you like rainy days?” và mở đầu bằng 1 trong 5 câu trên!",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 61.0,
+ "audio": "v2/v2-2027-02-17-top5-cau-cuu-nguy-speaking.mp3"
+}
