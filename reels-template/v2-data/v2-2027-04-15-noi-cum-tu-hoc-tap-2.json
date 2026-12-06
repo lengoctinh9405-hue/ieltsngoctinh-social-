@@ -1,0 +1,174 @@
+{
+ "id": "v2-2027-04-15-noi-cum-tu-hoc-tap-2",
+ "date": "2027-04-15",
+ "slug": "noi-cum-tu-hoc-tap-2",
+ "series": "match",
+ "level": "Mind Boost",
+ "title": "Nối cụm từ: việc học & từ vựng phòng thi",
+ "bpm": 112,
+ "style": "afro",
+ "key": "A",
+ "seed": 380,
+ "palettes": [
+  "cream",
+  "mint",
+  "navy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Nối cụm từ",
+    "với nghĩa",
+    "trong 4 giây"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🧩",
+   "sub": "Học tập & phòng thi",
+   "start": 0.0,
+   "pal": "cream",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "match",
+   "title": "Cụm từ về việc học",
+   "pairs": [
+    [
+     "meet a deadline",
+     "kịp hạn chót"
+    ],
+    [
+     "fall behind",
+     "bị tụt lại"
+    ],
+    [
+     "keep up with",
+     "theo kịp"
+    ],
+    [
+     "brush up on",
+     "ôn lại, trau dồi"
+    ]
+   ],
+   "order": [
+    2,
+    0,
+    3,
+    1
+   ],
+   "note": "I need to brush up on my grammar before the test.",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "mint",
+   "leftAt": [
+    0.75,
+    1.15,
+    1.55,
+    1.9500000000000002
+   ],
+   "rightAt": [
+    2.55,
+    2.95,
+    3.35,
+    3.7500000000000004
+   ],
+   "thinkAt": 4.5,
+   "revealAt": 14.0,
+   "beats": 23.0,
+   "flash": [
+    14.0
+   ],
+   "lineAt": [
+    14.0,
+    14.75,
+    15.5,
+    16.25
+   ],
+   "noteAt": 17.75
+  },
+  {
+   "type": "match",
+   "title": "Từ vựng phòng thi",
+   "pairs": [
+    [
+     "invigilator",
+     "giám thị"
+    ],
+    [
+     "answer sheet",
+     "phiếu trả lời"
+    ],
+    [
+     "mock test",
+     "bài thi thử"
+    ],
+    [
+     "syllabus",
+     "đề cương môn học"
+    ]
+   ],
+   "order": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "note": "We did three mock tests before the real exam.",
+   "n": "2/2",
+   "start": 28.5,
+   "pal": "navy",
+   "leftAt": [
+    0.75,
+    1.15,
+    1.55,
+    1.9500000000000002
+   ],
+   "rightAt": [
+    2.55,
+    2.95,
+    3.35,
+    3.7500000000000004
+   ],
+   "thinkAt": 4.5,
+   "revealAt": 14.0,
+   "beats": 23.0,
+   "flash": [
+    14.0
+   ],
+   "lineAt": [
+    14.0,
+    14.75,
+    15.5,
+    16.25
+   ],
+   "noteAt": 17.75
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn nối đúng mấy cặp?",
+    "👇 Comment số cặp đúng!"
+   ],
+   "start": 51.5,
+   "pal": "cream",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Nối cụm từ với nghĩa trong 4 giây 🧩 4 cụm về việc học và 4 từ vựng phòng thi học sinh nào cũng cần.\nComment số cặp bạn nối đúng nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nmeet a deadline = kịp hạn chót • fall behind = bị tụt lại • keep up with = theo kịp • brush up on = ôn lại, trau dồi\ninvigilator = giám thị • answer sheet = phiếu trả lời • mock test = bài thi thử • syllabus = đề cương môn học\n🔥 Đặt 1 câu với “fall behind”!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 57.5,
+ "audio": "v2/v2-2027-04-15-noi-cum-tu-hoc-tap-2.mp3"
+}

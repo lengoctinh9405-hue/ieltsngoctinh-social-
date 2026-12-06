@@ -1,0 +1,193 @@
+{
+ "id": "v2-2027-05-14-vietlish-cong-nghe",
+ "date": "2027-05-14",
+ "slug": "vietlish-cong-nghe",
+ "series": "vietlish",
+ "level": "Mind Solid",
+ "title": "Người Việt nói vs bản xứ nói – dùng mạng & học online",
+ "bpm": 118,
+ "style": "afro",
+ "key": "G",
+ "seed": 402,
+ "palettes": [
+  "retro",
+  "lemon",
+  "candy",
+  "blush"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "“Play Facebook”?",
+    "nói vậy là sai rồi!",
+    "4 lỗi về công nghệ"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "📱",
+   "sub": "Speaking Part 1 – Technology",
+   "start": 0.0,
+   "pal": "retro",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chat",
+   "bad": "I play Facebook every day.",
+   "good": "I use Facebook every day.",
+   "hl": [
+    "use Facebook"
+   ],
+   "note": "dùng mạng xã hội = use / be on Facebook",
+   "ex": "I'm on TikTok way too much.",
+   "exHl": [
+    "on TikTok"
+   ],
+   "n": "1/4",
+   "start": 5.5,
+   "pal": "lemon",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "Can you share me the file?",
+   "good": "Can you share the file with me?",
+   "hl": [
+    "share the file with me"
+   ],
+   "note": "share something WITH somebody",
+   "ex": "I shared my notes with my classmates.",
+   "exHl": [
+    "shared my notes with"
+   ],
+   "n": "2/4",
+   "start": 17.5,
+   "pal": "candy",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I study online by Zoom.",
+   "good": "I have online classes on Zoom.",
+   "hl": [
+    "on Zoom"
+   ],
+   "note": "trên một nền tảng: on Zoom / on YouTube",
+   "ex": "I watch English lessons on YouTube.",
+   "exHl": [
+    "on YouTube"
+   ],
+   "n": "3/4",
+   "start": 29.5,
+   "pal": "blush",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I download this app yesterday.",
+   "good": "I downloaded this app yesterday.",
+   "hl": [
+    "downloaded"
+   ],
+   "note": "yesterday → quá khứ: V-ed",
+   "ex": "I installed a new dictionary app last week.",
+   "exHl": [
+    "installed"
+   ],
+   "n": "4/4",
+   "start": 41.5,
+   "pal": "lemon",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "I use Facebook every day.",
+    "Can you share the file with me?",
+    "I have online classes on Zoom.",
+    "I downloaded this app yesterday."
+   ],
+   "hl": [
+    "use Facebook",
+    "share the file with me",
+    "on Zoom",
+    "downloaded"
+   ],
+   "start": 53.5,
+   "pal": "blush",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn có hay “play Facebook” không? 😆",
+    "👇 Comment số câu cho thầy biết!"
+   ],
+   "start": 62.5,
+   "pal": "retro",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "“I play Facebook” – nói vậy là sai rồi! 📱 4 lỗi rất hay gặp khi nói về mạng xã hội và học online.\nBạn từng nói sai câu nào? Comment số câu nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• I play Facebook every day. ❌ → I use Facebook every day. ✅\n• Can you share me the file? ❌ → Can you share the file with me? ✅\n• I study online by Zoom. ❌ → I have online classes on Zoom. ✅\n• I download this app yesterday. ❌ → I downloaded this app yesterday. ✅\n🔥 Trả lời: “How often do you use social media?” bằng 1 câu!",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-05-14-vietlish-cong-nghe.mp3"
+}

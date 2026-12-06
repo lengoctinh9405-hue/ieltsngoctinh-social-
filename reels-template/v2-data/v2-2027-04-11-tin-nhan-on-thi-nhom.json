@@ -1,0 +1,191 @@
+{
+ "id": "v2-2027-04-11-tin-nhan-on-thi-nhom",
+ "date": "2027-04-11",
+ "slug": "tin-nhan-on-thi-nhom",
+ "series": "convo",
+ "level": "Mind Boost",
+ "title": "Học qua tin nhắn: rủ ôn thi & sau buổi thuyết trình",
+ "bpm": 116,
+ "style": "citypop",
+ "key": "A",
+ "seed": 600,
+ "palettes": [
+  "candy",
+  "cream",
+  "mint",
+  "graph"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Rủ bạn ôn thi",
+    "nói tiếng Anh",
+    "như du học sinh"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "📝",
+   "sub": "2 đoạn chat – cụm từ tự nhiên",
+   "start": 0.0,
+   "pal": "candy",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "convo",
+   "name": "Bạn cùng lớp",
+   "avatar": "🧑‍🎓",
+   "msgs": [
+    {
+     "side": "l",
+     "text": "Are you free to revise together this weekend?"
+    },
+    {
+     "side": "r",
+     "text": "Definitely! I could really use some help with chemistry.",
+     "hl": [
+      "I could really use some help"
+     ]
+    },
+    {
+     "side": "l",
+     "text": "Let's quiz each other on the key formulas.",
+     "hl": [
+      "quiz each other"
+     ]
+    },
+    {
+     "side": "r",
+     "text": "Great idea – that'll help them stick.",
+     "hl": [
+      "help them stick"
+     ]
+    }
+   ],
+   "notes": [
+    "could really use = đang rất cần",
+    "quiz each other = đố bài nhau",
+    "stick = (kiến thức) nhớ lâu"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "cream",
+   "msgAt": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "notesAt": [
+    8.25,
+    10.0,
+    11.75
+   ],
+   "beats": 16.0,
+   "flash": [
+    8.25
+   ]
+  },
+  {
+   "type": "convo",
+   "name": "Cô chủ nhiệm",
+   "avatar": "👩‍🏫",
+   "msgs": [
+    {
+     "side": "l",
+     "text": "How did your presentation go?"
+    },
+    {
+     "side": "r",
+     "text": "Better than I expected! I was a bundle of nerves at first.",
+     "hl": [
+      "a bundle of nerves"
+     ]
+    },
+    {
+     "side": "l",
+     "text": "That's completely normal. You'll get more confident."
+    },
+    {
+     "side": "r",
+     "text": "Thanks! I'll keep at it.",
+     "hl": [
+      "keep at it"
+     ]
+    }
+   ],
+   "notes": [
+    "a bundle of nerves = cực kỳ hồi hộp",
+    "keep at it = kiên trì tiếp"
+   ],
+   "n": "2/3",
+   "start": 21.5,
+   "pal": "mint",
+   "msgAt": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "notesAt": [
+    8.25,
+    10.0
+   ],
+   "beats": 14.25,
+   "flash": [
+    8.25
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "I was a ___ of nerves before the exam.",
+   "options": [
+    "bundle",
+    "bunch"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "a bundle of nerves = rất hồi hộp, lo lắng",
+   "n": "3/3",
+   "start": 35.75,
+   "pal": "graph",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 11.5,
+   "explainAt": 13.0,
+   "beats": 16.5,
+   "flash": [
+    11.5
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại để dùng",
+    "👇 Comment 1 câu với “a bundle of nerves”"
+   ],
+   "start": 52.25,
+   "pal": "candy",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Rủ bạn ôn thi và kể chuyện thuyết trình bằng tiếng Anh 📝 2 đoạn chat với toàn cụm từ tự nhiên, dùng được cả trong Speaking.\nComment 1 câu với “a bundle of nerves” nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\ncould really use = đang rất cần • quiz each other = đố bài nhau • stick = (kiến thức) nhớ lâu\na bundle of nerves = cực kỳ hồi hộp • keep at it = kiên trì tiếp\n• I was a bundle of nerves before the exam.\n🔥 Rủ bạn ôn thi bằng 1 câu tiếng Anh!",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 58.25,
+ "audio": "v2/v2-2027-04-11-tin-nhan-on-thi-nhom.mp3"
+}

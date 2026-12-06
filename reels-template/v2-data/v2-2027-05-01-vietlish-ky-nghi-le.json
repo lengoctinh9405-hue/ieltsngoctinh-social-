@@ -1,0 +1,193 @@
+{
+ "id": "v2-2027-05-01-vietlish-ky-nghi-le",
+ "date": "2027-05-01",
+ "slug": "vietlish-ky-nghi-le",
+ "series": "vietlish",
+ "level": "Mind Boost",
+ "title": "Người Việt nói vs bản xứ nói – kể về kỳ nghỉ lễ",
+ "bpm": 118,
+ "style": "funk",
+ "key": "B",
+ "seed": 751,
+ "palettes": [
+  "peach",
+  "sunset",
+  "blush",
+  "lemon"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Kể về kỳ nghỉ lễ",
+    "bằng tiếng Anh",
+    "4 câu hay nói sai"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🧳",
+   "sub": "Speaking Part 1 – Holidays",
+   "start": 0.0,
+   "pal": "peach",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chat",
+   "bad": "I go to travel in the holiday.",
+   "good": "I'm going on a trip over the holiday.",
+   "hl": [
+    "going on a trip over the holiday"
+   ],
+   "note": "go on a trip • over the holiday = trong dịp lễ",
+   "ex": "We went on a trip to Da Lat last summer.",
+   "exHl": [
+    "went on a trip"
+   ],
+   "n": "1/4",
+   "start": 5.5,
+   "pal": "sunset",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I will go back hometown.",
+   "good": "I'm going back to my hometown.",
+   "hl": [
+    "back to my hometown"
+   ],
+   "note": "go back TO my hometown (nhưng: go home – không có to)",
+   "ex": "I usually go back to my hometown for Tet.",
+   "exHl": [
+    "go back to my hometown"
+   ],
+   "n": "2/4",
+   "start": 17.5,
+   "pal": "blush",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "The street is very jam.",
+   "good": "We got stuck in bumper-to-bumper traffic.",
+   "hl": [
+    "bumper-to-bumper traffic"
+   ],
+   "note": "jam là danh từ: a traffic jam • bumper-to-bumper = xe nối đuôi nhau",
+   "ex": "We were stuck in a traffic jam for two hours.",
+   "exHl": [
+    "a traffic jam"
+   ],
+   "n": "3/4",
+   "start": 29.5,
+   "pal": "lemon",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I stay home, nothing to do.",
+   "good": "I just stayed in and took it easy.",
+   "hl": [
+    "stayed in and took it easy"
+   ],
+   "note": "stay in = ở nhà • take it easy = thư giãn",
+   "ex": "I'm going to take it easy this weekend.",
+   "exHl": [
+    "take it easy"
+   ],
+   "n": "4/4",
+   "start": 41.5,
+   "pal": "sunset",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "I'm going on a trip over the holiday.",
+    "I'm going back to my hometown.",
+    "We got stuck in bumper-to-bumper traffic.",
+    "I just stayed in and took it easy."
+   ],
+   "hl": [
+    "going on a trip over the holiday",
+    "back to my hometown",
+    "bumper-to-bumper traffic",
+    "stayed in and took it easy"
+   ],
+   "start": 53.5,
+   "pal": "lemon",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lễ này bạn đi chơi hay ở nhà? 😆",
+    "👇 Comment bằng tiếng Anh nhé!"
+   ],
+   "start": 62.5,
+   "pal": "peach",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Kể về kỳ nghỉ lễ 30/4 – 1/5 bằng tiếng Anh 🧳 4 câu người Việt hay nói sai: đi chơi, về quê, kẹt xe và ở nhà nghỉ ngơi.\nLễ này bạn đi chơi hay ở nhà? Comment bằng tiếng Anh nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• I go to travel in the holiday. ❌ → I'm going on a trip over the holiday. ✅\n• I will go back hometown. ❌ → I'm going back to my hometown. ✅\n• The street is very jam. ❌ → We got stuck in bumper-to-bumper traffic. ✅\n• I stay home, nothing to do. ❌ → I just stayed in and took it easy. ✅\n🔥 Kể kỳ nghỉ lễ của bạn bằng 2 câu tiếng Anh!",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-05-01-vietlish-ky-nghi-le.mp3"
+}

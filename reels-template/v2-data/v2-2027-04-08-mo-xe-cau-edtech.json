@@ -1,0 +1,164 @@
+{
+ "id": "v2-2027-04-08-mo-xe-cau-edtech",
+ "date": "2027-04-08",
+ "slug": "mo-xe-cau-edtech",
+ "series": "dissect",
+ "level": "Mind Master",
+ "title": "Mổ xẻ câu Band 8 – Education & Technology: Having grown up… / Only by…",
+ "bpm": 108,
+ "style": "pop",
+ "key": "Bb",
+ "seed": 17,
+ "palettes": [
+  "chalk",
+  "sky",
+  "navy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Câu Band 8",
+    "về giáo dục & công nghệ",
+    "mổ xẻ từng cụm"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "🔍",
+   "sub": "Writing Task 2 – cấu trúc C1",
+   "start": 0.0,
+   "pal": "chalk",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "dissect",
+   "label": "CÂU 1 – MỆNH ĐỀ PHÂN TỪ",
+   "sentence": "Having grown up with smartphones, today's students are often more adept at finding information than at evaluating it.",
+   "chunks": [
+    {
+     "t": "Having grown up with smartphones,",
+     "label": "Phân từ hoàn thành",
+     "vi": "= Because they have grown up with… → câu gọn, học thuật"
+    },
+    {
+     "t": "are often more adept at",
+     "label": "Hedging + C1",
+     "vi": "often = thận trọng • be adept at = thành thạo"
+    },
+    {
+     "t": "finding information than at evaluating it",
+     "label": "Song song",
+     "vi": "at V-ing … than at V-ing: 2 vế cùng cấu trúc"
+    }
+   ],
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "sky",
+   "chunkAt": [
+    2.5,
+    6.5,
+    10.5
+   ],
+   "allAt": 14.5,
+   "beats": 18.0,
+   "flash": [
+    14.5
+   ]
+  },
+  {
+   "type": "dissect",
+   "label": "CÂU 2 – ĐẢO NGỮ",
+   "sentence": "Only by teaching students to evaluate sources critically can schools prepare them for an era of misinformation.",
+   "chunks": [
+    {
+     "t": "Only by teaching students",
+     "label": "Đảo ngữ",
+     "vi": "Only by + V-ing đứng đầu → đảo trợ động từ"
+    },
+    {
+     "t": "evaluate sources critically",
+     "label": "Collocation",
+     "vi": "đánh giá nguồn tin một cách có phê phán"
+    },
+    {
+     "t": "can schools prepare them",
+     "label": "Trợ động từ + S",
+     "vi": "can đứng TRƯỚC chủ ngữ schools"
+    },
+    {
+     "t": "an era of misinformation",
+     "label": "Cụm C1",
+     "vi": "thời đại tràn lan tin sai lệch"
+    }
+   ],
+   "n": "2/2",
+   "start": 23.5,
+   "pal": "navy",
+   "chunkAt": [
+    2.5,
+    6.5,
+    10.5,
+    14.5
+   ],
+   "allAt": 18.5,
+   "beats": 22.0,
+   "flash": [
+    18.5
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Having grown up with…, S + V",
+    "be adept at + V-ing",
+    "Only by + V-ing + can + S + V",
+    "evaluate sources critically",
+    "an era of misinformation"
+   ],
+   "hl": [
+    "Having grown up with",
+    "adept at",
+    "Only by",
+    "evaluate sources critically",
+    "an era of misinformation"
+   ],
+   "title": "5 điểm ăn tiền",
+   "start": 45.5,
+   "pal": "navy",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5,
+    5.5
+   ],
+   "beats": 10.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại cho Writing Task 2",
+    "👇 Thử viết 1 câu với “Only by…”"
+   ],
+   "start": 55.5,
+   "pal": "chalk",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Câu Band 8 chủ đề Education & Technology có gì đặc biệt? 🔍 Thầy mổ xẻ 2 câu: mệnh đề phân từ “Having grown up with…” và đảo ngữ “Only by…”.\nLưu lại và thử viết 1 câu với “Only by…” trong phần bình luận nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• Having grown up with smartphones, today's students are often more adept at finding information than at evaluating it.\n• Only by teaching students to evaluate sources critically can schools prepare them for an era of misinformation.\n🔥 Viết 1 câu Task 2 bắt đầu bằng “Only by…” về việc học online!",
+ "tags": "#IELTSWriting #WritingTask2",
+ "totalBeats": 61.5,
+ "audio": "v2/v2-2027-04-08-mo-xe-cau-edtech.mp3"
+}

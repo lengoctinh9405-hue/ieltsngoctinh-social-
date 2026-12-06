@@ -71,6 +71,9 @@ if __name__ == "__main__":
     for r in mod.REELS:
         if only and r["id"] not in only:
             continue
+        done = os.path.join(REPO, "videos", r["date"][:7], f"{r['date']}_reel-{r['slug']}.mp4")
+        if os.environ.get("SKIP_DONE") and os.path.exists(done):
+            continue
         build.build(r, os.path.join(ROOT, "v2-data"), os.path.join(ROOT, "public", "v2"))
         mp4 = render(r)
         print("sheet:", sheet(r, mp4))

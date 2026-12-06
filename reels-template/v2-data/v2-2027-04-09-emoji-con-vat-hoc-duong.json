@@ -1,0 +1,171 @@
+{
+ "id": "v2-2027-04-09-emoji-con-vat-hoc-duong",
+ "date": "2027-04-09",
+ "slug": "emoji-con-vat-hoc-duong",
+ "series": "emoji",
+ "level": "Mind Solid",
+ "title": "Đoán cụm từ qua emoji – con vật ở trường: copycat, as busy as a bee, a memory like a goldfish",
+ "bpm": 120,
+ "style": "latin",
+ "key": "G",
+ "seed": 875,
+ "palettes": [
+  "mint",
+  "ocean",
+  "sky",
+  "navy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Đoán cụm từ",
+    "qua EMOJI",
+    "toàn con vật! 🐾"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🐱",
+   "sub": "Bản học đường – dễ thương",
+   "start": 0.0,
+   "pal": "mint",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🐱",
+    "📄",
+    "📄"
+   ],
+   "answer": "copycat",
+   "hint": "1 từ",
+   "think": 4,
+   "vi": "kẻ bắt chước, hay chép bài",
+   "ex": "Don't be a copycat – do your own homework!",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "ocean",
+   "emojiAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "thinkAt": 2,
+   "revealAt": 11.0,
+   "meaningAt": 12.5,
+   "exAt": 14.0,
+   "beats": 20.0,
+   "flash": [
+    11.0
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🐝",
+    "📚",
+    "⏰"
+   ],
+   "answer": "as busy as a bee",
+   "hint": "5 từ (as … as …)",
+   "think": 4.5,
+   "vi": "bận tối mắt",
+   "ex": "During exam season, I'm as busy as a bee.",
+   "n": "2/3",
+   "start": 25.5,
+   "pal": "sky",
+   "emojiAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "thinkAt": 2,
+   "revealAt": 12.0,
+   "meaningAt": 13.5,
+   "exAt": 15.0,
+   "beats": 21.0,
+   "flash": [
+    12.0
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🐠",
+    "🧠",
+    "❓"
+   ],
+   "answer": "a memory like a goldfish",
+   "hint": "5 từ",
+   "think": 4.5,
+   "vi": "mau quên, nhớ trước quên sau",
+   "ex": "I've got a memory like a goldfish – I forget new words in a day!",
+   "n": "3/3",
+   "start": 46.5,
+   "pal": "navy",
+   "emojiAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "thinkAt": 2,
+   "revealAt": 12.0,
+   "meaningAt": 13.5,
+   "exAt": 15.0,
+   "beats": 21.0,
+   "flash": [
+    12.0
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "copycat = kẻ bắt chước, hay chép bài",
+    "as busy as a bee = bận tối mắt",
+    "a memory like a goldfish = mau quên, nhớ trước quên sau"
+   ],
+   "hl": [
+    "copycat",
+    "as busy as a bee",
+    "a memory like a goldfish"
+   ],
+   "title": "Lưu lại 3 cụm",
+   "sub": "Dùng cho Speaking, tránh Writing Task 2",
+   "start": 67.5,
+   "pal": "navy",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5
+   ],
+   "beats": 8.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn có “a memory like a goldfish” không? 😆",
+    "👇 Comment số câu đoán đúng!"
+   ],
+   "start": 75.5,
+   "pal": "mint",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Đoán cụm từ qua EMOJI – toàn con vật ở trường 🐱🐝🐠 3 cụm dễ thương, dùng ngay khi kể chuyện đi học.\nComment số câu bạn đoán đúng nhé 👇 (Dùng cho Speaking, tránh Writing Task 2.)",
+ "comment": "✅ Đáp án / tóm tắt:\n🐱📄📄 copycat – kẻ bắt chước, hay chép bài\n🐝📚⏰ as busy as a bee – bận tối mắt\n🐠🧠❓ a memory like a goldfish – mau quên, nhớ trước quên sau\n🔥 Kể 1 câu về lúc bạn “as busy as a bee”!",
+ "tags": "#IELTSSpeaking #Idioms",
+ "totalBeats": 81.5,
+ "audio": "v2/v2-2027-04-09-emoji-con-vat-hoc-duong.mp3"
+}

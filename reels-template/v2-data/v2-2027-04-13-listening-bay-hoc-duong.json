@@ -1,0 +1,184 @@
+{
+ "id": "v2-2027-04-13-listening-bay-hoc-duong",
+ "date": "2027-04-13",
+ "slug": "listening-bay-hoc-duong",
+ "series": "listening",
+ "level": "Mind Master",
+ "title": "Bẫy Listening: hạn nộp bị dời & phòng học bị đổi",
+ "bpm": 116,
+ "style": "pop",
+ "key": "D",
+ "seed": 667,
+ "palettes": [
+  "mint",
+  "forest",
+  "peach",
+  "candy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Nghe thấy rồi",
+    "mà vẫn sai?",
+    "2 bẫy Listening ở trường"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🎧",
+   "sub": "Đọc lời thoại – đoán đáp án",
+   "start": 0.0,
+   "pal": "mint",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "evidence",
+   "label": "LISTENING • BẪY ĐỔI Ý",
+   "mode": "transcript",
+   "lines": [
+    {
+     "who": "A",
+     "name": "Tutor",
+     "text": "The essay deadline is the 3rd of May."
+    },
+    {
+     "who": "B",
+     "name": "Student",
+     "text": "The 3rd? That's quite soon."
+    },
+    {
+     "who": "A",
+     "name": "Tutor",
+     "text": "Sorry, I tell a lie – it's been extended to the 10th."
+    }
+   ],
+   "question": "When is the essay deadline?",
+   "options": [
+    "3rd May",
+    "10th May"
+   ],
+   "answer": 1,
+   "evidence": "it's been extended to the 10th",
+   "trap": "the 3rd of May",
+   "explain": "“I tell a lie” = à nhầm, nói lại → thông tin mới mới là đáp án.",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "forest",
+   "lineAt": [
+    0.5,
+    1.75,
+    3.0
+   ],
+   "qAt": 4.75,
+   "optAt": [
+    5.5,
+    5.9
+   ],
+   "thinkAt": 6.75,
+   "revealAt": 16.25,
+   "explainAt": 17.75,
+   "beats": 23.25,
+   "flash": [
+    16.25
+   ]
+  },
+  {
+   "type": "evidence",
+   "label": "LISTENING • BẪY ĐỔI PHÒNG",
+   "mode": "transcript",
+   "lines": [
+    {
+     "who": "B",
+     "name": "Student",
+     "text": "Is the seminar in Room 204 as usual?"
+    },
+    {
+     "who": "A",
+     "name": "Tutor",
+     "text": "Normally, yes, but 204 is being used for exams this week."
+    },
+    {
+     "who": "A",
+     "name": "Tutor",
+     "text": "So we'll be next door, in Room 206."
+    }
+   ],
+   "question": "Which room is the seminar in this week?",
+   "options": [
+    "204",
+    "206",
+    "260"
+   ],
+   "answer": 1,
+   "evidence": "we'll be next door, in Room 206",
+   "trap": "Room 204 as usual",
+   "explain": "“Normally, yes, but…” → thói quen cũ bị thay đổi tuần này.",
+   "n": "2/2",
+   "start": 28.75,
+   "pal": "peach",
+   "lineAt": [
+    0.5,
+    1.75,
+    3.0
+   ],
+   "qAt": 4.75,
+   "optAt": [
+    5.5,
+    5.9,
+    6.3
+   ],
+   "thinkAt": 6.75,
+   "revealAt": 16.25,
+   "explainAt": 17.75,
+   "beats": 23.25,
+   "flash": [
+    16.25
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "I tell a lie / Sorry, I mean… → chờ thông tin mới",
+    "Normally…, but… → có thay đổi"
+   ],
+   "hl": [
+    "I tell a lie",
+    "Normally…, but…"
+   ],
+   "title": "Nhớ 2 tín hiệu",
+   "start": 52.0,
+   "pal": "candy",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn có bị “lừa” không?",
+    "👇 Comment đáp án 2 câu nhé!"
+   ],
+   "start": 59.0,
+   "pal": "mint",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Nghe thấy đáp án rồi mà vẫn sai? 🎧 2 bẫy Listening bối cảnh trường học: hạn nộp bị dời và phòng học bị đổi.\nĐọc lời thoại, đoán trước rồi comment đáp án nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• When is the essay deadline? → 10th May (“I tell a lie” = à nhầm, nói lại → thông tin mới mới là đáp án.)\n• Which room is the seminar in this week? → 206 (“Normally, yes, but…” → thói quen cũ bị thay đổi tuần này.)\n🔥 Bạn còn biết tín hiệu “đổi ý” nào khác trong Listening? Comment cho thầy biết!",
+ "tags": "#IELTSListening #HocIELTS",
+ "totalBeats": 65.0,
+ "audio": "v2/v2-2027-04-13-listening-bay-hoc-duong.mp3"
+}

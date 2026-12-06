@@ -1,0 +1,193 @@
+{
+ "id": "v2-2027-04-06-vietlish-thoi-quen-hoc",
+ "date": "2027-04-06",
+ "slug": "vietlish-thoi-quen-hoc",
+ "series": "vietlish",
+ "level": "Mind Boost",
+ "title": "Người Việt nói vs bản xứ nói – kể về thói quen học",
+ "bpm": 118,
+ "style": "afro",
+ "key": "C",
+ "seed": 277,
+ "palettes": [
+  "peach",
+  "sunset",
+  "lemon",
+  "forest"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Kể chuyện học hành",
+    "bằng tiếng Anh",
+    "4 câu hay nói sai"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "📚",
+   "sub": "Speaking Part 1 – Study",
+   "start": 0.0,
+   "pal": "peach",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chat",
+   "bad": "I can't catch the lesson.",
+   "good": "I couldn't follow the lesson.",
+   "hl": [
+    "follow the lesson"
+   ],
+   "note": "follow = theo kịp, hiểu (bài giảng, lời giải thích)",
+   "ex": "The teacher spoke so fast that I couldn't follow her.",
+   "exHl": [
+    "couldn't follow"
+   ],
+   "n": "1/4",
+   "start": 5.5,
+   "pal": "sunset",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "My score is not high.",
+   "good": "I didn't do very well in the test.",
+   "hl": [
+    "didn't do very well in"
+   ],
+   "note": "do well / badly in + bài thi, môn học",
+   "ex": "I did really well in my maths test.",
+   "exHl": [
+    "did really well in"
+   ],
+   "n": "2/4",
+   "start": 17.5,
+   "pal": "lemon",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I learn more at a centre after school.",
+   "good": "I take extra classes after school.",
+   "hl": [
+    "take extra classes"
+   ],
+   "note": "“học thêm” = take extra classes",
+   "ex": "Many students take extra classes at weekends.",
+   "exHl": [
+    "take extra classes"
+   ],
+   "n": "3/4",
+   "start": 29.5,
+   "pal": "forest",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I always study until late night.",
+   "good": "I often stay up late studying.",
+   "hl": [
+    "stay up late studying"
+   ],
+   "note": "stay up late + V-ing = thức khuya làm gì",
+   "ex": "I stayed up late finishing my project.",
+   "exHl": [
+    "stayed up late finishing"
+   ],
+   "n": "4/4",
+   "start": 41.5,
+   "pal": "sunset",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "I couldn't follow the lesson.",
+    "I didn't do very well in the test.",
+    "I take extra classes after school.",
+    "I often stay up late studying."
+   ],
+   "hl": [
+    "follow the lesson",
+    "didn't do very well in",
+    "take extra classes",
+    "stay up late studying"
+   ],
+   "start": 53.5,
+   "pal": "forest",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn từng nói sai câu nào?",
+    "👇 Comment số câu cho thầy biết!"
+   ],
+   "start": 62.5,
+   "pal": "peach",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Kể chuyện học hành bằng tiếng Anh 📚 4 câu người Việt hay nói sai: theo kịp bài, làm bài tốt, học thêm, thức khuya học bài.\nBạn từng nói sai câu nào? Comment số câu nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• I can't catch the lesson. ❌ → I couldn't follow the lesson. ✅\n• My score is not high. ❌ → I didn't do very well in the test. ✅\n• I learn more at a centre after school. ❌ → I take extra classes after school. ✅\n• I always study until late night. ❌ → I often stay up late studying. ✅\n🔥 Trả lời: “Do you take extra classes after school?” bằng 2 câu!",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-04-06-vietlish-thoi-quen-hoc.mp3"
+}

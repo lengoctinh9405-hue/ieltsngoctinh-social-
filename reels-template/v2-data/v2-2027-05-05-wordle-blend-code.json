@@ -1,0 +1,136 @@
+{
+ "id": "v2-2027-05-05-wordle-blend-code",
+ "date": "2027-05-05",
+ "slug": "wordle-blend-code",
+ "series": "wordle",
+ "level": "Mind Boost",
+ "title": "Đoán từ kiểu Wordle: blend & code – EdTech",
+ "bpm": 120,
+ "style": "afro",
+ "key": "F",
+ "seed": 901,
+ "palettes": [
+  "sunset",
+  "candy",
+  "cream",
+  "grape"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Wordle IELTS",
+    "chủ đề EdTech",
+    "1 từ 5 chữ + 1 từ 4 chữ"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🟩",
+   "sub": "Đoán từ qua ô màu",
+   "start": 0.0,
+   "pal": "sunset",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "wordle",
+   "answer": "BLEND",
+   "guesses": [
+    "BLAME",
+    "BLEED"
+   ],
+   "hint": "kết hợp, pha trộn (động từ)",
+   "vi": "kết hợp, pha trộn",
+   "ex": "Blended learning combines online and classroom teaching.",
+   "exHl": "Blended learning",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "candy",
+   "rowAt": [
+    0.75,
+    2.75
+   ],
+   "hintAt": 4.75,
+   "thinkAt": 5.5,
+   "revealAt": 15.5,
+   "beats": 23.75,
+   "flash": [
+    15.5
+   ],
+   "viAt": 17.75,
+   "exAt": 19.5
+  },
+  {
+   "type": "wordle",
+   "answer": "CODE",
+   "guesses": [
+    "COLD",
+    "CORE"
+   ],
+   "hint": "lập trình, viết mã (động từ)",
+   "vi": "lập trình",
+   "ex": "More schools now teach children how to code.",
+   "exHl": "how to code",
+   "n": "2/2",
+   "start": 29.25,
+   "pal": "cream",
+   "rowAt": [
+    0.75,
+    2.5
+   ],
+   "hintAt": 4.25,
+   "thinkAt": 5.0,
+   "revealAt": 15.0,
+   "beats": 23.0,
+   "flash": [
+    15.0
+   ],
+   "viAt": 17.0,
+   "exAt": 18.75
+  },
+  {
+   "type": "recap",
+   "items": [
+    "blended learning = học kết hợp online + trên lớp",
+    "learn how to code = học lập trình"
+   ],
+   "hl": [
+    "blended learning",
+    "how to code"
+   ],
+   "title": "Lưu lại 2 từ",
+   "start": 52.25,
+   "pal": "grape",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đoán ra ở lượt mấy?",
+    "👇 Comment đáp án nhé!"
+   ],
+   "start": 59.25,
+   "pal": "sunset",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Wordle IELTS chủ đề EdTech 🟩 1 từ 5 chữ và 1 từ 4 chữ cực hợp cho Writing Task 2 về giáo dục và công nghệ.\nBạn đoán ra ở lượt mấy? Comment nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n🟩 BLEND – kết hợp, pha trộn\n🟩 CODE – lập trình\n🔥 Bạn thích “blended learning” hay học trực tiếp hoàn toàn? Trả lời bằng 1 câu!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 65.25,
+ "audio": "v2/v2-2027-05-05-wordle-blend-code.mp3"
+}

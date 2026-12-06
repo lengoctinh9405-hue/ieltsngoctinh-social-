@@ -1,0 +1,168 @@
+{
+ "id": "v2-2027-04-10-tier-list-interesting",
+ "date": "2027-04-10",
+ "slug": "tier-list-interesting",
+ "series": "tier",
+ "level": "Mind Boost",
+ "title": "Tier list: thay cho “interesting”",
+ "bpm": 124,
+ "style": "kpop",
+ "key": "D",
+ "seed": 402,
+ "palettes": [
+  "lemon",
+  "navy",
+  "cream",
+  "forest"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Tier list",
+    "thay cho “interesting”",
+    "bạn đang ở hạng mấy?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🏆",
+   "sub": "Speaking & Writing",
+   "start": 0.0,
+   "pal": "lemon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "tier",
+   "title": "Thay cho “interesting”",
+   "items": [
+    {
+     "t": "interesting",
+     "tier": "C"
+    },
+    {
+     "t": "very interesting",
+     "tier": "C"
+    },
+    {
+     "t": "exciting",
+     "tier": "B"
+    },
+    {
+     "t": "appealing",
+     "tier": "B"
+    },
+    {
+     "t": "engaging",
+     "tier": "A",
+     "vi": "lôi cuốn"
+    },
+    {
+     "t": "fascinating",
+     "tier": "A",
+     "vi": "cực kỳ cuốn hút"
+    },
+    {
+     "t": "thought-provoking",
+     "tier": "S",
+     "vi": "gợi nhiều suy ngẫm"
+    }
+   ],
+   "note": "a thought-provoking lecture / documentary",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "navy",
+   "itemAt": [
+    1.5,
+    3.25,
+    5.0,
+    6.75,
+    8.5,
+    10.25,
+    12.0
+   ],
+   "noteAt": 14.25,
+   "beats": 18.75
+  },
+  {
+   "type": "choice",
+   "q": "Good teachers try to make their lessons more ___.",
+   "options": [
+    "engaging",
+    "engaged"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "engaging = lôi cuốn (bài học) • engaged = (người) chú tâm",
+   "ex": "Students stay engaged when lessons are interactive.",
+   "exHl": [
+    "engaged"
+   ],
+   "n": "2/3",
+   "start": 24.25,
+   "pal": "cream",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 12.5,
+   "explainAt": 14.0,
+   "exAt": 16.0,
+   "beats": 19.5,
+   "flash": [
+    12.5
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "The documentary was so ___ that I kept thinking about it for days.",
+   "options": [
+    "thought-provoking",
+    "exciting"
+   ],
+   "answer": 0,
+   "think": 4.5,
+   "explain": "“kept thinking about it” → gợi suy ngẫm = thought-provoking",
+   "n": "3/3",
+   "start": 43.75,
+   "pal": "forest",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 13.5,
+   "explainAt": 15.0,
+   "beats": 18.5,
+   "flash": [
+    13.5
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại tier list này",
+    "👇 Comment 1 câu với “thought-provoking”"
+   ],
+   "start": 62.25,
+   "pal": "lemon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Tier list từ thay thế cho “interesting” 🏆 “very interesting” chỉ hạng C – lên hạng S với “thought-provoking”!\nComment 1 câu với “thought-provoking” nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nS: thought-provoking | A: engaging, fascinating | B: exciting, appealing | C: interesting, very interesting\n• Good teachers try to make their lessons more engaging.\n• The documentary was so thought-provoking that I kept thinking about it for days.\n🔥 Kể về 1 bài học “engaging” nhất bạn từng học bằng 1 câu tiếng Anh!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 68.25,
+ "audio": "v2/v2-2027-04-10-tier-list-interesting.mp3"
+}

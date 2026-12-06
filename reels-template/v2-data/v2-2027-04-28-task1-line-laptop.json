@@ -1,0 +1,220 @@
+{
+ "id": "v2-2027-04-28-task1-line-laptop",
+ "date": "2027-04-28",
+ "slug": "task1-line-laptop",
+ "series": "task1chart",
+ "level": "Mind Master",
+ "title": "Task 1 Line graph Band 8 – học sinh sở hữu laptop",
+ "bpm": 116,
+ "style": "pop",
+ "key": "A",
+ "seed": 202,
+ "palettes": [
+  "graph",
+  "cream",
+  "sky"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Line graph",
+    "Band 8",
+    "viết sao cho “sang”?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "💻",
+   "sub": "3 câu mẫu + giải thích",
+   "start": 0.0,
+   "pal": "graph",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chart",
+   "title": "Students who own a laptop (%)",
+   "x": [
+    "2005",
+    "2010",
+    "2015",
+    "2020",
+    "2025"
+   ],
+   "yMax": 100,
+   "ticks": [
+    0,
+    25,
+    50,
+    75,
+    100
+   ],
+   "unit": "%",
+   "series": [
+    {
+     "name": "Secondary",
+     "color": "#FB8F2C",
+     "values": [
+      5,
+      20,
+      45,
+      70,
+      85
+     ]
+    },
+    {
+     "name": "University",
+     "color": "#2BA8E0",
+     "values": [
+      40,
+      60,
+      80,
+      90,
+      95
+     ]
+    }
+   ],
+   "note": "Số liệu minh hoạ",
+   "start": 5.5,
+   "pal": "cream",
+   "beats": 8,
+   "axesAt": 0,
+   "drawFrom": 1,
+   "drawTo": 6
+  },
+  {
+   "type": "sentence",
+   "label": "OVERVIEW",
+   "focus": "all",
+   "text": "Overall, laptop ownership became far more widespread in both groups, while the gap between them narrowed considerably.",
+   "hl": [
+    "far more widespread",
+    "the gap between them narrowed"
+   ],
+   "explain": [
+    "widespread = phổ biến rộng rãi",
+    "the gap narrowed = khoảng cách thu hẹp"
+   ],
+   "n": "1/3",
+   "start": 13.5,
+   "pal": "sky",
+   "focusAt": 0,
+   "textAt": 0.5,
+   "hlAt": 4.5,
+   "explainAt": [
+    6.0,
+    7.5
+   ],
+   "beats": 11.5,
+   "flash": [
+    4.5
+   ]
+  },
+  {
+   "type": "sentence",
+   "label": "CHI TIẾT 1",
+   "focus": 0,
+   "text": "Secondary students started from a low base of just 5%, but their figure climbed steadily to reach 85% by 2025.",
+   "hl": [
+    "from a low base",
+    "climbed steadily to reach"
+   ],
+   "explain": [
+    "from a low base = xuất phát từ mức thấp",
+    "climb steadily = tăng đều đặn"
+   ],
+   "n": "2/3",
+   "start": 25.0,
+   "pal": "cream",
+   "focusAt": 0,
+   "textAt": 0.5,
+   "hlAt": 4.5,
+   "explainAt": [
+    6.0,
+    7.5
+   ],
+   "beats": 11.5,
+   "flash": [
+    4.5
+   ]
+  },
+  {
+   "type": "sentence",
+   "label": "CHI TIẾT 2",
+   "focus": 1,
+   "text": "University students, by contrast, were already well ahead at 40% in 2005, and ownership was almost universal by 2025.",
+   "hl": [
+    "well ahead",
+    "almost universal"
+   ],
+   "explain": [
+    "well ahead = dẫn trước xa",
+    "almost universal = gần như ai cũng có"
+   ],
+   "n": "3/3",
+   "start": 36.5,
+   "pal": "sky",
+   "focusAt": 0,
+   "textAt": 0.5,
+   "hlAt": 4.5,
+   "explainAt": [
+    6.0,
+    7.5
+   ],
+   "beats": 11.5,
+   "flash": [
+    4.5
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "far more widespread",
+    "the gap narrowed considerably",
+    "from a low base of just 5%",
+    "almost universal"
+   ],
+   "hl": [
+    "far more widespread",
+    "the gap narrowed",
+    "from a low base",
+    "almost universal"
+   ],
+   "title": "4 cụm ăn điểm",
+   "start": 48.0,
+   "pal": "sky",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại để viết Line graph",
+    "👇 Comment 1 câu so sánh năm 2015!"
+   ],
+   "start": 57.0,
+   "pal": "graph",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Line graph Band 8 viết sao cho “sang”? 💻 Biểu đồ tự vẽ về tỉ lệ học sinh có laptop + 3 câu mẫu với from a low base, well ahead, almost universal.\nThử viết 1 câu so sánh 2 nhóm năm 2015 trong phần bình luận nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• Overall, laptop ownership became far more widespread in both groups, while the gap between them narrowed considerably.\n• Secondary students started from a low base of just 5%, but their figure climbed steadily to reach 85% by 2025.\n• University students, by contrast, were already well ahead at 40% in 2005, and ownership was almost universal by 2025.\n🔥 Viết 1 câu so sánh Secondary và University năm 2015 (45% vs 80%)!",
+ "tags": "#IELTSWriting #WritingTask1",
+ "totalBeats": 63.0,
+ "audio": "v2/v2-2027-04-28-task1-line-laptop.mp3"
+}

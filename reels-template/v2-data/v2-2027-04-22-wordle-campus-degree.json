@@ -1,0 +1,136 @@
+{
+ "id": "v2-2027-04-22-wordle-campus-degree",
+ "date": "2027-04-22",
+ "slug": "wordle-campus-degree",
+ "series": "wordle",
+ "level": "Mind Boost",
+ "title": "Đoán từ 6 chữ kiểu Wordle: campus & degree",
+ "bpm": 128,
+ "style": "jersey",
+ "key": "G",
+ "seed": 487,
+ "palettes": [
+  "candy",
+  "retro",
+  "ocean",
+  "blush"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Wordle IELTS",
+    "bản 6 chữ cái",
+    "khó hơn nhé!"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🟨",
+   "sub": "Chủ đề đại học",
+   "start": 0.0,
+   "pal": "candy",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "wordle",
+   "answer": "CAMPUS",
+   "guesses": [
+    "CAMERA",
+    "CACTUS"
+   ],
+   "hint": "khuôn viên trường (danh từ)",
+   "vi": "khuôn viên trường",
+   "ex": "Many first-year students live on campus.",
+   "exHl": "on campus",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "retro",
+   "rowAt": [
+    0.75,
+    3.0
+   ],
+   "hintAt": 5.25,
+   "thinkAt": 6.0,
+   "revealAt": 16.5,
+   "beats": 25.0,
+   "flash": [
+    16.5
+   ],
+   "viAt": 19.0,
+   "exAt": 20.75
+  },
+  {
+   "type": "wordle",
+   "answer": "DEGREE",
+   "guesses": [
+    "DECREE",
+    "DEFEAT"
+   ],
+   "hint": "bằng cấp đại học (danh từ)",
+   "vi": "bằng đại học",
+   "ex": "She has a degree in computer science.",
+   "exHl": "a degree in",
+   "n": "2/2",
+   "start": 30.5,
+   "pal": "ocean",
+   "rowAt": [
+    0.75,
+    3.0
+   ],
+   "hintAt": 5.25,
+   "thinkAt": 6.0,
+   "revealAt": 16.5,
+   "beats": 25.0,
+   "flash": [
+    16.5
+   ],
+   "viAt": 19.0,
+   "exAt": 20.75
+  },
+  {
+   "type": "recap",
+   "items": [
+    "live on campus = ở ký túc trong trường",
+    "a degree in + ngành học"
+   ],
+   "hl": [
+    "on campus",
+    "a degree in"
+   ],
+   "title": "Lưu lại 2 từ",
+   "start": 55.5,
+   "pal": "blush",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đoán ra ở lượt mấy?",
+    "👇 Comment đáp án nhé!"
+   ],
+   "start": 62.5,
+   "pal": "candy",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Wordle IELTS bản 6 chữ cái 🟨 2 từ chủ đề đại học: campus và degree – dùng ngay cho Speaking Part 1 “Study”.\nBạn đoán ra ở lượt mấy? Comment nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n🟩 CAMPUS – khuôn viên trường\n🟩 DEGREE – bằng đại học\n🔥 Bạn muốn học “a degree in” ngành gì? Trả lời bằng 1 câu tiếng Anh!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-04-22-wordle-campus-degree.mp3"
+}

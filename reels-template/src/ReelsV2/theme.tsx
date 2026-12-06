@@ -122,8 +122,8 @@ export const Bg: React.FC<{ p: Pal; f: number; beat: number }> = ({ p, f, beat }
       layer = (
         <>
           <AbsoluteFill style={{ background: p.c1 }} />
-          <div style={{ position: "absolute", left: -400, top: 1350 + Math.sin(f / 40) * 40, width: 2000, height: 260, background: p.c2, transform: "rotate(-12deg)" }} />
-          <div style={{ position: "absolute", left: -400, top: 1650 + Math.sin(f / 40) * 40, width: 2000, height: 60, background: "#E8590C", transform: "rotate(-12deg)" }} />
+          <div style={{ position: "absolute", left: -400, top: 1580 + Math.sin(f / 40) * 40, width: 2000, height: 260, background: p.c2, transform: "rotate(-12deg)" }} />
+          <div style={{ position: "absolute", left: -400, top: 1880 + Math.sin(f / 40) * 40, width: 2000, height: 60, background: "#E8590C", transform: "rotate(-12deg)" }} />
           <div style={{ position: "absolute", right: -160, top: 240, width: 420, height: 420, borderRadius: 210, border: `40px solid rgba(11,31,68,0.08)`, transform: `scale(${pulse})` }} />
         </>
       );

@@ -1,0 +1,169 @@
+{
+ "id": "v2-2027-05-07-tier-list-easy",
+ "date": "2027-05-07",
+ "slug": "tier-list-easy",
+ "series": "tier",
+ "level": "Mind Boost",
+ "title": "Tier list: thay cho “easy”",
+ "bpm": 124,
+ "style": "kpop",
+ "key": "G",
+ "seed": 642,
+ "palettes": [
+  "cream",
+  "lime",
+  "graph",
+  "grape"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Tier list",
+    "thay cho “easy”",
+    "lên hạng S nào!"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🏆",
+   "sub": "Speaking & Writing",
+   "start": 0.0,
+   "pal": "cream",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "tier",
+   "title": "Thay cho “easy”",
+   "items": [
+    {
+     "t": "easy",
+     "tier": "C"
+    },
+    {
+     "t": "not difficult",
+     "tier": "C"
+    },
+    {
+     "t": "simple",
+     "tier": "B"
+    },
+    {
+     "t": "straightforward",
+     "tier": "A",
+     "vi": "rõ ràng, dễ hiểu"
+    },
+    {
+     "t": "manageable",
+     "tier": "A",
+     "vi": "xoay xở được"
+    },
+    {
+     "t": "user-friendly",
+     "tier": "A",
+     "vi": "dễ dùng (app, thiết bị)"
+    },
+    {
+     "t": "effortless",
+     "tier": "S",
+     "vi": "nhẹ nhàng, không tốn sức"
+    }
+   ],
+   "note": "The instructions were straightforward.",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "lime",
+   "itemAt": [
+    1.5,
+    3.25,
+    5.0,
+    6.75,
+    8.5,
+    10.25,
+    12.0
+   ],
+   "noteAt": 14.25,
+   "beats": 18.75
+  },
+  {
+   "type": "choice",
+   "q": "This app is so ___ that even my grandma can use it.",
+   "options": [
+    "user-friendly",
+    "straightforward"
+   ],
+   "answer": 0,
+   "think": 4.5,
+   "explain": "user-friendly = dễ sử dụng (app, thiết bị, website)",
+   "ex": "The website has a user-friendly design.",
+   "exHl": [
+    "user-friendly"
+   ],
+   "n": "2/3",
+   "start": 24.25,
+   "pal": "graph",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 13.5,
+   "explainAt": 15.0,
+   "exAt": 17.0,
+   "beats": 20.5,
+   "flash": [
+    13.5
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Breaking big tasks into small steps makes them more ___.",
+   "options": [
+    "manageable",
+    "effortless"
+   ],
+   "answer": 0,
+   "think": 4.5,
+   "explain": "manageable = trong tầm kiểm soát, xoay xở được",
+   "n": "3/3",
+   "start": 44.75,
+   "pal": "grape",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 13.5,
+   "explainAt": 15.0,
+   "beats": 18.5,
+   "flash": [
+    13.5
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại tier list này",
+    "👇 Comment 1 câu với “straightforward”"
+   ],
+   "start": 63.25,
+   "pal": "cream",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Tier list thay cho “easy” 🏆 “easy” chỉ hạng C – lên hạng A với straightforward, user-friendly và hạng S với effortless!\nComment 1 câu với “straightforward” nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nS: effortless | A: straightforward, manageable, user-friendly | B: simple | C: easy, not difficult\n• This app is so user-friendly that even my grandma can use it.\n• Breaking big tasks into small steps makes them more manageable.\n🔥 Mô tả 1 app học tiếng Anh bạn dùng bằng “user-friendly”!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 69.25,
+ "audio": "v2/v2-2027-05-07-tier-list-easy.mp3"
+}

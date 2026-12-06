@@ -1,0 +1,151 @@
+{
+ "id": "v2-2027-04-20-xep-hang-band-online-learning",
+ "date": "2027-04-20",
+ "slug": "xep-hang-band-online-learning",
+ "series": "rank",
+ "level": "Mind Boost",
+ "title": "Xếp hạng Band: câu chủ đề về học online & môn học yêu thích",
+ "bpm": 112,
+ "style": "pop",
+ "key": "B",
+ "seed": 708,
+ "palettes": [
+  "sunset",
+  "sky",
+  "navy",
+  "graph"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Xếp hạng Band",
+    "chủ đề học tập",
+    "câu nào điểm cao nhất?"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "🏅",
+   "sub": "Writing Task 2 + Speaking Part 1",
+   "start": 0.0,
+   "pal": "sunset",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "rank",
+   "question": "Câu chủ đề về học online – xếp từ thấp → cao",
+   "items": [
+    {
+     "t": "Online learning is good because it is convenient.",
+     "band": "5",
+     "why": "đúng nhưng chung chung"
+    },
+    {
+     "t": "Online learning is convenient because students can study anywhere.",
+     "band": "6",
+     "why": "có lý do rõ hơn"
+    },
+    {
+     "t": "The main appeal of online learning is flexibility, as students can fit their studies around other commitments.",
+     "band": "7",
+     "why": "ý cụ thể, collocation tự nhiên",
+     "hl": [
+      "The main appeal of",
+      "fit their studies around"
+     ]
+    }
+   ],
+   "order": [
+    2,
+    0,
+    1
+   ],
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "sky",
+   "itemAt": [
+    1.25,
+    2.0,
+    2.75
+   ],
+   "thinkAt": 3.75,
+   "revealAt": 14.25,
+   "beats": 22.75,
+   "flash": [
+    14.25
+   ],
+   "whyAt": 15.75
+  },
+  {
+   "type": "rank",
+   "question": "“What subject do you like most?”",
+   "items": [
+    {
+     "t": "I like English. It fun.",
+     "band": "4.5",
+     "why": "thiếu động từ to be"
+    },
+    {
+     "t": "I like English because it is useful.",
+     "band": "5.5",
+     "why": "đúng nhưng đơn giản"
+    },
+    {
+     "t": "English, without a doubt – it opens up so many opportunities for me.",
+     "band": "7",
+     "why": "tự nhiên, có lý do",
+     "hl": [
+      "without a doubt",
+      "opens up so many opportunities"
+     ]
+    }
+   ],
+   "order": [
+    1,
+    2,
+    0
+   ],
+   "n": "2/2",
+   "start": 28.25,
+   "pal": "navy",
+   "itemAt": [
+    1.25,
+    2.0,
+    2.75
+   ],
+   "thinkAt": 3.75,
+   "revealAt": 14.25,
+   "beats": 22.75,
+   "flash": [
+    14.25
+   ],
+   "whyAt": 15.75
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn xếp đúng không?",
+    "👇 Comment thứ tự của bạn!"
+   ],
+   "start": 51.0,
+   "pal": "sunset",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Xếp hạng Band chủ đề học tập 🏅 1 câu chủ đề Task 2 về học online và 1 câu trả lời Speaking Part 1: câu nào điểm cao nhất?\nComment thứ tự bạn đoán nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nBand 5: Online learning is good because it is convenient. → Band 6: Online learning is convenient because students can study anywhere. → Band 7: The main appeal of online learning is flexibility, as students can fit their studies around other commitments.\nBand 4.5: I like English. It fun. → Band 5.5: I like English because it is useful. → Band 7: English, without a doubt – it opens up so many opportunities for me.\n🔥 Nâng cấp câu “Online learning is very useful.” lên Band 7!",
+ "tags": "#IELTSWriting #IELTSSpeaking",
+ "totalBeats": 57.0,
+ "audio": "v2/v2-2027-04-20-xep-hang-band-online-learning.mp3"
+}

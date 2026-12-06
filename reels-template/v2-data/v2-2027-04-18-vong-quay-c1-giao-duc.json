@@ -1,0 +1,167 @@
+{
+ "id": "v2-2027-04-18-vong-quay-c1-giao-duc",
+ "date": "2027-04-18",
+ "slug": "vong-quay-c1-giao-duc",
+ "series": "wheel",
+ "level": "Mind Master",
+ "title": "Vòng quay từ vựng C1 – Education: rote learning, digital divide, tertiary education",
+ "bpm": 116,
+ "style": "disco",
+ "key": "E",
+ "seed": 858,
+ "palettes": [
+  "ocean",
+  "cream",
+  "sky",
+  "candy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Vòng quay C1",
+    "chủ đề Education",
+    "trúng gì học nấy!"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🎡",
+   "sub": "Từ vựng Band 7+ cho Writing Task 2",
+   "start": 0.0,
+   "pal": "ocean",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "wheel",
+   "segments": [
+    "School",
+    "Exams",
+    "Tech",
+    "Uni",
+    "Career",
+    "Online"
+   ],
+   "target": 0,
+   "label": "VÒNG QUAY TỪ C1",
+   "term": "rote learning",
+   "vi": "học vẹt",
+   "ex": "Rote learning rarely leads to genuine understanding.",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "cream",
+   "spinFrom": 1,
+   "spinTo": 5.0,
+   "cardAt": 6.5,
+   "exAt": 9.0,
+   "beats": 13.5,
+   "flash": [
+    5.0,
+    6.5
+   ]
+  },
+  {
+   "type": "wheel",
+   "segments": [
+    "School",
+    "Exams",
+    "Tech",
+    "Uni",
+    "Career",
+    "Online"
+   ],
+   "target": 2,
+   "label": "VÒNG QUAY TỪ C1",
+   "term": "the digital divide",
+   "vi": "khoảng cách số (giàu – nghèo)",
+   "ex": "Online learning has widened the digital divide between rich and poor students.",
+   "n": "2/3",
+   "start": 19.0,
+   "pal": "sky",
+   "spinFrom": 1,
+   "spinTo": 5.0,
+   "cardAt": 6.5,
+   "exAt": 9.0,
+   "beats": 13.5,
+   "flash": [
+    5.0,
+    6.5
+   ]
+  },
+  {
+   "type": "wheel",
+   "segments": [
+    "School",
+    "Exams",
+    "Tech",
+    "Uni",
+    "Career",
+    "Online"
+   ],
+   "target": 3,
+   "label": "VÒNG QUAY TỪ C1",
+   "term": "tertiary education",
+   "vi": "giáo dục bậc đại học, cao đẳng",
+   "ex": "Governments should make tertiary education more affordable.",
+   "n": "3/3",
+   "start": 32.5,
+   "pal": "candy",
+   "spinFrom": 1,
+   "spinTo": 5.0,
+   "cardAt": 6.5,
+   "exAt": 9.0,
+   "beats": 13.5,
+   "flash": [
+    5.0,
+    6.5
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "rote learning = học vẹt",
+    "the digital divide = khoảng cách số",
+    "tertiary education = giáo dục đại học"
+   ],
+   "hl": [
+    "rote learning",
+    "digital divide",
+    "tertiary education"
+   ],
+   "title": "Lưu lại 3 cụm C1",
+   "start": 46.0,
+   "pal": "candy",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5
+   ],
+   "beats": 8.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lần sau quay chủ đề nào?",
+    "👇 Comment để thầy quay tiếp!"
+   ],
+   "start": 54.0,
+   "pal": "ocean",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Vòng quay từ vựng C1 – chủ đề Education 🎡 rote learning, the digital divide, tertiary education: 3 cụm Band 7+ cho Writing Task 2.\nComment chủ đề bạn muốn thầy quay lần sau nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n🎡 rote learning – học vẹt\n🎡 the digital divide – khoảng cách số (giàu – nghèo)\n🎡 tertiary education – giáo dục bậc đại học, cao đẳng\n🔥 Viết 1 câu Task 2 với “the digital divide”!",
+ "tags": "#IELTSWriting #HocIELTS",
+ "totalBeats": 60.0,
+ "audio": "v2/v2-2027-04-18-vong-quay-c1-giao-duc.mp3"
+}

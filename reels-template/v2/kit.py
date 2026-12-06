@@ -82,6 +82,16 @@ def auto_comment(scenes):
             out.append(f"• “{s['claim']}” → {s['answer']}")
         elif t == "sentence":
             out.append(f"• {s['text']}")
+        elif t == "evidence":
+            out.append(f"• {s['question']} → {s['options'][s['answer']]} ({s['explain']})")
+        elif t == "dissect":
+            out.append(f"• {s['sentence']}")
+        elif t == "swap":
+            out.append(" • ".join(f"{r['bad']} → {r['good']}" for r in s["rows"]))
+        elif t == "scale":
+            out.append(" → ".join(w["w"] for w in s["words"]))
+        elif t == "family":
+            out.append(" • ".join(f"{f['word']} ({f['pos']})" for f in s["forms"]))
     return out
 
 

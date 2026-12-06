@@ -1,0 +1,172 @@
+{
+ "id": "v2-2027-05-03-sai-o-dau-c1-edtech",
+ "date": "2027-05-03",
+ "slug": "sai-o-dau-c1-edtech",
+ "series": "spot",
+ "level": "Mind Master",
+ "title": "Sai ở đâu? Đảo ngữ & bị động học thuật – Seldom, It could be argued, Should you",
+ "bpm": 116,
+ "style": "pop",
+ "key": "C",
+ "seed": 593,
+ "palettes": [
+  "peach",
+  "ocean",
+  "lime",
+  "graph"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Cấu trúc C1",
+    "dùng sai là “toang”",
+    "tìm lỗi nào!"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "🕵️",
+   "sub": "Band 7+ – mỗi câu 1 lỗi",
+   "start": 0.0,
+   "pal": "peach",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "spot",
+   "context": "Writing Task 2",
+   "sentence": "Seldom [students_are|are_students] given enough time to reflect.",
+   "bad": "students are",
+   "good": "are students",
+   "explain": "Seldom đứng đầu câu → đảo ngữ: Seldom are students…",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "ocean",
+   "wordAt": [
+    0.5,
+    0.7,
+    0.9,
+    1.1,
+    1.3,
+    1.5,
+    1.7000000000000002
+   ],
+   "thinkAt": 2.45,
+   "revealAt": 11.95,
+   "beats": 18.95,
+   "flash": [
+    11.95
+   ],
+   "fixAt": 12.95,
+   "explainAt": 14.45
+  },
+  {
+   "type": "spot",
+   "context": "Writing Task 2",
+   "sentence": "It could be [argue|argued] that technology has widened the gap.",
+   "bad": "argue",
+   "good": "argued",
+   "explain": "It could be + V3 (bị động khách quan, thận trọng)",
+   "n": "2/3",
+   "start": 24.45,
+   "pal": "lime",
+   "wordAt": [
+    0.5,
+    0.7,
+    0.9,
+    1.1,
+    1.3,
+    1.5,
+    1.7000000000000002,
+    1.9000000000000001,
+    2.1,
+    2.3
+   ],
+   "thinkAt": 3.05,
+   "revealAt": 12.55,
+   "beats": 19.55,
+   "flash": [
+    12.55
+   ],
+   "fixAt": 13.55,
+   "explainAt": 15.05
+  },
+  {
+   "type": "spot",
+   "context": "Email / Writing",
+   "sentence": "Should you [needed|need] any help, please contact your tutor.",
+   "bad": "needed",
+   "good": "need",
+   "explain": "Should + S + V nguyên mẫu = If you need…",
+   "n": "3/3",
+   "start": 44.0,
+   "pal": "graph",
+   "wordAt": [
+    0.5,
+    0.7,
+    0.9,
+    1.1,
+    1.3,
+    1.5,
+    1.7000000000000002,
+    1.9000000000000001,
+    2.1
+   ],
+   "thinkAt": 2.85,
+   "revealAt": 12.35,
+   "beats": 19.35,
+   "flash": [
+    12.35
+   ],
+   "fixAt": 13.35,
+   "explainAt": 14.85
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Seldom are students + V3…",
+    "It could be argued that…",
+    "Should you need…, please…"
+   ],
+   "hl": [
+    "Seldom are students",
+    "It could be argued",
+    "Should you need"
+   ],
+   "title": "3 cấu trúc C1",
+   "start": 63.35,
+   "pal": "graph",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5
+   ],
+   "beats": 8.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn tìm đúng mấy lỗi?",
+    "👇 Comment 1/3, 2/3 hay 3/3!"
+   ],
+   "start": 71.35,
+   "pal": "peach",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Cấu trúc C1 dùng sai là “toang” 🕵️ Đảo ngữ với Seldom, bị động “It could be argued” và câu điều kiện “Should you…”.\nComment số lỗi bạn tìm được nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• students are ❌ → are students ✅ (Seldom đứng đầu câu → đảo ngữ: Seldom are students…)\n• argue ❌ → argued ✅ (It could be + V3 (bị động khách quan, thận trọng))\n• needed ❌ → need ✅ (Should + S + V nguyên mẫu = If you need…)\n🔥 Viết lại câu với “Should”: “If you have any questions, please ask me.”",
+ "tags": "#IELTSWriting #NguPhapIELTS",
+ "totalBeats": 77.35,
+ "audio": "v2/v2-2027-05-03-sai-o-dau-c1-edtech.mp3"
+}

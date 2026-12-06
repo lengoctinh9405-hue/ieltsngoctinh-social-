@@ -1,0 +1,220 @@
+{
+ "id": "v2-2027-04-30-tin-nhan-nghi-le-30-4",
+ "date": "2027-04-30",
+ "slug": "tin-nhan-nghi-le-30-4",
+ "series": "convo",
+ "level": "Mind Boost",
+ "title": "30/4 – 1/5: nhắn tin tiếng Anh về kỳ nghỉ lễ",
+ "bpm": 120,
+ "style": "latin",
+ "key": "G",
+ "seed": 557,
+ "palettes": [
+  "sunset",
+  "lemon",
+  "cream",
+  "ocean"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Nghỉ lễ 30/4 – 1/5",
+    "nói tiếng Anh",
+    "sao cho tự nhiên?"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "🏖️",
+   "sub": "2 đoạn chat mẫu",
+   "start": 0.0,
+   "pal": "sunset",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "convo",
+   "name": "Bạn thân",
+   "avatar": "😎",
+   "msgs": [
+    {
+     "side": "l",
+     "text": "Got any plans for the long weekend?",
+     "hl": [
+      "the long weekend"
+     ]
+    },
+    {
+     "side": "r",
+     "text": "We're heading to Vung Tau to beat the heat.",
+     "hl": [
+      "beat the heat"
+     ]
+    },
+    {
+     "side": "l",
+     "text": "Lucky you! I'm just going to have a few lazy days at home.",
+     "hl": [
+      "a few lazy days"
+     ]
+    },
+    {
+     "side": "r",
+     "text": "Sounds perfect. Enjoy the break!"
+    }
+   ],
+   "notes": [
+    "a long weekend = kỳ nghỉ cuối tuần dài",
+    "beat the heat = tránh nóng",
+    "a few lazy days = vài ngày nằm dài thư giãn"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "lemon",
+   "msgAt": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "notesAt": [
+    8.25,
+    10.0,
+    11.75
+   ],
+   "beats": 16.0,
+   "flash": [
+    8.25
+   ]
+  },
+  {
+   "type": "convo",
+   "name": "Emma (bạn quốc tế)",
+   "avatar": "👱‍♀️",
+   "msgs": [
+    {
+     "side": "l",
+     "text": "Why is everyone off this week?"
+    },
+    {
+     "side": "r",
+     "text": "It's Reunification Day on 30 April, followed by Labour Day on 1 May.",
+     "hl": [
+      "Reunification Day",
+      "Labour Day"
+     ]
+    },
+    {
+     "side": "l",
+     "text": "Oh, two holidays in a row!",
+     "hl": [
+      "in a row"
+     ]
+    },
+    {
+     "side": "r",
+     "text": "Exactly – the roads will be packed, though.",
+     "hl": [
+      "packed"
+     ]
+    }
+   ],
+   "notes": [
+    "Reunification Day = 30/4 • Labour Day = 1/5",
+    "packed = đông nghẹt"
+   ],
+   "n": "2/3",
+   "start": 21.5,
+   "pal": "cream",
+   "msgAt": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "notesAt": [
+    8.25,
+    10.0
+   ],
+   "beats": 14.25,
+   "flash": [
+    8.25
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Let's go to the beach to ___ the heat.",
+   "options": [
+    "beat",
+    "win"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "beat the heat = tránh cái nóng",
+   "n": "3/3",
+   "start": 35.75,
+   "pal": "ocean",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 12.0,
+   "explainAt": 13.5,
+   "beats": 17.0,
+   "flash": [
+    12.0
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Got any plans for the long weekend?",
+    "beat the heat",
+    "a few lazy days at home",
+    "two holidays in a row"
+   ],
+   "hl": [
+    "long weekend",
+    "beat the heat",
+    "a few lazy days",
+    "in a row"
+   ],
+   "title": "Lưu lại 4 cụm 🏖️",
+   "start": 52.75,
+   "pal": "ocean",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lễ này bạn đi đâu? 🏖️",
+    "👇 Comment bằng tiếng Anh nhé!"
+   ],
+   "start": 61.75,
+   "pal": "sunset",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Nghỉ lễ 30/4 – 1/5 nói tiếng Anh sao cho tự nhiên? 🏖️ 2 đoạn chat mẫu: rủ bạn đi chơi và giải thích ngày lễ cho bạn quốc tế.\nLễ này bạn đi đâu? Comment bằng tiếng Anh nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\na long weekend = kỳ nghỉ cuối tuần dài • beat the heat = tránh nóng • a few lazy days = vài ngày nằm dài thư giãn\nReunification Day = 30/4 • Labour Day = 1/5 • packed = đông nghẹt\n• Let's go to the beach to beat the heat.\n🔥 Kể kế hoạch nghỉ lễ của bạn bằng 1 câu có “long weekend”!",
+ "tags": "#TiengAnhGiaoTiep #HocIELTS",
+ "totalBeats": 67.75,
+ "audio": "v2/v2-2027-04-30-tin-nhan-nghi-le-30-4.mp3"
+}

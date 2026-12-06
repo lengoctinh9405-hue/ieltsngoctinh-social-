@@ -1,0 +1,152 @@
+{
+ "id": "v2-2027-05-08-xep-hang-band-hedging",
+ "date": "2027-05-08",
+ "slug": "xep-hang-band-hedging",
+ "series": "rank",
+ "level": "Mind Master",
+ "title": "Xếp hạng Band: AI trong giáo dục & bài tập về nhà – hedging Band 7.5",
+ "bpm": 108,
+ "style": "funk",
+ "key": "B",
+ "seed": 799,
+ "palettes": [
+  "graph",
+  "grape",
+  "lime",
+  "lemon"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Xếp hạng Band",
+    "câu nào lên được",
+    "Band 7.5?"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "🏅",
+   "sub": "Bí quyết: hedging",
+   "start": 0.0,
+   "pal": "graph",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "rank",
+   "question": "Câu về AI trong giáo dục – xếp từ thấp → cao",
+   "items": [
+    {
+     "t": "AI will replace teachers.",
+     "band": "5",
+     "why": "quá tuyệt đối"
+    },
+    {
+     "t": "AI may replace some teachers in the future.",
+     "band": "6.5",
+     "why": "có thận trọng nhưng đơn giản"
+    },
+    {
+     "t": "AI is unlikely to replace teachers entirely, although it will almost certainly reshape their role.",
+     "band": "7.5",
+     "why": "hedging tinh tế, cân bằng",
+     "hl": [
+      "is unlikely to",
+      "almost certainly"
+     ]
+    }
+   ],
+   "order": [
+    1,
+    2,
+    0
+   ],
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "grape",
+   "itemAt": [
+    1.25,
+    2.0,
+    2.75
+   ],
+   "thinkAt": 3.75,
+   "revealAt": 13.75,
+   "beats": 22.25,
+   "flash": [
+    13.75
+   ],
+   "whyAt": 15.25
+  },
+  {
+   "type": "rank",
+   "question": "“Is homework necessary?” – Speaking Part 3",
+   "items": [
+    {
+     "t": "Yes, homework is necessary.",
+     "band": "5",
+     "why": "quá ngắn"
+    },
+    {
+     "t": "I think homework is necessary because it helps students revise.",
+     "band": "6",
+     "why": "có lý do, cơ bản"
+    },
+    {
+     "t": "To some extent, yes – it consolidates what students learn in class, provided it isn't excessive.",
+     "band": "7.5",
+     "why": "hedging + điều kiện",
+     "hl": [
+      "To some extent",
+      "consolidates",
+      "provided it isn't excessive"
+     ]
+    }
+   ],
+   "order": [
+    2,
+    0,
+    1
+   ],
+   "n": "2/2",
+   "start": 27.75,
+   "pal": "lime",
+   "itemAt": [
+    1.25,
+    2.0,
+    2.75
+   ],
+   "thinkAt": 3.75,
+   "revealAt": 13.75,
+   "beats": 22.25,
+   "flash": [
+    13.75
+   ],
+   "whyAt": 15.25
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn xếp đúng không?",
+    "👇 Comment thứ tự của bạn!"
+   ],
+   "start": 50.0,
+   "pal": "graph",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Xếp hạng Band – câu nào lên được Band 7.5? 🏅 Bí quyết nằm ở hedging: nói thận trọng, cân bằng thay vì khẳng định tuyệt đối.\nComment thứ tự bạn đoán trước nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nBand 5: AI will replace teachers. → Band 6.5: AI may replace some teachers in the future. → Band 7.5: AI is unlikely to replace teachers entirely, although it will almost certainly reshape their role.\nBand 5: Yes, homework is necessary. → Band 6: I think homework is necessary because it helps students revise. → Band 7.5: To some extent, yes – it consolidates what students learn in class, provided it isn't excessive.\n🔥 Viết lại câu “Technology makes students lazy.” cho thận trọng hơn!",
+ "tags": "#IELTSWriting #IELTSSpeaking",
+ "totalBeats": 56.0,
+ "audio": "v2/v2-2027-05-08-xep-hang-band-hedging.mp3"
+}

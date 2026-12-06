@@ -1,0 +1,172 @@
+{
+ "id": "v2-2027-05-11-emoji-con-vat-bi-mat",
+ "date": "2027-05-11",
+ "slug": "emoji-con-vat-bi-mat",
+ "series": "emoji",
+ "level": "Mind Boost",
+ "title": "Đoán cụm từ qua emoji – con vật & bí mật: the elephant in the room, let the cat out of the bag, a dark horse",
+ "bpm": 118,
+ "style": "afro",
+ "key": "E",
+ "seed": 487,
+ "palettes": [
+  "ocean",
+  "sky",
+  "cream",
+  "blush"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Đoán cụm từ",
+    "qua EMOJI",
+    "con vật “bí ẩn” 🤫"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🐘",
+   "sub": "3 cụm cho Speaking Band 7",
+   "start": 0.0,
+   "pal": "ocean",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🐘",
+    "🛋️",
+    "🤫"
+   ],
+   "answer": "the elephant in the room",
+   "hint": "5 từ",
+   "think": 4.5,
+   "vi": "vấn đề ai cũng biết nhưng né tránh",
+   "ex": "Nobody mentioned the elephant in the room: our project was late.",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "sky",
+   "emojiAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "thinkAt": 2,
+   "revealAt": 12.0,
+   "meaningAt": 13.5,
+   "exAt": 15.0,
+   "beats": 21.0,
+   "flash": [
+    12.0
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🐱",
+    "👜",
+    "💬"
+   ],
+   "answer": "let the cat out of the bag",
+   "hint": "7 từ",
+   "think": 4.5,
+   "vi": "lỡ miệng để lộ bí mật",
+   "ex": "My brother let the cat out of the bag about Mum's surprise party.",
+   "n": "2/3",
+   "start": 26.5,
+   "pal": "cream",
+   "emojiAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "thinkAt": 2,
+   "revealAt": 12.0,
+   "meaningAt": 13.5,
+   "exAt": 15.0,
+   "beats": 21.0,
+   "flash": [
+    12.0
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🐴",
+    "🌑",
+    "🏆"
+   ],
+   "answer": "a dark horse",
+   "hint": "3 từ",
+   "think": 4,
+   "vi": "người “ẩn mình” bất ngờ thành công",
+   "ex": "Minh was the dark horse of our class – he came top in the exam!",
+   "exHl": "dark horse",
+   "n": "3/3",
+   "start": 47.5,
+   "pal": "blush",
+   "emojiAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "thinkAt": 2,
+   "revealAt": 11.0,
+   "meaningAt": 12.5,
+   "exAt": 14.0,
+   "beats": 20.0,
+   "flash": [
+    11.0
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "the elephant in the room = vấn đề ai cũng biết nhưng né tránh",
+    "let the cat out of the bag = lỡ miệng để lộ bí mật",
+    "a dark horse = người “ẩn mình” bất ngờ thành công"
+   ],
+   "hl": [
+    "the elephant in the room",
+    "let the cat out of the bag",
+    "a dark horse"
+   ],
+   "title": "Lưu lại 3 cụm",
+   "sub": "Dùng cho Speaking, tránh Writing Task 2",
+   "start": 67.5,
+   "pal": "blush",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5
+   ],
+   "beats": 8.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lớp bạn có “dark horse” nào không? 😎",
+    "👇 Comment số câu đoán đúng!"
+   ],
+   "start": 75.5,
+   "pal": "ocean",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Đoán cụm từ qua EMOJI – con vật “bí ẩn” 🐘🐱🐴 3 thành ngữ giúp câu trả lời Speaking tự nhiên hơn hẳn.\nComment số câu bạn đoán đúng nhé 👇 (Dùng cho Speaking, tránh Writing Task 2.)",
+ "comment": "✅ Đáp án / tóm tắt:\n🐘🛋️🤫 the elephant in the room – vấn đề ai cũng biết nhưng né tránh\n🐱👜💬 let the cat out of the bag – lỡ miệng để lộ bí mật\n🐴🌑🏆 a dark horse – người “ẩn mình” bất ngờ thành công\n🔥 Kể về 1 “dark horse” trong lớp bạn bằng 1 câu tiếng Anh!",
+ "tags": "#IELTSSpeaking #Idioms",
+ "totalBeats": 81.5,
+ "audio": "v2/v2-2027-05-11-emoji-con-vat-bi-mat.mp3"
+}

@@ -1,0 +1,136 @@
+{
+ "id": "v2-2027-04-07-wordle-draft-adapt",
+ "date": "2027-04-07",
+ "slug": "wordle-draft-adapt",
+ "series": "wordle",
+ "level": "Mind Boost",
+ "title": "Đoán từ 5 chữ kiểu Wordle: draft & adapt",
+ "bpm": 124,
+ "style": "chip",
+ "key": "E",
+ "seed": 558,
+ "palettes": [
+  "cream",
+  "forest",
+  "candy",
+  "neon"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Wordle IELTS",
+    "chủ đề học tập",
+    "đoán từ 5 chữ!"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "🟩",
+   "sub": "2 từ dễ nhầm, rất hay dùng",
+   "start": 0.0,
+   "pal": "cream",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "wordle",
+   "answer": "DRAFT",
+   "guesses": [
+    "DRAIN",
+    "CRAFT"
+   ],
+   "hint": "bản nháp (danh từ)",
+   "vi": "bản nháp",
+   "ex": "I always write a rough draft before my final essay.",
+   "exHl": "rough draft",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "forest",
+   "rowAt": [
+    0.75,
+    2.75
+   ],
+   "hintAt": 4.75,
+   "thinkAt": 5.5,
+   "revealAt": 16.0,
+   "beats": 24.25,
+   "flash": [
+    16.0
+   ],
+   "viAt": 18.25,
+   "exAt": 20.0
+  },
+  {
+   "type": "wordle",
+   "answer": "ADAPT",
+   "guesses": [
+    "ALONG",
+    "ADOPT"
+   ],
+   "hint": "thích nghi (động từ)",
+   "vi": "thích nghi",
+   "ex": "International students need time to adapt to a new culture.",
+   "exHl": "adapt to",
+   "n": "2/2",
+   "start": 29.75,
+   "pal": "candy",
+   "rowAt": [
+    0.75,
+    2.75
+   ],
+   "hintAt": 4.75,
+   "thinkAt": 5.5,
+   "revealAt": 16.0,
+   "beats": 24.25,
+   "flash": [
+    16.0
+   ],
+   "viAt": 18.25,
+   "exAt": 20.0
+  },
+  {
+   "type": "recap",
+   "items": [
+    "write a rough draft = viết bản nháp",
+    "adapt to + N (≠ adopt = áp dụng, nhận nuôi)"
+   ],
+   "hl": [
+    "rough draft",
+    "adapt to"
+   ],
+   "title": "Lưu lại 2 từ",
+   "start": 54.0,
+   "pal": "neon",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đoán ra ở lượt mấy?",
+    "👇 Comment đáp án nhé!"
+   ],
+   "start": 61.0,
+   "pal": "cream",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Wordle IELTS chủ đề học tập 🟩 2 từ 5 chữ cực hay dùng – và cặp adapt / adopt rất nhiều bạn nhầm!\nBạn đoán ra ở lượt mấy? Comment nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n🟩 DRAFT – bản nháp\n🟩 ADAPT – thích nghi\n🔥 Viết 1 câu với “adapt to” về việc lên cấp 3 hoặc đại học!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 67.0,
+ "audio": "v2/v2-2027-04-07-wordle-draft-adapt.mp3"
+}

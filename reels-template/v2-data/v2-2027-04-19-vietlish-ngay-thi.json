@@ -1,0 +1,193 @@
+{
+ "id": "v2-2027-04-19-vietlish-ngay-thi",
+ "date": "2027-04-19",
+ "slug": "vietlish-ngay-thi",
+ "series": "vietlish",
+ "level": "Mind Solid",
+ "title": "Người Việt nói vs bản xứ nói – kể về ngày thi",
+ "bpm": 118,
+ "style": "funk",
+ "key": "G",
+ "seed": 920,
+ "palettes": [
+  "lemon",
+  "ocean",
+  "cream",
+  "neon"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Kể về ngày thi",
+    "bằng tiếng Anh",
+    "4 lỗi cơ bản"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "✏️",
+   "sub": "Sửa ngay cho Speaking",
+   "start": 0.0,
+   "pal": "lemon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chat",
+   "bad": "Tomorrow I have exam.",
+   "good": "I have an exam tomorrow.",
+   "hl": [
+    "an exam"
+   ],
+   "note": "exam đếm được → cần “an” • thời gian thường để cuối câu",
+   "ex": "We have a test on Friday.",
+   "exHl": [
+    "a test"
+   ],
+   "n": "1/4",
+   "start": 5.5,
+   "pal": "ocean",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I forget bring my pencil.",
+   "good": "I forgot to bring my pencil.",
+   "hl": [
+    "forgot to bring"
+   ],
+   "note": "forget to + V = quên làm gì • quá khứ: forgot",
+   "ex": "Don't forget to bring your ID card.",
+   "exHl": [
+    "forget to bring"
+   ],
+   "n": "2/4",
+   "start": 17.5,
+   "pal": "cream",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I worry the exam.",
+   "good": "I'm worried about the exam.",
+   "hl": [
+    "worried about"
+   ],
+   "note": "be worried about + N = lo lắng về",
+   "ex": "My parents are worried about my grades.",
+   "exHl": [
+    "worried about"
+   ],
+   "n": "3/4",
+   "start": 29.5,
+   "pal": "neon",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "The exam was very difficult with me.",
+   "good": "The exam was really difficult for me.",
+   "hl": [
+    "difficult for me"
+   ],
+   "note": "difficult / easy FOR somebody",
+   "ex": "Maths is quite easy for her.",
+   "exHl": [
+    "easy for her"
+   ],
+   "n": "4/4",
+   "start": 41.5,
+   "pal": "ocean",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "I have an exam tomorrow.",
+    "I forgot to bring my pencil.",
+    "I'm worried about the exam.",
+    "The exam was really difficult for me."
+   ],
+   "hl": [
+    "an exam",
+    "forgot to bring",
+    "worried about",
+    "difficult for me"
+   ],
+   "start": 53.5,
+   "pal": "neon",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn hay sai câu nào?",
+    "👇 Comment số câu cho thầy biết!"
+   ],
+   "start": 62.5,
+   "pal": "lemon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Kể về ngày thi bằng tiếng Anh ✏️ 4 lỗi cơ bản rất nhiều bạn mắc: thiếu mạo từ, sai “forget”, “worry” và “difficult for”.\nBạn hay sai câu nào? Comment số câu nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• Tomorrow I have exam. ❌ → I have an exam tomorrow. ✅\n• I forget bring my pencil. ❌ → I forgot to bring my pencil. ✅\n• I worry the exam. ❌ → I'm worried about the exam. ✅\n• The exam was very difficult with me. ❌ → The exam was really difficult for me. ✅\n🔥 Sửa câu: “I forget do my homework yesterday.”",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-04-19-vietlish-ngay-thi.mp3"
+}

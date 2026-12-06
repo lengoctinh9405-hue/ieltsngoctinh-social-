@@ -1,0 +1,133 @@
+{
+ "id": "v2-2027-05-06-myth-fact-listening-speaking",
+ "date": "2027-05-06",
+ "slug": "myth-fact-listening-speaking",
+ "series": "myth",
+ "level": "Mind Boost",
+ "title": "Myth hay Fact: Speaking kéo dài bao lâu? Speaking nói chuyện với máy?",
+ "bpm": 120,
+ "style": "pop",
+ "key": "D",
+ "seed": 955,
+ "palettes": [
+  "forest",
+  "lime",
+  "peach",
+  "cream"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "MYTH",
+    "hay FACT?",
+    "2 điều về bài thi IELTS"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🤔",
+   "sub": "Đoán trước rồi xem đáp án",
+   "start": 0.0,
+   "pal": "forest",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "myth",
+   "claim": "Phần thi Speaking chỉ kéo dài khoảng 11–14 phút.",
+   "answer": "FACT",
+   "explain": [
+    "Speaking gồm 3 phần, tổng khoảng 11–14 phút.",
+    "Part 1 hỏi đáp • Part 2 nói 1–2 phút • Part 3 thảo luận.",
+    "Thời gian ngắn → câu nào cũng cần trả lời có ý, có ví dụ."
+   ],
+   "source": "ielts.org – Speaking test format",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "lime",
+   "btnAt": 2,
+   "thinkAt": 2.5,
+   "revealAt": 12.5,
+   "explainAt": [
+    14.0,
+    15.5,
+    17.0
+   ],
+   "sourceAt": 18.5,
+   "beats": 22.0,
+   "flash": [
+    12.5
+   ]
+  },
+  {
+   "type": "myth",
+   "claim": "Thi IELTS trên máy tính thì phần Speaking là nói chuyện với máy.",
+   "answer": "MYTH",
+   "explain": [
+    "Speaking luôn với giám khảo thật, dạng phỏng vấn.",
+    "Thi giấy hay thi máy, Speaking đều như nhau.",
+    "Một số điểm thi có thể tổ chức qua video call – vẫn là giám khảo thật."
+   ],
+   "source": "ielts.org – Speaking test format",
+   "n": "2/2",
+   "start": 27.5,
+   "pal": "peach",
+   "btnAt": 2,
+   "thinkAt": 2.5,
+   "revealAt": 12.5,
+   "explainAt": [
+    14.0,
+    15.5,
+    17.0
+   ],
+   "sourceAt": 18.5,
+   "beats": 22.0,
+   "flash": [
+    12.5
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Speaking: chỉ khoảng 11–14 phút",
+    "Speaking: luôn với giám khảo thật"
+   ],
+   "hl": [
+    "11–14 phút",
+    "giám khảo thật"
+   ],
+   "start": 49.5,
+   "pal": "cream",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đoán đúng cả 2 không?",
+    "👇 Comment MYTH/FACT của bạn!"
+   ],
+   "start": 56.5,
+   "pal": "forest",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "MYTH hay FACT? 🤔 “Speaking chỉ kéo dài 11–14 phút” và “Thi máy thì Speaking nói chuyện với máy” – câu nào đúng?\nĐoán trước rồi comment nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• “Phần thi Speaking chỉ kéo dài khoảng 11–14 phút.” → FACT\n• “Thi IELTS trên máy tính thì phần Speaking là nói chuyện với máy.” → MYTH\n🔥 Bạn định thi IELTS trên giấy hay trên máy? Comment cho thầy biết nhé!",
+ "tags": "#HocIELTS #IELTS",
+ "totalBeats": 62.5,
+ "audio": "v2/v2-2027-05-06-myth-fact-listening-speaking.mp3"
+}

@@ -1,0 +1,193 @@
+{
+ "id": "v2-2027-05-10-pov-task2-technology",
+ "date": "2027-05-10",
+ "slug": "pov-task2-technology",
+ "series": "pov",
+ "level": "Mind Boost",
+ "title": "POV: Task 2 chủ đề Technology toàn từ đơn giản – 8 cụm nâng cấp",
+ "bpm": 116,
+ "style": "latin",
+ "key": "C",
+ "seed": 636,
+ "palettes": [
+  "lime",
+  "navy",
+  "blush",
+  "ocean"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "POV:",
+    "Task 2 Technology",
+    "toàn từ “cơ bản”"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "😵",
+   "sub": "Nâng cấp ngay 8 cụm",
+   "start": 0.0,
+   "pal": "lime",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "pov",
+   "pov": "Bạn viết Task 2 về Education & Technology và thấy…",
+   "emoji": "😵",
+   "items": [
+    "learn online",
+    "get more knowledge",
+    "a lot of information",
+    "use technology a lot",
+    "bad effects",
+    "computer skills"
+   ],
+   "punch": "Giám khảo: 🥱",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "navy",
+   "emojiAt": 1.5,
+   "itemAt": [
+    2.5,
+    3.25,
+    4.0,
+    4.75,
+    5.5,
+    6.25
+   ],
+   "punchAt": 8.0,
+   "beats": 11.5,
+   "flash": [
+    0
+   ]
+  },
+  {
+   "type": "swap",
+   "title": "Nâng cấp ngay 👇",
+   "rows": [
+    {
+     "bad": "learn online",
+     "good": "study remotely",
+     "vi": "học từ xa"
+    },
+    {
+     "bad": "get more knowledge",
+     "good": "broaden their knowledge",
+     "vi": "mở rộng kiến thức"
+    },
+    {
+     "bad": "a lot of information",
+     "good": "a vast amount of information",
+     "vi": "lượng thông tin khổng lồ"
+    },
+    {
+     "bad": "go to university",
+     "good": "pursue higher education",
+     "vi": "học lên đại học"
+    }
+   ],
+   "ex": "The internet gives students access to a vast amount of information.",
+   "exHl": [
+    "a vast amount of information"
+   ],
+   "n": "2/3",
+   "start": 17.0,
+   "pal": "blush",
+   "rowAt": [
+    1.0,
+    4.5,
+    8.0,
+    11.5
+   ],
+   "goodAt": [
+    2.0,
+    5.5,
+    9.0,
+    12.5
+   ],
+   "exAt": 15.5,
+   "beats": 20.0,
+   "flash": [
+    2.0,
+    5.5,
+    9.0,
+    12.5
+   ]
+  },
+  {
+   "type": "swap",
+   "title": "Thêm 4 cụm nữa 🔥",
+   "rows": [
+    {
+     "bad": "use technology a lot",
+     "good": "rely heavily on technology",
+     "vi": "phụ thuộc nhiều vào công nghệ"
+    },
+    {
+     "bad": "bad effects",
+     "good": "adverse effects",
+     "vi": "tác động tiêu cực"
+    },
+    {
+     "bad": "computer skills",
+     "good": "digital skills",
+     "vi": "kỹ năng số"
+    },
+    {
+     "bad": "make students lazy",
+     "good": "make students overly dependent on devices",
+     "vi": "khiến HS quá phụ thuộc thiết bị"
+    }
+   ],
+   "n": "3/3",
+   "start": 37.0,
+   "pal": "ocean",
+   "rowAt": [
+    1.0,
+    4.5,
+    8.0,
+    11.5
+   ],
+   "goodAt": [
+    2.0,
+    5.5,
+    9.0,
+    12.5
+   ],
+   "beats": 17.0,
+   "flash": [
+    2.0,
+    5.5,
+    9.0,
+    12.5
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại cho Writing Task 2",
+    "👇 Comment 1 câu dùng cụm mới nhé!"
+   ],
+   "start": 54.0,
+   "pal": "lime",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "POV: viết Task 2 chủ đề Education & Technology mà toàn từ “cơ bản” 😵 8 cụm nâng cấp giúp bài viết chính xác và học thuật hơn.\nLưu lại và comment 1 câu dùng cụm mới để thầy sửa nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nlearn online → study remotely • get more knowledge → broaden their knowledge • a lot of information → a vast amount of information • go to university → pursue higher education\nuse technology a lot → rely heavily on technology • bad effects → adverse effects • computer skills → digital skills • make students lazy → make students overly dependent on devices\n🔥 Viết 1 câu Task 2 với “rely heavily on technology”!",
+ "tags": "#IELTSWriting #HocIELTS",
+ "totalBeats": 60.0,
+ "audio": "v2/v2-2027-05-10-pov-task2-technology.mp3"
+}
