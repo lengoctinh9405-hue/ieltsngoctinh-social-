@@ -1,0 +1,211 @@
+{
+ "id": "v2-2027-07-15-tin-nhan-ket-qua-ke-hoach-he",
+ "date": "2027-07-15",
+ "slug": "tin-nhan-ket-qua-ke-hoach-he",
+ "series": "convo",
+ "level": "Mind Boost",
+ "title": "Học qua tin nhắn: nhận kết quả thi & lên kế hoạch học hè",
+ "bpm": 116,
+ "style": "citypop",
+ "key": "B",
+ "seed": 729,
+ "palettes": [
+  "grape",
+  "cream",
+  "lime",
+  "sky"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Nhận kết quả thi",
+    "lên kế hoạch hè",
+    "nói bằng tiếng Anh!"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "📬",
+   "sub": "2 đoạn chat – cụm từ dùng ngay",
+   "start": 0.0,
+   "pal": "grape",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "convo",
+   "name": "Mẹ",
+   "avatar": "👩",
+   "msgs": [
+    {
+     "side": "l",
+     "text": "So, did you get your exam results?"
+    },
+    {
+     "side": "r",
+     "text": "Yes! I did better than I expected.",
+     "hl": [
+      "did better than I expected"
+     ]
+    },
+    {
+     "side": "l",
+     "text": "Well done! What's your plan for the summer?"
+    },
+    {
+     "side": "r",
+     "text": "I'm going to brush up on my English before uni starts.",
+     "hl": [
+      "brush up on"
+     ]
+    }
+   ],
+   "notes": [
+    "do better than expected = làm tốt hơn mong đợi",
+    "brush up on = ôn lại, trau dồi lại"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "cream",
+   "msgAt": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "notesAt": [
+    8.25,
+    10.0
+   ],
+   "beats": 14.25,
+   "flash": [
+    8.25
+   ]
+  },
+  {
+   "type": "convo",
+   "name": "Bạn cùng lớp",
+   "avatar": "🧑",
+   "msgs": [
+    {
+     "side": "l",
+     "text": "Want to join my IELTS study group this summer?"
+    },
+    {
+     "side": "r",
+     "text": "Sounds great! How often do you meet?"
+    },
+    {
+     "side": "l",
+     "text": "Three times a week. We take turns leading the sessions.",
+     "hl": [
+      "take turns"
+     ]
+    },
+    {
+     "side": "r",
+     "text": "Perfect. It'll help me stay on track.",
+     "hl": [
+      "stay on track"
+     ]
+    }
+   ],
+   "notes": [
+    "take turns + V-ing = thay phiên nhau",
+    "stay on track = giữ đúng tiến độ"
+   ],
+   "n": "2/3",
+   "start": 19.75,
+   "pal": "lime",
+   "msgAt": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "notesAt": [
+    8.25,
+    10.0
+   ],
+   "beats": 14.25,
+   "flash": [
+    8.25
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "I need to brush up ___ my grammar this summer.",
+   "options": [
+    "on",
+    "in"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "brush up on + N = ôn lại, trau dồi lại",
+   "n": "3/3",
+   "start": 34.0,
+   "pal": "sky",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 11.5,
+   "explainAt": 13.0,
+   "beats": 16.5,
+   "flash": [
+    11.5
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "I did better than I expected.",
+    "brush up on my English",
+    "We take turns leading…",
+    "stay on track"
+   ],
+   "hl": [
+    "better than I expected",
+    "brush up on",
+    "take turns",
+    "stay on track"
+   ],
+   "title": "Lưu lại 4 cụm 📬",
+   "start": 50.5,
+   "pal": "sky",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Hè này bạn định học gì?",
+    "👇 Comment bằng câu “I'm going to brush up on…”"
+   ],
+   "start": 59.5,
+   "pal": "grape",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Nhận kết quả thi và lên kế hoạch học hè – nói bằng tiếng Anh thế nào? 📬 2 đoạn chat với mẹ và bạn cùng lớp, toàn cụm từ dùng được ngay.\nHè này bạn định học gì? Comment bằng câu “I'm going to brush up on…” nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\ndo better than expected = làm tốt hơn mong đợi • brush up on = ôn lại, trau dồi lại\ntake turns + V-ing = thay phiên nhau • stay on track = giữ đúng tiến độ\n• I need to brush up on my grammar this summer.\n🔥 Trả lời “What are your plans for the summer?” bằng 2 câu!",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 65.5,
+ "audio": "v2/v2-2027-07-15-tin-nhan-ket-qua-ke-hoach-he.mp3"
+}

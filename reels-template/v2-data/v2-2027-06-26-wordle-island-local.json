@@ -1,0 +1,136 @@
+{
+ "id": "v2-2027-06-26-wordle-island-local",
+ "date": "2027-06-26",
+ "slug": "wordle-island-local",
+ "series": "wordle",
+ "level": "Mind Boost",
+ "title": "Đoán từ kiểu Wordle: island & local – chủ đề du lịch",
+ "bpm": 122,
+ "style": "chip",
+ "key": "A",
+ "seed": 830,
+ "palettes": [
+  "lime",
+  "ocean",
+  "peach",
+  "neon"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Wordle IELTS",
+    "bản du lịch hè",
+    "đoán từ qua ô màu!"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🟩",
+   "sub": "1 từ 6 chữ + 1 từ 5 chữ",
+   "start": 0.0,
+   "pal": "lime",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "wordle",
+   "answer": "ISLAND",
+   "guesses": [
+    "PLANET",
+    "INLAND"
+   ],
+   "hint": "hòn đảo (danh từ)",
+   "vi": "hòn đảo",
+   "ex": "We spent three days on a remote island.",
+   "exHl": "remote island",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "ocean",
+   "rowAt": [
+    0.75,
+    3.0
+   ],
+   "hintAt": 5.25,
+   "thinkAt": 6.0,
+   "revealAt": 16.0,
+   "beats": 24.5,
+   "flash": [
+    16.0
+   ],
+   "viAt": 18.5,
+   "exAt": 20.25
+  },
+  {
+   "type": "wordle",
+   "answer": "LOCAL",
+   "guesses": [
+    "LOYAL",
+    "VOCAL"
+   ],
+   "hint": "thuộc địa phương (tính từ)",
+   "vi": "địa phương",
+   "ex": "Always try the local cuisine when you travel.",
+   "exHl": "local cuisine",
+   "n": "2/2",
+   "start": 30.0,
+   "pal": "peach",
+   "rowAt": [
+    0.75,
+    2.75
+   ],
+   "hintAt": 4.75,
+   "thinkAt": 5.5,
+   "revealAt": 15.5,
+   "beats": 23.75,
+   "flash": [
+    15.5
+   ],
+   "viAt": 17.75,
+   "exAt": 19.5
+  },
+  {
+   "type": "recap",
+   "items": [
+    "a remote / tropical island",
+    "the local cuisine • the locals"
+   ],
+   "hl": [
+    "remote / tropical island",
+    "local cuisine"
+   ],
+   "title": "Lưu lại 2 từ",
+   "start": 53.75,
+   "pal": "neon",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đoán ra ở lượt mấy?",
+    "👇 Comment đáp án nhé!"
+   ],
+   "start": 60.75,
+   "pal": "lime",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Wordle IELTS – bản du lịch hè 🟩 Đoán 2 từ qua các ô màu, kèm collocation dùng ngay khi kể về chuyến đi.\nBạn đoán ra ở lượt mấy? Comment nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n🟩 ISLAND – hòn đảo\n🟩 LOCAL – địa phương\n🔥 Viết 1 câu với “the local cuisine”!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 66.75,
+ "audio": "v2/v2-2027-06-26-wordle-island-local.mp3"
+}

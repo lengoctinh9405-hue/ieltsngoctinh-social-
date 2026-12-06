@@ -1,0 +1,136 @@
+{
+ "id": "v2-2027-07-19-wordle-leafy-luxury",
+ "date": "2027-07-19",
+ "slug": "wordle-leafy-luxury",
+ "series": "wordle",
+ "level": "Mind Boost",
+ "title": "Đoán từ kiểu Wordle: leafy & luxury – nhà ở và du lịch",
+ "bpm": 126,
+ "style": "jersey",
+ "key": "A",
+ "seed": 416,
+ "palettes": [
+  "lime",
+  "navy",
+  "peach",
+  "sky"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Wordle IELTS",
+    "nhà ở & du lịch",
+    "khó hơn chút!"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🟩",
+   "sub": "1 từ 5 chữ + 1 từ 6 chữ",
+   "start": 0.0,
+   "pal": "lime",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "wordle",
+   "answer": "LEAFY",
+   "guesses": [
+    "LEAKY",
+    "HEAVY"
+   ],
+   "hint": "nhiều cây xanh (tính từ)",
+   "vi": "rợp bóng cây",
+   "ex": "They moved to a quiet, leafy suburb.",
+   "exHl": "leafy suburb",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "navy",
+   "rowAt": [
+    0.75,
+    2.75
+   ],
+   "hintAt": 4.75,
+   "thinkAt": 5.5,
+   "revealAt": 16.0,
+   "beats": 24.25,
+   "flash": [
+    16.0
+   ],
+   "viAt": 18.25,
+   "exAt": 20.0
+  },
+  {
+   "type": "wordle",
+   "answer": "LUXURY",
+   "guesses": [
+    "LATELY",
+    "LUNACY"
+   ],
+   "hint": "sự xa xỉ, sang trọng",
+   "vi": "xa xỉ, sang trọng",
+   "ex": "Staying in a luxury resort is beyond most students' budgets.",
+   "exHl": "luxury resort",
+   "n": "2/2",
+   "start": 29.75,
+   "pal": "peach",
+   "rowAt": [
+    0.75,
+    3.0
+   ],
+   "hintAt": 5.25,
+   "thinkAt": 6.0,
+   "revealAt": 16.5,
+   "beats": 25.0,
+   "flash": [
+    16.5
+   ],
+   "viAt": 19.0,
+   "exAt": 20.75
+  },
+  {
+   "type": "recap",
+   "items": [
+    "a leafy suburb = khu ngoại ô nhiều cây xanh",
+    "a luxury resort / hotel"
+   ],
+   "hl": [
+    "leafy suburb",
+    "luxury resort"
+   ],
+   "title": "Lưu lại 2 từ",
+   "start": 54.75,
+   "pal": "sky",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đoán ra ở lượt mấy?",
+    "👇 Comment đáp án nhé!"
+   ],
+   "start": 61.75,
+   "pal": "lime",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Wordle IELTS 🟩 2 từ “đắt” khi nói về nhà ở và du lịch: leafy suburb và luxury resort.\nBạn đoán ra ở lượt mấy? Comment nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n🟩 LEAFY – rợp bóng cây\n🟩 LUXURY – xa xỉ, sang trọng\n🔥 Mô tả khu bạn sống bằng 1 câu có “leafy”!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 67.75,
+ "audio": "v2/v2-2027-07-19-wordle-leafy-luxury.mp3"
+}

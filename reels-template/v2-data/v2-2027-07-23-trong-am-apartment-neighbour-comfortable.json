@@ -1,0 +1,180 @@
+{
+ "id": "v2-2027-07-23-trong-am-apartment-neighbour-comfortable",
+ "date": "2027-07-23",
+ "slug": "trong-am-apartment-neighbour-comfortable",
+ "series": "stress",
+ "level": "Mind Solid",
+ "title": "Trọng âm: apartment, neighbour, comfortable – chủ đề nhà ở",
+ "bpm": 122,
+ "style": "dance",
+ "key": "F",
+ "seed": 833,
+ "palettes": [
+  "peach",
+  "graph",
+  "retro",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Nói về nhà ở",
+    "3 từ hay",
+    "nhấn sai trọng âm"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "🏠",
+   "sub": "Speaking Part 1 – Home",
+   "start": 0.0,
+   "pal": "peach",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "stress",
+   "think": 4,
+   "word": "apartment",
+   "vi": "căn hộ",
+   "syll": [
+    "a",
+    "part",
+    "ment"
+   ],
+   "stress": 1,
+   "tip": "a-PART-ment: nhấn âm giữa",
+   "tipHl": [
+    "a-PART-ment"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "graph",
+   "syllAt": [
+    0.75,
+    1.25,
+    1.75
+   ],
+   "thinkAt": 2.5,
+   "revealAt": 11.5,
+   "beats": 18.5,
+   "flash": [
+    11.5
+   ],
+   "readAt": 12.5,
+   "tipAt": 14.5
+  },
+  {
+   "type": "stress",
+   "think": 4,
+   "word": "neighbour",
+   "vi": "hàng xóm",
+   "syll": [
+    "neigh",
+    "bour"
+   ],
+   "stress": 0,
+   "tip": "NEIGH-bour: nhấn âm đầu, “gh” câm",
+   "tipHl": [
+    "NEIGH-bour"
+   ],
+   "n": "2/3",
+   "start": 24.0,
+   "pal": "retro",
+   "syllAt": [
+    0.75,
+    1.25
+   ],
+   "thinkAt": 2.0,
+   "revealAt": 11.0,
+   "beats": 17.5,
+   "flash": [
+    11.0
+   ],
+   "readAt": 12.0,
+   "tipAt": 13.5
+  },
+  {
+   "type": "stress",
+   "think": 4,
+   "word": "comfortable",
+   "vi": "thoải mái, tiện nghi",
+   "syll": [
+    "com",
+    "for",
+    "ta",
+    "ble"
+   ],
+   "stress": 0,
+   "tip": "COM-for-ta-ble (nói nhanh: COMF-ta-ble)",
+   "tipHl": [
+    "COM-for-ta-ble",
+    "COMF-ta-ble"
+   ],
+   "n": "3/3",
+   "start": 41.5,
+   "pal": "mint",
+   "syllAt": [
+    0.75,
+    1.25,
+    1.75,
+    2.25
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 12.0,
+   "beats": 19.5,
+   "flash": [
+    12.0
+   ],
+   "readAt": 13.0,
+   "tipAt": 15.5
+  },
+  {
+   "type": "recap",
+   "items": [
+    "a-PART-ment  (apartment)",
+    "NEIGH-bour  (neighbour)",
+    "COM-for-ta-ble  (comfortable)"
+   ],
+   "hl": [
+    "PART",
+    "NEIGH",
+    "COM"
+   ],
+   "title": "Nhớ trọng âm",
+   "start": 61.0,
+   "pal": "mint",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5
+   ],
+   "beats": 8.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đọc đúng mấy từ?",
+    "👇 Comment “PART – NEIGH – COM” nhé!"
+   ],
+   "start": 69.0,
+   "pal": "peach",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Nói về nhà ở mà nhấn sai trọng âm là nghe “lạ tai” ngay 🏠 apartment, neighbour, comfortable – bạn đọc đúng chưa?\nComment “PART – NEIGH – COM” nếu bạn đọc đúng cả 3 nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• apartment: a-PART-ment\n• neighbour: NEIGH-bour\n• comfortable: COM-for-ta-ble\n🔥 Trọng âm của “furniture” và “environment” rơi vào âm tiết nào?",
+ "tags": "#IELTSSpeaking #PhatAm",
+ "totalBeats": 75.0,
+ "audio": "v2/v2-2027-07-23-trong-am-apartment-neighbour-comfortable.mp3"
+}

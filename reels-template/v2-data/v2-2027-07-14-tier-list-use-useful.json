@@ -1,0 +1,174 @@
+{
+ "id": "v2-2027-07-14-tier-list-use-useful",
+ "date": "2027-07-14",
+ "slug": "tier-list-use-useful",
+ "series": "tier",
+ "level": "Mind Boost",
+ "title": "Tier list: thay cho “use” và “useful”",
+ "bpm": 120,
+ "style": "kpop",
+ "key": "G",
+ "seed": 500,
+ "palettes": [
+  "graph",
+  "retro",
+  "peach",
+  "candy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Tier list",
+    "“use” & “useful”",
+    "lên hạng S thế nào?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🏆",
+   "sub": "Writing Task 2",
+   "start": 0.0,
+   "pal": "graph",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "tier",
+   "title": "Thay cho “use”",
+   "items": [
+    {
+     "t": "use",
+     "tier": "C"
+    },
+    {
+     "t": "make use of",
+     "tier": "B"
+    },
+    {
+     "t": "employ",
+     "tier": "B"
+    },
+    {
+     "t": "utilise",
+     "tier": "A",
+     "vi": "tận dụng, sử dụng"
+    },
+    {
+     "t": "harness",
+     "tier": "A",
+     "vi": "khai thác (năng lượng, tiềm năng)"
+    },
+    {
+     "t": "capitalise on",
+     "tier": "S",
+     "vi": "tận dụng (lợi thế, cơ hội)"
+    }
+   ],
+   "note": "harness solar power • capitalise on an opportunity",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "retro",
+   "itemAt": [
+    1.5,
+    3.25,
+    5.0,
+    6.75,
+    8.5,
+    10.25
+   ],
+   "noteAt": 12.5,
+   "beats": 17.0
+  },
+  {
+   "type": "tier",
+   "title": "Thay cho “useful”",
+   "items": [
+    {
+     "t": "useful",
+     "tier": "C"
+    },
+    {
+     "t": "practical",
+     "tier": "B"
+    },
+    {
+     "t": "valuable",
+     "tier": "B"
+    },
+    {
+     "t": "worthwhile",
+     "tier": "A",
+     "vi": "đáng bỏ công, đáng giá"
+    },
+    {
+     "t": "indispensable",
+     "tier": "S",
+     "vi": "không thể thiếu"
+    }
+   ],
+   "note": "a worthwhile experience = một trải nghiệm đáng giá",
+   "n": "2/3",
+   "start": 22.5,
+   "pal": "peach",
+   "itemAt": [
+    1.5,
+    3.25,
+    5.0,
+    6.75,
+    8.5
+   ],
+   "noteAt": 10.75,
+   "beats": 15.25
+  },
+  {
+   "type": "choice",
+   "q": "Coastal towns should ___ their natural beauty to attract tourists.",
+   "options": [
+    "capitalise on",
+    "capitalise"
+   ],
+   "answer": 0,
+   "think": 4.5,
+   "explain": "capitalise ON something = tận dụng điều gì",
+   "n": "3/3",
+   "start": 37.75,
+   "pal": "candy",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 13.0,
+   "explainAt": 14.5,
+   "beats": 18.0,
+   "flash": [
+    13.0
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại tier list này",
+    "👇 Comment 1 câu với “worthwhile”"
+   ],
+   "start": 55.75,
+   "pal": "graph",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Tier list cách thay “use” và “useful” 🏆 Từ “use” hạng C lên “capitalise on” hạng S – dùng đúng là bài Task 2 “sang” hẳn!\nComment 1 câu với “worthwhile” nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nS: capitalise on | A: utilise, harness | B: make use of, employ | C: use\nS: indispensable | A: worthwhile | B: practical, valuable | C: useful\n• Coastal towns should capitalise on their natural beauty to attract tourists.\n🔥 Viết 1 câu Task 2 với “harness”!",
+ "tags": "#IELTSWriting #HocIELTS",
+ "totalBeats": 61.75,
+ "audio": "v2/v2-2027-07-14-tier-list-use-useful.mp3"
+}

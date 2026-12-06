@@ -1,0 +1,151 @@
+{
+ "id": "v2-2027-07-09-xep-hang-band-du-lich-nha-o",
+ "date": "2027-07-09",
+ "slug": "xep-hang-band-du-lich-nha-o",
+ "series": "rank",
+ "level": "Mind Boost",
+ "title": "Xếp hạng Band: Speaking chủ đề Travel & câu Task 2 về Housing",
+ "bpm": 112,
+ "style": "pop",
+ "key": "F",
+ "seed": 350,
+ "palettes": [
+  "peach",
+  "graph",
+  "mint",
+  "navy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Xếp hạng Band",
+    "du lịch & nhà ở",
+    "câu nào điểm cao nhất?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🏅",
+   "sub": "Đoán trước rồi xem đáp án",
+   "start": 0.0,
+   "pal": "peach",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "rank",
+   "question": "“Do you prefer travelling alone or with others?”",
+   "items": [
+    {
+     "t": "I like with friends.",
+     "band": "4.5",
+     "why": "sai ngữ pháp, thiếu ý"
+    },
+    {
+     "t": "I prefer travelling with friends because it is more fun.",
+     "band": "6",
+     "why": "đúng, có lý do"
+    },
+    {
+     "t": "With friends, for sure – sharing the experience makes every trip far more enjoyable.",
+     "band": "7",
+     "why": "tự nhiên, từ vựng chính xác",
+     "hl": [
+      "for sure",
+      "sharing the experience"
+     ]
+    }
+   ],
+   "order": [
+    2,
+    0,
+    1
+   ],
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "graph",
+   "itemAt": [
+    1.25,
+    2.0,
+    2.75
+   ],
+   "thinkAt": 3.75,
+   "revealAt": 14.25,
+   "beats": 22.75,
+   "flash": [
+    14.25
+   ],
+   "whyAt": 15.75
+  },
+  {
+   "type": "rank",
+   "question": "Câu Task 2 về giá nhà – xếp từ thấp → cao",
+   "items": [
+    {
+     "t": "Houses in city is very expensive.",
+     "band": "4.5",
+     "why": "sai ngữ pháp, chung chung"
+    },
+    {
+     "t": "Housing in big cities is becoming more and more expensive.",
+     "band": "6",
+     "why": "đúng, rõ ý"
+    },
+    {
+     "t": "Soaring property prices have put home ownership out of reach for many young city dwellers.",
+     "band": "7.5",
+     "why": "collocation chính xác",
+     "hl": [
+      "Soaring property prices",
+      "out of reach"
+     ]
+    }
+   ],
+   "order": [
+    1,
+    2,
+    0
+   ],
+   "n": "2/2",
+   "start": 28.25,
+   "pal": "mint",
+   "itemAt": [
+    1.25,
+    2.0,
+    2.75
+   ],
+   "thinkAt": 3.75,
+   "revealAt": 14.25,
+   "beats": 22.75,
+   "flash": [
+    14.25
+   ],
+   "whyAt": 15.75
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn xếp đúng không?",
+    "👇 Comment thứ tự của bạn!"
+   ],
+   "start": 51.0,
+   "pal": "peach",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Xếp hạng Band – chủ đề du lịch và nhà ở 🏅 1 câu trả lời Speaking Part 1 và 1 câu Writing Task 2 về giá nhà: câu nào điểm cao nhất?\nComment thứ tự bạn đoán trước nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nBand 4.5: I like with friends. → Band 6: I prefer travelling with friends because it is more fun. → Band 7: With friends, for sure – sharing the experience makes every trip far more enjoyable.\nBand 4.5: Houses in city is very expensive. → Band 6: Housing in big cities is becoming more and more expensive. → Band 7.5: Soaring property prices have put home ownership out of reach for many young city dwellers.\n🔥 Nâng cấp câu “Rent is very high in my city.” lên Band 7!",
+ "tags": "#IELTSSpeaking #IELTSWriting",
+ "totalBeats": 57.0,
+ "audio": "v2/v2-2027-07-09-xep-hang-band-du-lich-nha-o.mp3"
+}

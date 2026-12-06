@@ -1,0 +1,166 @@
+{
+ "id": "v2-2027-07-04-ai-noi-dung-du-lich",
+ "date": "2027-07-04",
+ "slug": "ai-noi-dung-du-lich",
+ "series": "versus",
+ "level": "Mind Boost",
+ "title": "Ai nói chuẩn hơn? had a great time, five-star, How much does it cost",
+ "bpm": 120,
+ "style": "latin",
+ "key": "A",
+ "seed": 754,
+ "palettes": [
+  "lime",
+  "sky",
+  "blush",
+  "forest"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Ai nói",
+    "chuẩn hơn?",
+    "bản du lịch hè"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "⚔️",
+   "sub": "3 câu chỉ khác 1 chữ",
+   "start": 0.0,
+   "pal": "lime",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "versus",
+   "q": "Kể về chuyến đi Huế",
+   "a": {
+    "name": "Khoa",
+    "emoji": "👦",
+    "text": "We had a great time in Hue."
+   },
+   "b": {
+    "name": "Ly",
+    "emoji": "👧",
+    "text": "We had a great fun in Hue."
+   },
+   "answer": "a",
+   "explain": "fun không đếm được → had great fun / had a great time",
+   "ex": "We had great fun at the water park.",
+   "exHl": [
+    "had great fun"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "sky",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 13.5,
+   "beats": 19.5,
+   "flash": [
+    13.5
+   ],
+   "explainAt": 15.0,
+   "exAt": 17.0
+  },
+  {
+   "type": "versus",
+   "q": "Khoe khách sạn",
+   "a": {
+    "name": "Tâm",
+    "emoji": "🧑",
+    "text": "We stayed in a five-stars hotel."
+   },
+   "b": {
+    "name": "Uyên",
+    "emoji": "👩",
+    "text": "We stayed in a five-star hotel."
+   },
+   "answer": "b",
+   "explain": "Số + danh từ làm tính từ ghép → danh từ giữ số ít: five-star",
+   "ex": "It was a two-hour flight.",
+   "exHl": [
+    "two-hour flight"
+   ],
+   "n": "2/3",
+   "start": 25.0,
+   "pal": "blush",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 13.5,
+   "beats": 19.5,
+   "flash": [
+    13.5
+   ],
+   "explainAt": 15.0,
+   "exAt": 17.0
+  },
+  {
+   "type": "versus",
+   "q": "Hỏi giá tour",
+   "a": {
+    "name": "Hưng",
+    "emoji": "👦",
+    "text": "How much does the tour cost?"
+   },
+   "b": {
+    "name": "Diệp",
+    "emoji": "👧",
+    "text": "How much is the tour cost?"
+   },
+   "answer": "a",
+   "explain": "How much does it cost? hoặc How much is it? – không trộn 2 cách",
+   "ex": "How much is a return ticket?",
+   "exHl": [
+    "How much is"
+   ],
+   "n": "3/3",
+   "start": 44.5,
+   "pal": "forest",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 13.5,
+   "beats": 19.5,
+   "flash": [
+    13.5
+   ],
+   "explainAt": 15.0,
+   "exAt": 17.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn chọn đúng mấy câu?",
+    "👇 Comment đáp án A/B nhé!"
+   ],
+   "start": 64.0,
+   "pal": "lime",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Ai nói chuẩn hơn? – bản du lịch hè ⚔️ 3 câu chỉ khác nhau 1 chữ mà nhiều bạn vẫn chọn sai.\nComment đáp án của bạn nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• Đúng: Khoa – “We had a great time in Hue.” (fun không đếm được → had great fun / had a great time)\n• Đúng: Uyên – “We stayed in a five-star hotel.” (Số + danh từ làm tính từ ghép → danh từ giữ số ít: five-star)\n• Đúng: Hưng – “How much does the tour cost?” (How much does it cost? hoặc How much is it? – không trộn 2 cách)\n🔥 Hỏi giá 1 vé khứ hồi đi Đà Lạt bằng tiếng Anh!",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 70.0,
+ "audio": "v2/v2-2027-07-04-ai-noi-dung-du-lich.mp3"
+}

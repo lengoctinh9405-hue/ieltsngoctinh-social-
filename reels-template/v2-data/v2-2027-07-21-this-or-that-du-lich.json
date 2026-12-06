@@ -1,0 +1,151 @@
+{
+ "id": "v2-2027-07-21-this-or-that-du-lich",
+ "date": "2027-07-21",
+ "slug": "this-or-that-du-lich",
+ "series": "thisorthat",
+ "level": "Mind Boost",
+ "title": "This or That: trip/travel, take/bring, left/forgot – từ du lịch hay nhầm",
+ "bpm": 124,
+ "style": "latin",
+ "key": "D",
+ "seed": 155,
+ "palettes": [
+  "sunset",
+  "mint",
+  "blush",
+  "sky"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "THIS",
+    "or THAT?",
+    "bản du lịch hè"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "⚡",
+   "sub": "3 cặp từ người Việt hay nhầm",
+   "start": 0.0,
+   "pal": "sunset",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "choice",
+   "q": "How was your ___ to Da Lat?",
+   "options": [
+    "travel",
+    "trip"
+   ],
+   "answer": 1,
+   "think": 4,
+   "explain": "trip = 1 chuyến đi (đếm được) • travel = việc đi lại nói chung",
+   "ex": "Air travel is getting cheaper.",
+   "exHl": [
+    "Air travel"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "mint",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 12.5,
+   "explainAt": 14.0,
+   "exAt": 16.0,
+   "beats": 19.5,
+   "flash": [
+    12.5
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Could you ___ me to the airport tomorrow?",
+   "options": [
+    "bring",
+    "take"
+   ],
+   "answer": 1,
+   "think": 4,
+   "explain": "take = đưa đi (rời chỗ người nói) • bring = mang đến (chỗ người nói)",
+   "ex": "Bring me some snacks when you come back!",
+   "exHl": [
+    "Bring me"
+   ],
+   "n": "2/3",
+   "start": 25.0,
+   "pal": "blush",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 12.5,
+   "explainAt": 14.0,
+   "exAt": 16.0,
+   "beats": 19.5,
+   "flash": [
+    12.5
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Oh no, I ___ my passport at home!",
+   "options": [
+    "forgot",
+    "left"
+   ],
+   "answer": 1,
+   "think": 4.5,
+   "explain": "leave + vật + nơi chốn = để quên ở đâu • forget không kèm nơi chốn",
+   "ex": "Don't forget your passport!",
+   "exHl": [
+    "forget"
+   ],
+   "n": "3/3",
+   "start": 44.5,
+   "pal": "sky",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 13.5,
+   "explainAt": 15.0,
+   "exAt": 17.0,
+   "beats": 20.5,
+   "flash": [
+    13.5
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn chọn đúng mấy câu?",
+    "👇 Comment số câu nhé!"
+   ],
+   "start": 65.0,
+   "pal": "sunset",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "THIS or THAT? ⚡ 3 cặp từ du lịch người Việt hay nhầm nhất: trip/travel, take/bring, left/forgot – bạn có 4 giây cho mỗi câu!\nComment số câu bạn chọn đúng nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• How was your trip to Da Lat?\n• Could you take me to the airport tomorrow?\n• Oh no, I left my passport at home!\n🔥 Đặt 1 câu với “leave … at home”!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 71.0,
+ "audio": "v2/v2-2027-07-21-this-or-that-du-lich.mp3"
+}

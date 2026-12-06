@@ -1,0 +1,174 @@
+{
+ "id": "v2-2027-07-05-noi-cum-tu-nha-o-gia-dinh",
+ "date": "2027-07-05",
+ "slug": "noi-cum-tu-nha-o-gia-dinh",
+ "series": "match",
+ "level": "Mind Boost",
+ "title": "Nối cụm từ: collocation nhà ở & gia đình",
+ "bpm": 112,
+ "style": "amapiano",
+ "key": "B",
+ "seed": 562,
+ "palettes": [
+  "ocean",
+  "lemon",
+  "candy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Nối cụm từ",
+    "trong 4 giây",
+    "chủ đề nhà ở & gia đình"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🏠",
+   "sub": "Speaking + Writing",
+   "start": 0.0,
+   "pal": "ocean",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "match",
+   "title": "Nhà ở (Housing)",
+   "pairs": [
+    [
+     "affordable housing",
+     "nhà ở giá phải chăng"
+    ],
+    [
+     "move house",
+     "chuyển nhà"
+    ],
+    [
+     "cramped",
+     "chật chội"
+    ],
+    [
+     "spacious",
+     "rộng rãi"
+    ]
+   ],
+   "order": [
+    2,
+    0,
+    3,
+    1
+   ],
+   "note": "Many young people struggle to find affordable housing.",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "lemon",
+   "leftAt": [
+    0.75,
+    1.15,
+    1.55,
+    1.9500000000000002
+   ],
+   "rightAt": [
+    2.55,
+    2.95,
+    3.35,
+    3.7500000000000004
+   ],
+   "thinkAt": 4.5,
+   "revealAt": 14.0,
+   "beats": 23.0,
+   "flash": [
+    14.0
+   ],
+   "lineAt": [
+    14.0,
+    14.75,
+    15.5,
+    16.25
+   ],
+   "noteAt": 17.75
+  },
+  {
+   "type": "match",
+   "title": "Gia đình (Family)",
+   "pairs": [
+    [
+     "close-knit family",
+     "gia đình gắn bó"
+    ],
+    [
+     "bring up",
+     "nuôi dạy"
+    ],
+    [
+     "get on well with",
+     "hoà thuận với"
+    ],
+    [
+     "sibling rivalry",
+     "anh chị em ganh đua"
+    ]
+   ],
+   "order": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "note": "I get on well with my younger brother.",
+   "n": "2/2",
+   "start": 28.5,
+   "pal": "candy",
+   "leftAt": [
+    0.75,
+    1.15,
+    1.55,
+    1.9500000000000002
+   ],
+   "rightAt": [
+    2.55,
+    2.95,
+    3.35,
+    3.7500000000000004
+   ],
+   "thinkAt": 4.5,
+   "revealAt": 14.0,
+   "beats": 23.0,
+   "flash": [
+    14.0
+   ],
+   "lineAt": [
+    14.0,
+    14.75,
+    15.5,
+    16.25
+   ],
+   "noteAt": 17.75
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn nối đúng mấy cặp?",
+    "👇 Comment số cặp đúng!"
+   ],
+   "start": 51.5,
+   "pal": "ocean",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Nối cụm từ trong 4 giây 🏠 4 collocation về nhà ở và 4 cụm về gia đình – dùng được cả Speaking Part 1 lẫn Writing Task 2.\nComment số cặp bạn nối đúng nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\naffordable housing = nhà ở giá phải chăng • move house = chuyển nhà • cramped = chật chội • spacious = rộng rãi\nclose-knit family = gia đình gắn bó • bring up = nuôi dạy • get on well with = hoà thuận với • sibling rivalry = anh chị em ganh đua\n🔥 Giới thiệu gia đình bạn bằng 1 câu có “close-knit”!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 57.5,
+ "audio": "v2/v2-2027-07-05-noi-cum-tu-nha-o-gia-dinh.mp3"
+}

@@ -1,0 +1,193 @@
+{
+ "id": "v2-2027-07-29-vietlish-nha-o",
+ "date": "2027-07-29",
+ "slug": "vietlish-nha-o",
+ "series": "vietlish",
+ "level": "Mind Boost",
+ "title": "Người Việt nói vs bản xứ nói – mô tả nhà và khu mình ở",
+ "bpm": 120,
+ "style": "afro",
+ "key": "B",
+ "seed": 466,
+ "palettes": [
+  "mint",
+  "peach",
+  "sky",
+  "lemon"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Mô tả nhà mình",
+    "bằng tiếng Anh",
+    "4 câu hay nói sai"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "🏡",
+   "sub": "Speaking Part 1 – Home",
+   "start": 0.0,
+   "pal": "mint",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chat",
+   "bad": "I live in an apartment in floor 10.",
+   "good": "I live on the tenth floor of an apartment block.",
+   "hl": [
+    "on the tenth floor"
+   ],
+   "note": "on the + số thứ tự + floor",
+   "ex": "My classroom is on the third floor.",
+   "exHl": [
+    "on the third floor"
+   ],
+   "n": "1/4",
+   "start": 5.5,
+   "pal": "peach",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "My house is near my school, only 5 minutes.",
+   "good": "My house is just a five-minute walk from school.",
+   "hl": [
+    "a five-minute walk"
+   ],
+   "note": "a five-minute walk / drive from… = cách… 5 phút đi bộ / lái xe",
+   "ex": "The beach is a ten-minute drive from our hotel.",
+   "exHl": [
+    "a ten-minute drive"
+   ],
+   "n": "2/4",
+   "start": 17.5,
+   "pal": "sky",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "My neighbourhood is very noise.",
+   "good": "My neighbourhood can be quite noisy.",
+   "hl": [
+    "quite noisy"
+   ],
+   "note": "noise (danh từ) → noisy (tính từ)",
+   "ex": "It can get quite noisy at night.",
+   "exHl": [
+    "quite noisy"
+   ],
+   "n": "3/4",
+   "start": 29.5,
+   "pal": "lemon",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I want to live in a house have a garden.",
+   "good": "I'd love to live in a house with a garden.",
+   "hl": [
+    "with a garden"
+   ],
+   "note": "a house with + N = ngôi nhà có…",
+   "ex": "I'd love a flat with a balcony.",
+   "exHl": [
+    "with a balcony"
+   ],
+   "n": "4/4",
+   "start": 41.5,
+   "pal": "peach",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "I live on the tenth floor of an apartment block.",
+    "My house is just a five-minute walk from school.",
+    "My neighbourhood can be quite noisy.",
+    "I'd love to live in a house with a garden."
+   ],
+   "hl": [
+    "on the tenth floor",
+    "a five-minute walk",
+    "quite noisy",
+    "with a garden"
+   ],
+   "start": 53.5,
+   "pal": "lemon",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Nhà bạn cách trường bao xa?",
+    "👇 Trả lời bằng “It's a … walk/drive”"
+   ],
+   "start": 62.5,
+   "pal": "mint",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Mô tả nhà và khu mình ở bằng tiếng Anh 🏡 4 câu người Việt hay nói sai ở Speaking Part 1 chủ đề Home – sửa ngay cho tự nhiên.\nNhà bạn cách trường bao xa? Comment bằng câu “It's a … walk/drive from school” nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• I live in an apartment in floor 10. ❌ → I live on the tenth floor of an apartment block. ✅\n• My house is near my school, only 5 minutes. ❌ → My house is just a five-minute walk from school. ✅\n• My neighbourhood is very noise. ❌ → My neighbourhood can be quite noisy. ✅\n• I want to live in a house have a garden. ❌ → I'd love to live in a house with a garden. ✅\n🔥 Mô tả ngôi nhà mơ ước bằng 1 câu có “a house with…”!",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-07-29-vietlish-nha-o.mp3"
+}

@@ -1,0 +1,219 @@
+{
+ "id": "v2-2027-07-17-task1-line-resort-visitors",
+ "date": "2027-07-17",
+ "slug": "task1-line-resort-visitors",
+ "series": "task1chart",
+ "level": "Mind Master",
+ "title": "Task 1 Line graph Band 8 – du khách đến khu nghỉ dưỡng biển & núi",
+ "bpm": 118,
+ "style": "pop",
+ "key": "C",
+ "seed": 237,
+ "palettes": [
+  "navy",
+  "sky",
+  "cream"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Line graph",
+    "chủ đề du lịch",
+    "viết sao lên Band 8?"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "📈",
+   "sub": "Overview + 2 câu chi tiết",
+   "start": 0.0,
+   "pal": "navy",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chart",
+   "title": "Visitors to two types of resort (thousands)",
+   "x": [
+    "2010",
+    "2015",
+    "2020",
+    "2025"
+   ],
+   "yMax": 250,
+   "ticks": [
+    0,
+    50,
+    100,
+    150,
+    200,
+    250
+   ],
+   "unit": "k",
+   "series": [
+    {
+     "name": "Beach resorts",
+     "color": "#2BA8E0",
+     "values": [
+      120,
+      150,
+      210,
+      180
+     ]
+    },
+    {
+     "name": "Mountain resorts",
+     "color": "#FB8F2C",
+     "values": [
+      60,
+      70,
+      95,
+      160
+     ]
+    }
+   ],
+   "note": "Số liệu minh hoạ",
+   "start": 5.5,
+   "pal": "sky",
+   "beats": 8,
+   "axesAt": 0,
+   "drawFrom": 1,
+   "drawTo": 6
+  },
+  {
+   "type": "sentence",
+   "label": "OVERVIEW",
+   "focus": "all",
+   "text": "Overall, beach resorts remained the more popular choice throughout, but mountain resorts saw far stronger growth, almost closing the gap by 2025.",
+   "hl": [
+    "remained the more popular choice",
+    "almost closing the gap"
+   ],
+   "explain": [
+    "remain the more popular choice = vẫn được ưa chuộng hơn",
+    "close the gap = thu hẹp khoảng cách"
+   ],
+   "n": "1/3",
+   "start": 13.5,
+   "pal": "cream",
+   "focusAt": 0,
+   "textAt": 0.5,
+   "hlAt": 4.5,
+   "explainAt": [
+    6.0,
+    7.5
+   ],
+   "beats": 11.5,
+   "flash": [
+    4.5
+   ]
+  },
+  {
+   "type": "sentence",
+   "label": "CHI TIẾT 1",
+   "focus": 1,
+   "text": "Visitor numbers at mountain resorts more than doubled over the period, surging from 95,000 to 160,000 in the final five years.",
+   "hl": [
+    "more than doubled",
+    "surging from"
+   ],
+   "explain": [
+    "more than double = tăng hơn gấp đôi",
+    "surge = tăng vọt"
+   ],
+   "n": "2/3",
+   "start": 25.0,
+   "pal": "sky",
+   "focusAt": 0,
+   "textAt": 0.5,
+   "hlAt": 4.5,
+   "explainAt": [
+    6.0,
+    7.5
+   ],
+   "beats": 11.5,
+   "flash": [
+    4.5
+   ]
+  },
+  {
+   "type": "sentence",
+   "label": "CHI TIẾT 2",
+   "focus": 0,
+   "text": "By contrast, beach resorts peaked at 210,000 in 2020 before falling back to 180,000.",
+   "hl": [
+    "By contrast",
+    "falling back to"
+   ],
+   "explain": [
+    "fall back to = giảm trở lại mức…"
+   ],
+   "n": "3/3",
+   "start": 36.5,
+   "pal": "cream",
+   "focusAt": 0,
+   "textAt": 0.5,
+   "hlAt": 4.5,
+   "explainAt": [
+    6.0
+   ],
+   "beats": 10.0,
+   "flash": [
+    4.5
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "remain the more popular choice",
+    "almost close the gap",
+    "more than double",
+    "surge from … to …",
+    "fall back to"
+   ],
+   "hl": [
+    "more popular choice",
+    "close the gap",
+    "more than double",
+    "surge",
+    "fall back to"
+   ],
+   "title": "5 cụm ăn điểm",
+   "start": 46.5,
+   "pal": "cream",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5,
+    5.5
+   ],
+   "beats": 10.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại để viết Line graph",
+    "👇 Comment 1 câu về Beach resorts 2010–2015!"
+   ],
+   "start": 56.5,
+   "pal": "navy",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Line graph chủ đề du lịch viết sao lên Band 8? 📈 Biểu đồ tự vẽ + overview và 2 câu chi tiết với close the gap, more than double, fall back to.\nThử viết 1 câu về Beach resorts giai đoạn 2010–2015 trong phần bình luận nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• Overall, beach resorts remained the more popular choice throughout, but mountain resorts saw far stronger growth, almost closing the gap by 2025.\n• Visitor numbers at mountain resorts more than doubled over the period, surging from 95,000 to 160,000 in the final five years.\n• By contrast, beach resorts peaked at 210,000 in 2020 before falling back to 180,000.\n🔥 Viết 1 câu so sánh 2 loại khu nghỉ dưỡng năm 2010!",
+ "tags": "#IELTSWriting #WritingTask1",
+ "totalBeats": 62.5,
+ "audio": "v2/v2-2027-07-17-task1-line-resort-visitors.mp3"
+}

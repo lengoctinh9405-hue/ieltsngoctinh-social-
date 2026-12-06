@@ -1,0 +1,151 @@
+{
+ "id": "v2-2027-08-03-xep-hang-band-home-travel",
+ "date": "2027-08-03",
+ "slug": "xep-hang-band-home-travel",
+ "series": "rank",
+ "level": "Mind Boost",
+ "title": "Xếp hạng Band: mô tả nhà ở & lợi ích của du lịch",
+ "bpm": 112,
+ "style": "latin",
+ "key": "G",
+ "seed": 892,
+ "palettes": [
+  "navy",
+  "graph",
+  "mint",
+  "peach"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Xếp hạng Band",
+    "nhà ở & du lịch",
+    "đoán đúng không?"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "🏅",
+   "sub": "Speaking + Writing Task 2",
+   "start": 0.0,
+   "pal": "navy",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "rank",
+   "question": "“Can you describe your home?” – xếp thấp → cao",
+   "items": [
+    {
+     "t": "My home small but nice.",
+     "band": "4.5",
+     "why": "thiếu động từ, chung chung"
+    },
+    {
+     "t": "I live in a small apartment, but it is very nice.",
+     "band": "5.5",
+     "why": "đúng nhưng đơn giản"
+    },
+    {
+     "t": "It's a compact flat, but it's cosy and gets plenty of natural light.",
+     "band": "7",
+     "why": "từ vựng cụ thể, tự nhiên",
+     "hl": [
+      "compact flat",
+      "plenty of natural light"
+     ]
+    }
+   ],
+   "order": [
+    2,
+    0,
+    1
+   ],
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "graph",
+   "itemAt": [
+    1.25,
+    2.0,
+    2.75
+   ],
+   "thinkAt": 3.75,
+   "revealAt": 14.25,
+   "beats": 22.75,
+   "flash": [
+    14.25
+   ],
+   "whyAt": 15.75
+  },
+  {
+   "type": "rank",
+   "question": "Câu Task 2 về lợi ích của du lịch – xếp thấp → cao",
+   "items": [
+    {
+     "t": "Travel is good for young people.",
+     "band": "5",
+     "why": "quá chung chung"
+    },
+    {
+     "t": "Travelling helps young people learn about other cultures.",
+     "band": "6.5",
+     "why": "rõ ý"
+    },
+    {
+     "t": "Travelling exposes young people to unfamiliar cultures, fostering tolerance and independence.",
+     "band": "7.5",
+     "why": "collocation chính xác, gọn",
+     "hl": [
+      "exposes young people to",
+      "fostering tolerance"
+     ]
+    }
+   ],
+   "order": [
+    1,
+    2,
+    0
+   ],
+   "n": "2/2",
+   "start": 28.25,
+   "pal": "mint",
+   "itemAt": [
+    1.25,
+    2.0,
+    2.75
+   ],
+   "thinkAt": 3.75,
+   "revealAt": 14.25,
+   "beats": 22.75,
+   "flash": [
+    14.25
+   ],
+   "whyAt": 15.75
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn xếp đúng không?",
+    "👇 Comment thứ tự của bạn!"
+   ],
+   "start": 51.0,
+   "pal": "navy",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Xếp hạng Band – nhà ở và du lịch 🏅 1 câu mô tả nhà cho Speaking Part 1 và 1 câu nêu lợi ích du lịch cho Writing Task 2: câu nào điểm cao nhất?\nComment thứ tự bạn đoán nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nBand 4.5: My home small but nice. → Band 5.5: I live in a small apartment, but it is very nice. → Band 7: It's a compact flat, but it's cosy and gets plenty of natural light.\nBand 5: Travel is good for young people. → Band 6.5: Travelling helps young people learn about other cultures. → Band 7.5: Travelling exposes young people to unfamiliar cultures, fostering tolerance and independence.\n🔥 Nâng cấp câu “My house is big and beautiful.” lên Band 7!",
+ "tags": "#IELTSSpeaking #IELTSWriting",
+ "totalBeats": 57.0,
+ "audio": "v2/v2-2027-08-03-xep-hang-band-home-travel.mp3"
+}

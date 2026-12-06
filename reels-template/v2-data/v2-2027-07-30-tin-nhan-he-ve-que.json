@@ -1,0 +1,214 @@
+{
+ "id": "v2-2027-07-30-tin-nhan-he-ve-que",
+ "date": "2027-07-30",
+ "slug": "tin-nhan-he-ve-que",
+ "series": "convo",
+ "level": "Mind Boost",
+ "title": "Học qua tin nhắn: hè về quê & phụ giúp gia đình",
+ "bpm": 116,
+ "style": "citypop",
+ "key": "A",
+ "seed": 187,
+ "palettes": [
+  "candy",
+  "cream",
+  "lime",
+  "peach"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Hè về quê",
+    "kể bằng tiếng Anh",
+    "sao cho tự nhiên?"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "🌾",
+   "sub": "2 đoạn chat mẫu",
+   "start": 0.0,
+   "pal": "candy",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "convo",
+   "name": "Tom (bạn quốc tế)",
+   "avatar": "👱",
+   "msgs": [
+    {
+     "side": "l",
+     "text": "What are you up to this summer?",
+     "hl": [
+      "What are you up to"
+     ]
+    },
+    {
+     "side": "r",
+     "text": "I'm visiting my grandparents in the countryside."
+    },
+    {
+     "side": "l",
+     "text": "Nice! What's it like there?"
+    },
+    {
+     "side": "r",
+     "text": "Really peaceful – a world away from the hustle and bustle of Saigon.",
+     "hl": [
+      "the hustle and bustle"
+     ]
+    }
+   ],
+   "notes": [
+    "What are you up to? = Dạo này / sắp tới bạn làm gì?",
+    "the hustle and bustle = sự ồn ào, náo nhiệt"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "cream",
+   "msgAt": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "notesAt": [
+    8.25,
+    10.0
+   ],
+   "beats": 14.25,
+   "flash": [
+    8.25
+   ]
+  },
+  {
+   "type": "convo",
+   "name": "Chị gái",
+   "avatar": "👩",
+   "msgs": [
+    {
+     "side": "l",
+     "text": "Mum wants us to help out at the family shop this summer.",
+     "hl": [
+      "help out"
+     ]
+    },
+    {
+     "side": "r",
+     "text": "Fine by me – I could do with some pocket money!",
+     "hl": [
+      "I could do with"
+     ]
+    },
+    {
+     "side": "l",
+     "text": "And Dad says we're going on a road trip in August."
+    },
+    {
+     "side": "r",
+     "text": "Really? I can't wait!",
+     "hl": [
+      "I can't wait"
+     ]
+    }
+   ],
+   "notes": [
+    "help out = phụ giúp",
+    "I could do with… = mình đang cần…"
+   ],
+   "n": "2/3",
+   "start": 19.75,
+   "pal": "lime",
+   "msgAt": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "notesAt": [
+    8.25,
+    10.0
+   ],
+   "beats": 14.25,
+   "flash": [
+    8.25
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "I'm exhausted – I could really do with a ___.",
+   "options": [
+    "break",
+    "breaking"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "could do with + danh từ = đang rất cần…",
+   "n": "3/3",
+   "start": 34.0,
+   "pal": "peach",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 11.5,
+   "explainAt": 13.0,
+   "beats": 16.5,
+   "flash": [
+    11.5
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "What are you up to this summer?",
+    "the hustle and bustle of the city",
+    "help out at the family shop",
+    "I could do with a break."
+   ],
+   "hl": [
+    "What are you up to",
+    "hustle and bustle",
+    "help out",
+    "could do with"
+   ],
+   "title": "Lưu lại 4 cụm 🌾",
+   "start": 50.5,
+   "pal": "peach",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Hè này bạn có về quê không?",
+    "👇 Comment bằng tiếng Anh nhé!"
+   ],
+   "start": 59.5,
+   "pal": "candy",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Hè về quê, phụ giúp gia đình – kể bằng tiếng Anh sao cho tự nhiên? 🌾 2 đoạn chat với bạn quốc tế và chị gái, toàn cụm người bản xứ dùng hằng ngày.\nHè này bạn có về quê không? Comment bằng tiếng Anh nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nWhat are you up to? = Dạo này / sắp tới bạn làm gì? • the hustle and bustle = sự ồn ào, náo nhiệt\nhelp out = phụ giúp • I could do with… = mình đang cần…\n• I'm exhausted – I could really do with a break.\n🔥 Trả lời “What are you up to this summer?” bằng 2 câu!",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 65.5,
+ "audio": "v2/v2-2027-07-30-tin-nhan-he-ve-que.mp3"
+}

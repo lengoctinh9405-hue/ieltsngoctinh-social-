@@ -1,0 +1,184 @@
+{
+ "id": "v2-2027-07-25-listening-dat-phong-nghi-he",
+ "date": "2027-07-25",
+ "slug": "listening-dat-phong-nghi-he",
+ "series": "listening",
+ "level": "Mind Boost",
+ "title": "Bẫy Listening: chốt lựa chọn & tự tính ngày trả phòng",
+ "bpm": 116,
+ "style": "pop",
+ "key": "D",
+ "seed": 609,
+ "palettes": [
+  "navy",
+  "cream",
+  "lemon",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Đặt phòng nghỉ hè",
+    "nghe thấy rồi",
+    "mà vẫn sai?"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "🎧",
+   "sub": "2 bẫy Listening Part 1",
+   "start": 0.0,
+   "pal": "navy",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "evidence",
+   "label": "LISTENING • BẪY ĐỔI Ý",
+   "mode": "transcript",
+   "lines": [
+    {
+     "who": "A",
+     "name": "Agent",
+     "text": "We have rooms with a garden view or a sea view."
+    },
+    {
+     "who": "B",
+     "name": "Customer",
+     "text": "The sea view sounds lovely, but it's probably too expensive."
+    },
+    {
+     "who": "A",
+     "name": "Agent",
+     "text": "It's only ten pounds more per night."
+    },
+    {
+     "who": "B",
+     "name": "Customer",
+     "text": "Oh, in that case, I'll go for it."
+    }
+   ],
+   "question": "Which room does the customer choose?",
+   "options": [
+    "Garden view",
+    "Sea view"
+   ],
+   "answer": 1,
+   "evidence": "in that case, I'll go for it",
+   "trap": "too expensive",
+   "explain": "Ban đầu chê đắt, nhưng nghe chỉ thêm £10 thì chốt “I'll go for it” → Sea view.",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "cream",
+   "lineAt": [
+    0.5,
+    1.75,
+    3.0,
+    4.25
+   ],
+   "qAt": 6.0,
+   "optAt": [
+    6.75,
+    7.15
+   ],
+   "thinkAt": 8.0,
+   "revealAt": 17.5,
+   "explainAt": 19.0,
+   "beats": 24.5,
+   "flash": [
+    17.5
+   ]
+  },
+  {
+   "type": "evidence",
+   "label": "LISTENING • TÍNH NGÀY",
+   "mode": "transcript",
+   "lines": [
+    {
+     "who": "A",
+     "name": "Agent",
+     "text": "So you're arriving on the 3rd of August?"
+    },
+    {
+     "who": "B",
+     "name": "Customer",
+     "text": "That's right, and we'll be staying for four nights."
+    }
+   ],
+   "question": "What is the check-out date?",
+   "options": [
+    "3rd August",
+    "4th August",
+    "7th August"
+   ],
+   "answer": 2,
+   "evidence": "staying for four nights",
+   "trap": "the 3rd of August",
+   "explain": "Đến ngày 3, ở 4 đêm → trả phòng ngày 7.",
+   "n": "2/2",
+   "start": 30.0,
+   "pal": "lemon",
+   "lineAt": [
+    0.5,
+    1.75
+   ],
+   "qAt": 3.5,
+   "optAt": [
+    4.25,
+    4.65,
+    5.05
+   ],
+   "thinkAt": 5.5,
+   "revealAt": 15.0,
+   "explainAt": 16.5,
+   "beats": 22.0,
+   "flash": [
+    15.0
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "in that case, I'll go for it → chốt lựa chọn",
+    "ngày đến + số đêm → tự tính ngày trả phòng"
+   ],
+   "hl": [
+    "I'll go for it",
+    "tự tính ngày trả phòng"
+   ],
+   "title": "Nhớ 2 bẫy này",
+   "start": 52.0,
+   "pal": "mint",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn có bị “lừa” không?",
+    "👇 Comment đáp án 2 câu nhé!"
+   ],
+   "start": 59.0,
+   "pal": "navy",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Đặt phòng nghỉ hè – nghe thấy đáp án rồi mà vẫn sai? 🎧 2 bẫy Listening Part 1 kinh điển: người nói đổi ý và phải tự tính ngày.\nĐọc lời thoại, đoán trước rồi comment đáp án nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• Which room does the customer choose? → Sea view (Ban đầu chê đắt, nhưng nghe chỉ thêm £10 thì chốt “I'll go for it” → Sea view.)\n• What is the check-out date? → 7th August (Đến ngày 3, ở 4 đêm → trả phòng ngày 7.)\n🔥 Đến ngày 28/7, ở 5 đêm – trả phòng ngày mấy? Viết bằng tiếng Anh!",
+ "tags": "#IELTSListening #HocIELTS",
+ "totalBeats": 65.0,
+ "audio": "v2/v2-2027-07-25-listening-dat-phong-nghi-he.mp3"
+}

@@ -1,0 +1,193 @@
+{
+ "id": "v2-2027-07-13-vietlish-so-thich",
+ "date": "2027-07-13",
+ "slug": "vietlish-so-thich",
+ "series": "vietlish",
+ "level": "Mind Solid",
+ "title": "Người Việt nói vs bản xứ nói – nói về sở thích",
+ "bpm": 118,
+ "style": "funk",
+ "key": "D",
+ "seed": 946,
+ "palettes": [
+  "lemon",
+  "sky",
+  "blush",
+  "cream"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Nói về sở thích",
+    "4 lỗi “mất gốc”",
+    "ai cũng từng mắc"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🎸",
+   "sub": "Speaking Part 1 – Hobbies",
+   "start": 0.0,
+   "pal": "lemon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chat",
+   "bad": "My hobby is play badminton.",
+   "good": "My hobby is playing badminton.",
+   "hl": [
+    "playing badminton"
+   ],
+   "note": "My hobby is + V-ing",
+   "ex": "My favourite hobby is drawing.",
+   "exHl": [
+    "drawing"
+   ],
+   "n": "1/4",
+   "start": 5.5,
+   "pal": "sky",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I play guitar since two years.",
+   "good": "I've played the guitar for two years.",
+   "hl": [
+    "I've played the guitar for"
+   ],
+   "note": "for + khoảng thời gian → hiện tại hoàn thành • play the + nhạc cụ",
+   "ex": "She's played the piano for five years.",
+   "exHl": [
+    "played the piano for"
+   ],
+   "n": "2/4",
+   "start": 17.5,
+   "pal": "blush",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "In free time, I usually go to swim.",
+   "good": "In my free time, I usually go swimming.",
+   "hl": [
+    "go swimming"
+   ],
+   "note": "go + V-ing cho hoạt động giải trí",
+   "ex": "We often go camping in the summer.",
+   "exHl": [
+    "go camping"
+   ],
+   "n": "3/4",
+   "start": 29.5,
+   "pal": "cream",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "Reading books make me relax.",
+   "good": "Reading helps me relax.",
+   "hl": [
+    "helps me relax"
+   ],
+   "note": "V-ing làm chủ ngữ → động từ số ít • help somebody + V",
+   "ex": "Yoga helps me sleep better.",
+   "exHl": [
+    "helps me sleep"
+   ],
+   "n": "4/4",
+   "start": 41.5,
+   "pal": "sky",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "My hobby is playing badminton.",
+    "I've played the guitar for two years.",
+    "In my free time, I usually go swimming.",
+    "Reading helps me relax."
+   ],
+   "hl": [
+    "playing badminton",
+    "I've played the guitar for",
+    "go swimming",
+    "helps me relax"
+   ],
+   "start": 53.5,
+   "pal": "cream",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Sở thích của bạn là gì?",
+    "👇 Comment bằng câu “My hobby is…”"
+   ],
+   "start": 62.5,
+   "pal": "lemon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Nói về sở thích mà mắc 4 lỗi này là lộ ngay “mất gốc” 🎸 Sửa nhanh để trả lời Speaking Part 1 chủ đề Hobbies thật chuẩn.\nSở thích của bạn là gì? Comment bằng câu “My hobby is…” nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• My hobby is play badminton. ❌ → My hobby is playing badminton. ✅\n• I play guitar since two years. ❌ → I've played the guitar for two years. ✅\n• In free time, I usually go to swim. ❌ → In my free time, I usually go swimming. ✅\n• Reading books make me relax. ❌ → Reading helps me relax. ✅\n🔥 Sửa câu: “I play football since I was ten.”",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-07-13-vietlish-so-thich.mp3"
+}

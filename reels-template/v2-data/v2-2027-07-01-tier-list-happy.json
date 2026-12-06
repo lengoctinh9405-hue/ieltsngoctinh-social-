@@ -1,0 +1,175 @@
+{
+ "id": "v2-2027-07-01-tier-list-happy",
+ "date": "2027-07-01",
+ "slug": "tier-list-happy",
+ "series": "tier",
+ "level": "Mind Boost",
+ "title": "Tier list: thay cho “happy” và “happiness”",
+ "bpm": 116,
+ "style": "kpop",
+ "key": "F",
+ "seed": 209,
+ "palettes": [
+  "retro",
+  "candy",
+  "graph",
+  "peach"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Tier list",
+    "“happy” & “happiness”",
+    "bạn đang ở hạng mấy?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "😄",
+   "sub": "Speaking + Writing",
+   "start": 0.0,
+   "pal": "retro",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "tier",
+   "title": "Thay cho “happy” (Speaking)",
+   "items": [
+    {
+     "t": "happy",
+     "tier": "C"
+    },
+    {
+     "t": "glad",
+     "tier": "B"
+    },
+    {
+     "t": "pleased",
+     "tier": "B"
+    },
+    {
+     "t": "delighted",
+     "tier": "A",
+     "vi": "rất vui mừng"
+    },
+    {
+     "t": "thrilled",
+     "tier": "A",
+     "vi": "vui sướng, phấn khích"
+    },
+    {
+     "t": "over the moon",
+     "tier": "S",
+     "vi": "vui như mở cờ (chỉ dùng khi nói)"
+    }
+   ],
+   "note": "be delighted / thrilled + to V hoặc with / about + N",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "candy",
+   "itemAt": [
+    1.5,
+    3.25,
+    5.0,
+    6.75,
+    8.5,
+    10.25
+   ],
+   "noteAt": 12.5,
+   "beats": 17.0
+  },
+  {
+   "type": "tier",
+   "title": "Thay cho “happiness” (Writing)",
+   "items": [
+    {
+     "t": "happiness",
+     "tier": "C"
+    },
+    {
+     "t": "satisfaction",
+     "tier": "B"
+    },
+    {
+     "t": "life satisfaction",
+     "tier": "A",
+     "vi": "mức độ hài lòng với cuộc sống"
+    },
+    {
+     "t": "well-being",
+     "tier": "A",
+     "vi": "sự khoẻ mạnh, hạnh phúc"
+    },
+    {
+     "t": "a sense of fulfilment",
+     "tier": "S",
+     "vi": "cảm giác viên mãn"
+    }
+   ],
+   "note": "Hobbies can give people a sense of fulfilment.",
+   "n": "2/3",
+   "start": 22.5,
+   "pal": "graph",
+   "itemAt": [
+    1.5,
+    3.25,
+    5.0,
+    6.75,
+    8.5
+   ],
+   "noteAt": 10.75,
+   "beats": 15.25
+  },
+  {
+   "type": "choice",
+   "q": "Travelling can greatly improve people's ___.",
+   "options": [
+    "well-being",
+    "happy"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "Sau sở hữu cách (people's) cần danh từ → well-being",
+   "n": "3/3",
+   "start": 37.75,
+   "pal": "peach",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 11.5,
+   "explainAt": 13.0,
+   "beats": 16.5,
+   "flash": [
+    11.5
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại tier list này",
+    "👇 Comment 1 câu với “thrilled”"
+   ],
+   "start": 54.25,
+   "pal": "retro",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Tier list cách thay “happy” và “happiness” 😄 Speaking dùng over the moon, Writing dùng well-being – bạn đang ở hạng mấy?\nComment 1 câu với “thrilled” nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nS: over the moon | A: delighted, thrilled | B: glad, pleased | C: happy\nS: a sense of fulfilment | A: life satisfaction, well-being | B: satisfaction | C: happiness\n• Travelling can greatly improve people's well-being.\n🔥 Viết 1 câu Task 2 với “a sense of fulfilment”!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 60.25,
+ "audio": "v2/v2-2027-07-01-tier-list-happy.mp3"
+}

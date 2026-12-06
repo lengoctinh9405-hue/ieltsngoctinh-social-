@@ -1,0 +1,167 @@
+{
+ "id": "v2-2027-07-02-vong-quay-c1-mua-he-1",
+ "date": "2027-07-02",
+ "slug": "vong-quay-c1-mua-he-1",
+ "series": "wheel",
+ "level": "Mind Master",
+ "title": "Vòng quay từ vựng C1: overtourism, gentrification, intergenerational",
+ "bpm": 116,
+ "style": "disco",
+ "key": "E",
+ "seed": 893,
+ "palettes": [
+  "retro",
+  "forest",
+  "peach",
+  "graph"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Vòng quay C1",
+    "bản mùa hè",
+    "trúng gì học nấy!"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "🎡",
+   "sub": "Từ vựng Band 7+ cho Writing",
+   "start": 0.0,
+   "pal": "retro",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "wheel",
+   "segments": [
+    "Travel",
+    "Housing",
+    "Family",
+    "Nature",
+    "Leisure",
+    "Summer"
+   ],
+   "target": 0,
+   "label": "VÒNG QUAY TỪ C1",
+   "term": "overtourism",
+   "vi": "tình trạng quá tải du lịch",
+   "ex": "Some popular destinations now charge entry fees to tackle overtourism.",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "forest",
+   "spinFrom": 1,
+   "spinTo": 5.0,
+   "cardAt": 6.5,
+   "exAt": 9.0,
+   "beats": 13.5,
+   "flash": [
+    5.0,
+    6.5
+   ]
+  },
+  {
+   "type": "wheel",
+   "segments": [
+    "Travel",
+    "Housing",
+    "Family",
+    "Nature",
+    "Leisure",
+    "Summer"
+   ],
+   "target": 1,
+   "label": "VÒNG QUAY TỪ C1",
+   "term": "gentrification",
+   "vi": "“quý tộc hoá” khu dân cư (giá nhà tăng, dân cũ phải rời đi)",
+   "ex": "Gentrification often pushes long-term residents out of their neighbourhoods.",
+   "n": "2/3",
+   "start": 19.0,
+   "pal": "peach",
+   "spinFrom": 1,
+   "spinTo": 5.0,
+   "cardAt": 6.5,
+   "exAt": 9.0,
+   "beats": 13.5,
+   "flash": [
+    5.0,
+    6.5
+   ]
+  },
+  {
+   "type": "wheel",
+   "segments": [
+    "Travel",
+    "Housing",
+    "Family",
+    "Nature",
+    "Leisure",
+    "Summer"
+   ],
+   "target": 2,
+   "label": "VÒNG QUAY TỪ C1",
+   "term": "intergenerational",
+   "vi": "giữa các thế hệ",
+   "ex": "Intergenerational households allow grandparents to help raise children.",
+   "n": "3/3",
+   "start": 32.5,
+   "pal": "graph",
+   "spinFrom": 1,
+   "spinTo": 5.0,
+   "cardAt": 6.5,
+   "exAt": 9.0,
+   "beats": 13.5,
+   "flash": [
+    5.0,
+    6.5
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "tackle overtourism",
+    "gentrification",
+    "intergenerational households"
+   ],
+   "hl": [
+    "overtourism",
+    "gentrification",
+    "intergenerational"
+   ],
+   "title": "Lưu lại 3 từ C1",
+   "start": 46.0,
+   "pal": "graph",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5
+   ],
+   "beats": 8.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lần sau quay chủ đề nào?",
+    "👇 Comment để thầy quay tiếp!"
+   ],
+   "start": 54.0,
+   "pal": "retro",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Vòng quay từ vựng C1 – bản mùa hè 🎡 Travel, Housing, Family: 3 từ Band 7+ dùng ngay cho Writing Task 2.\nComment chủ đề bạn muốn thầy quay lần sau nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n🎡 overtourism – tình trạng quá tải du lịch\n🎡 gentrification – “quý tộc hoá” khu dân cư (giá nhà tăng, dân cũ phải rời đi)\n🎡 intergenerational – giữa các thế hệ\n🔥 Viết 1 câu Task 2 với “tackle overtourism”!",
+ "tags": "#IELTSWriting #HocIELTS",
+ "totalBeats": 60.0,
+ "audio": "v2/v2-2027-07-02-vong-quay-c1-mua-he-1.mp3"
+}

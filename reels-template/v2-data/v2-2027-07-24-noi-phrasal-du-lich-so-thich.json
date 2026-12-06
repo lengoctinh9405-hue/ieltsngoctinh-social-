@@ -1,0 +1,174 @@
+{
+ "id": "v2-2027-07-24-noi-phrasal-du-lich-so-thich",
+ "date": "2027-07-24",
+ "slug": "noi-phrasal-du-lich-so-thich",
+ "series": "match",
+ "level": "Mind Boost",
+ "title": "Nối cụm từ: phrasal verbs du lịch & cụm từ về sở thích",
+ "bpm": 112,
+ "style": "amapiano",
+ "key": "G",
+ "seed": 77,
+ "palettes": [
+  "lime",
+  "ocean",
+  "candy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Nối cụm từ",
+    "trong 4 giây",
+    "du lịch & sở thích"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🧩",
+   "sub": "8 cụm dùng ngay mùa hè",
+   "start": 0.0,
+   "pal": "lime",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "match",
+   "title": "Phrasal verbs du lịch",
+   "pairs": [
+    [
+     "set off",
+     "khởi hành"
+    ],
+    [
+     "check in",
+     "làm thủ tục nhận phòng"
+    ],
+    [
+     "look around",
+     "đi xem một vòng"
+    ],
+    [
+     "stop over",
+     "dừng chân (quá cảnh)"
+    ]
+   ],
+   "order": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "note": "We set off at dawn to avoid the traffic.",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "ocean",
+   "leftAt": [
+    0.75,
+    1.15,
+    1.55,
+    1.9500000000000002
+   ],
+   "rightAt": [
+    2.55,
+    2.95,
+    3.35,
+    3.7500000000000004
+   ],
+   "thinkAt": 4.5,
+   "revealAt": 14.0,
+   "beats": 23.0,
+   "flash": [
+    14.0
+   ],
+   "lineAt": [
+    14.0,
+    14.75,
+    15.5,
+    16.25
+   ],
+   "noteAt": 17.75
+  },
+  {
+   "type": "match",
+   "title": "Cụm từ về sở thích",
+   "pairs": [
+    [
+     "take up",
+     "bắt đầu (1 sở thích)"
+    ],
+    [
+     "kill time",
+     "giết thời gian"
+    ],
+    [
+     "be keen on",
+     "rất thích"
+    ],
+    [
+     "pastime",
+     "trò tiêu khiển"
+    ]
+   ],
+   "order": [
+    2,
+    0,
+    3,
+    1
+   ],
+   "note": "I took up rock climbing last summer.",
+   "n": "2/2",
+   "start": 28.5,
+   "pal": "candy",
+   "leftAt": [
+    0.75,
+    1.15,
+    1.55,
+    1.9500000000000002
+   ],
+   "rightAt": [
+    2.55,
+    2.95,
+    3.35,
+    3.7500000000000004
+   ],
+   "thinkAt": 4.5,
+   "revealAt": 14.0,
+   "beats": 23.0,
+   "flash": [
+    14.0
+   ],
+   "lineAt": [
+    14.0,
+    14.75,
+    15.5,
+    16.25
+   ],
+   "noteAt": 17.75
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn nối đúng mấy cặp?",
+    "👇 Comment số cặp đúng!"
+   ],
+   "start": 51.5,
+   "pal": "lime",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Nối cụm từ trong 4 giây 🧩 4 phrasal verbs du lịch và 4 cụm về sở thích – dùng ngay để kể về mùa hè của bạn.\nComment số cặp bạn nối đúng nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nset off = khởi hành • check in = làm thủ tục nhận phòng • look around = đi xem một vòng • stop over = dừng chân (quá cảnh)\ntake up = bắt đầu (1 sở thích) • kill time = giết thời gian • be keen on = rất thích • pastime = trò tiêu khiển\n🔥 Hè này bạn muốn “take up” sở thích gì? Trả lời bằng 1 câu!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 57.5,
+ "audio": "v2/v2-2027-07-24-noi-phrasal-du-lich-so-thich.mp3"
+}

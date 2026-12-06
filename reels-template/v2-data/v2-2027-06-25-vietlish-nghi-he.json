@@ -1,0 +1,193 @@
+{
+ "id": "v2-2027-06-25-vietlish-nghi-he",
+ "date": "2027-06-25",
+ "slug": "vietlish-nghi-he",
+ "series": "vietlish",
+ "level": "Mind Boost",
+ "title": "Người Việt nói vs bản xứ nói – kể về kỳ nghỉ hè",
+ "bpm": 118,
+ "style": "afro",
+ "key": "D",
+ "seed": 978,
+ "palettes": [
+  "sunset",
+  "sky",
+  "lemon",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Nghỉ hè rồi!",
+    "kể bằng tiếng Anh",
+    "sao cho tự nhiên?"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "🏖️",
+   "sub": "4 câu hay nói sai",
+   "start": 0.0,
+   "pal": "sunset",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chat",
+   "bad": "I will go to travel to Phu Quoc this summer.",
+   "good": "I'm going on a trip to Phu Quoc this summer.",
+   "hl": [
+    "going on a trip"
+   ],
+   "note": "go on a trip – KHÔNG nói “go to travel”",
+   "ex": "We went on a day trip to Vung Tau.",
+   "exHl": [
+    "went on a day trip"
+   ],
+   "n": "1/4",
+   "start": 5.5,
+   "pal": "sky",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I spend time to learn swimming.",
+   "good": "I'm spending my free time learning to swim.",
+   "hl": [
+    "spending my free time learning"
+   ],
+   "note": "spend time + V-ing (không dùng “to V”)",
+   "ex": "I spent the whole afternoon reading comics.",
+   "exHl": [
+    "spent the whole afternoon reading"
+   ],
+   "n": "2/4",
+   "start": 17.5,
+   "pal": "lemon",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "Today is very hot!",
+   "good": "It's boiling hot today!",
+   "hl": [
+    "boiling hot"
+   ],
+   "note": "boiling hot = nóng như thiêu (chủ ngữ “It”)",
+   "ex": "We stayed in the shade because it was scorching.",
+   "exHl": [
+    "scorching"
+   ],
+   "n": "3/4",
+   "start": 29.5,
+   "pal": "mint",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I want to have a rest all summer.",
+   "good": "I just want to take it easy this summer.",
+   "hl": [
+    "take it easy"
+   ],
+   "note": "take it easy = thư giãn, xả hơi",
+   "ex": "The exams are over – time to take it easy!",
+   "exHl": [
+    "take it easy"
+   ],
+   "n": "4/4",
+   "start": 41.5,
+   "pal": "sky",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "I'm going on a trip to Phu Quoc this summer.",
+    "I'm spending my free time learning to swim.",
+    "It's boiling hot today!",
+    "I just want to take it easy this summer."
+   ],
+   "hl": [
+    "going on a trip",
+    "spending my free time learning",
+    "boiling hot",
+    "take it easy"
+   ],
+   "start": 53.5,
+   "pal": "mint",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Hè này bạn đi đâu? ☀️",
+    "👇 Comment bằng tiếng Anh nhé!"
+   ],
+   "start": 62.5,
+   "pal": "sunset",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Nghỉ hè rồi, kể bằng tiếng Anh sao cho tự nhiên? 🏖️ 4 câu người Việt hay nói sai khi kể về kỳ nghỉ hè – sửa ngay để Speaking Part 1 nghe “mượt” hơn.\nHè này bạn đi đâu? Comment bằng tiếng Anh nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• I will go to travel to Phu Quoc this summer. ❌ → I'm going on a trip to Phu Quoc this summer. ✅\n• I spend time to learn swimming. ❌ → I'm spending my free time learning to swim. ✅\n• Today is very hot! ❌ → It's boiling hot today! ✅\n• I want to have a rest all summer. ❌ → I just want to take it easy this summer. ✅\n🔥 Kể kế hoạch hè của bạn bằng 1 câu có “go on a trip”!",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-06-25-vietlish-nghi-he.mp3"
+}

@@ -1,0 +1,194 @@
+{
+ "id": "v2-2027-07-18-pov-ke-du-lich-toan-nice",
+ "date": "2027-07-18",
+ "slug": "pov-ke-du-lich-toan-nice",
+ "series": "pov",
+ "level": "Mind Solid",
+ "title": "POV: kể chuyến du lịch hè toàn chữ “nice” – 8 cách nâng cấp",
+ "bpm": 112,
+ "style": "funk",
+ "key": "G",
+ "seed": 171,
+ "palettes": [
+  "blush",
+  "neon",
+  "cream",
+  "sunset"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "POV:",
+    "kể chuyến du lịch hè",
+    "toàn chữ “nice”"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "😵",
+   "sub": "Nâng cấp ngay 8 cụm",
+   "start": 0.0,
+   "pal": "blush",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "pov",
+   "pov": "Giám khảo hỏi về chuyến du lịch hè và bạn trả lời…",
+   "emoji": "🏖️",
+   "items": [
+    "nice beach",
+    "nice food",
+    "nice hotel",
+    "nice weather",
+    "nice people",
+    "nice view"
+   ],
+   "punch": "Giám khảo: 😴",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "neon",
+   "emojiAt": 1.5,
+   "itemAt": [
+    2.5,
+    3.25,
+    4.0,
+    4.75,
+    5.5,
+    6.25
+   ],
+   "punchAt": 8.0,
+   "beats": 11.5,
+   "flash": [
+    0
+   ]
+  },
+  {
+   "type": "swap",
+   "title": "Nâng cấp ngay 👇",
+   "rows": [
+    {
+     "bad": "nice beach",
+     "good": "a stunning beach",
+     "vi": "bãi biển đẹp tuyệt"
+    },
+    {
+     "bad": "nice food",
+     "good": "tasty local food",
+     "vi": "đồ ăn địa phương ngon"
+    },
+    {
+     "bad": "nice hotel",
+     "good": "a comfortable hotel",
+     "vi": "khách sạn tiện nghi"
+    },
+    {
+     "bad": "nice weather",
+     "good": "sunny weather",
+     "vi": "trời nắng đẹp"
+    }
+   ],
+   "ex": "We stayed at a comfortable hotel near a stunning beach.",
+   "exHl": [
+    "comfortable hotel",
+    "stunning beach"
+   ],
+   "n": "2/3",
+   "start": 17.0,
+   "pal": "cream",
+   "rowAt": [
+    1.0,
+    4.5,
+    8.0,
+    11.5
+   ],
+   "goodAt": [
+    2.0,
+    5.5,
+    9.0,
+    12.5
+   ],
+   "exAt": 15.5,
+   "beats": 20.0,
+   "flash": [
+    2.0,
+    5.5,
+    9.0,
+    12.5
+   ]
+  },
+  {
+   "type": "swap",
+   "title": "Thêm 4 cụm nữa 🔥",
+   "rows": [
+    {
+     "bad": "nice people",
+     "good": "friendly locals",
+     "vi": "người dân thân thiện"
+    },
+    {
+     "bad": "nice view",
+     "good": "a breathtaking view",
+     "vi": "cảnh đẹp ngoạn mục"
+    },
+    {
+     "bad": "nice trip",
+     "good": "an unforgettable trip",
+     "vi": "chuyến đi khó quên"
+    },
+    {
+     "bad": "nice room",
+     "good": "a spacious room",
+     "vi": "căn phòng rộng rãi"
+    }
+   ],
+   "n": "3/3",
+   "start": 37.0,
+   "pal": "sunset",
+   "rowAt": [
+    1.0,
+    4.5,
+    8.0,
+    11.5
+   ],
+   "goodAt": [
+    2.0,
+    5.5,
+    9.0,
+    12.5
+   ],
+   "beats": 17.0,
+   "flash": [
+    2.0,
+    5.5,
+    9.0,
+    12.5
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại để bớt “nice”",
+    "👇 Comment 1 câu kể chuyến đi của bạn!"
+   ],
+   "start": 54.0,
+   "pal": "blush",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "POV: kể về chuyến du lịch hè mà câu nào cũng “nice” 😵 8 cụm nâng cấp đơn giản giúp câu trả lời Speaking sinh động hơn hẳn.\nComment 1 câu kể chuyến đi của bạn bằng từ mới nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nnice beach → a stunning beach • nice food → tasty local food • nice hotel → a comfortable hotel • nice weather → sunny weather\nnice people → friendly locals • nice view → a breathtaking view • nice trip → an unforgettable trip • nice room → a spacious room\n🔥 Thay “It was a nice trip.” bằng 1 câu hay hơn!",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 60.0,
+ "audio": "v2/v2-2027-07-18-pov-ke-du-lich-toan-nice.mp3"
+}

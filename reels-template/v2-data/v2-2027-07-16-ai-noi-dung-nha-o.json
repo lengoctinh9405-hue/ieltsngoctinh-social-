@@ -1,0 +1,166 @@
+{
+ "id": "v2-2027-07-16-ai-noi-dung-nha-o",
+ "date": "2027-07-16",
+ "slug": "ai-noi-dung-nha-o",
+ "series": "versus",
+ "level": "Mind Boost",
+ "title": "Ai nói chuẩn hơn? three-bedroom, come over, housework",
+ "bpm": 120,
+ "style": "latin",
+ "key": "F",
+ "seed": 547,
+ "palettes": [
+  "sky",
+  "lime",
+  "peach",
+  "forest"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Ai nói",
+    "chuẩn hơn?",
+    "chủ đề nhà ở 🏠"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🥊",
+   "sub": "Speaking Part 1 – Home",
+   "start": 0.0,
+   "pal": "sky",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "versus",
+   "q": "Mô tả căn hộ",
+   "a": {
+    "name": "Nam",
+    "emoji": "🧑",
+    "text": "I live in a three-bedroom flat."
+   },
+   "b": {
+    "name": "Thảo",
+    "emoji": "👩",
+    "text": "I live in a three-bedrooms flat."
+   },
+   "answer": "a",
+   "explain": "Tính từ ghép có số → danh từ số ít: three-bedroom",
+   "ex": "We rent a two-bedroom apartment.",
+   "exHl": [
+    "two-bedroom"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "lime",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 13.5,
+   "beats": 19.5,
+   "flash": [
+    13.5
+   ],
+   "explainAt": 15.0,
+   "exAt": 17.0
+  },
+  {
+   "type": "versus",
+   "q": "Rủ bạn đến nhà chơi",
+   "a": {
+    "name": "Vinh",
+    "emoji": "👦",
+    "text": "Come over my home this weekend!"
+   },
+   "b": {
+    "name": "Hoa",
+    "emoji": "👧",
+    "text": "Come over to my place this weekend!"
+   },
+   "answer": "b",
+   "explain": "come over (to my place) = ghé nhà mình chơi",
+   "ex": "Do you want to come over for dinner?",
+   "exHl": [
+    "come over"
+   ],
+   "n": "2/3",
+   "start": 25.0,
+   "pal": "peach",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 13.5,
+   "beats": 19.5,
+   "flash": [
+    13.5
+   ],
+   "explainAt": 15.0,
+   "exAt": 17.0
+  },
+  {
+   "type": "versus",
+   "q": "Kể về việc nhà",
+   "a": {
+    "name": "Lâm",
+    "emoji": "🧑",
+    "text": "I help my parents with the homework."
+   },
+   "b": {
+    "name": "Ngọc",
+    "emoji": "👩",
+    "text": "I help my parents with the housework."
+   },
+   "answer": "b",
+   "explain": "housework = việc nhà • homework = bài tập về nhà",
+   "ex": "I usually do the housework on Sundays.",
+   "exHl": [
+    "do the housework"
+   ],
+   "n": "3/3",
+   "start": 44.5,
+   "pal": "forest",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 13.5,
+   "beats": 19.5,
+   "flash": [
+    13.5
+   ],
+   "explainAt": 15.0,
+   "exAt": 17.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn chọn đúng mấy câu?",
+    "👇 Comment đáp án nhé!"
+   ],
+   "start": 64.0,
+   "pal": "sky",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Ai nói chuẩn hơn? – chủ đề nhà ở 🥊 3 câu Speaking Part 1 dễ nhầm: căn hộ mấy phòng, rủ bạn đến nhà, kể về việc nhà.\nComment đáp án của bạn nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• Đúng: Nam – “I live in a three-bedroom flat.” (Tính từ ghép có số → danh từ số ít: three-bedroom)\n• Đúng: Hoa – “Come over to my place this weekend!” (come over (to my place) = ghé nhà mình chơi)\n• Đúng: Ngọc – “I help my parents with the housework.” (housework = việc nhà • homework = bài tập về nhà)\n🔥 Mô tả nhà bạn bằng 1 câu có tính từ ghép (vd: a two-storey house)!",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 70.0,
+ "audio": "v2/v2-2027-07-16-ai-noi-dung-nha-o.mp3"
+}

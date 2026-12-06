@@ -1,0 +1,177 @@
+{
+ "id": "v2-2027-07-03-trong-am-museum-abroad-balcony",
+ "date": "2027-07-03",
+ "slug": "trong-am-museum-abroad-balcony",
+ "series": "stress",
+ "level": "Mind Solid",
+ "title": "Trọng âm: museum, abroad, balcony – từ du lịch hay nhấn sai",
+ "bpm": 112,
+ "style": "synthwave",
+ "key": "C",
+ "seed": 836,
+ "palettes": [
+  "candy",
+  "forest",
+  "peach",
+  "graph"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "3 từ du lịch",
+    "người Việt hay",
+    "nhấn sai trọng âm"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "🎙️",
+   "sub": "Sửa ngay trước chuyến đi hè",
+   "start": 0.0,
+   "pal": "candy",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "stress",
+   "think": 4,
+   "word": "museum",
+   "vi": "bảo tàng",
+   "syll": [
+    "mu",
+    "se",
+    "um"
+   ],
+   "stress": 1,
+   "tip": "mu-SE-um, không phải MU-se-um",
+   "tipHl": [
+    "mu-SE-um"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "forest",
+   "syllAt": [
+    0.75,
+    1.25,
+    1.75
+   ],
+   "thinkAt": 2.5,
+   "revealAt": 11.0,
+   "beats": 18.0,
+   "flash": [
+    11.0
+   ],
+   "readAt": 12.0,
+   "tipAt": 14.0
+  },
+  {
+   "type": "stress",
+   "think": 4,
+   "word": "abroad",
+   "vi": "ở nước ngoài",
+   "syll": [
+    "a",
+    "broad"
+   ],
+   "stress": 1,
+   "tip": "a-BROAD: âm “a” đọc nhẹ, nhấn âm 2",
+   "tipHl": [
+    "a-BROAD"
+   ],
+   "n": "2/3",
+   "start": 23.5,
+   "pal": "peach",
+   "syllAt": [
+    0.75,
+    1.25
+   ],
+   "thinkAt": 2.0,
+   "revealAt": 10.5,
+   "beats": 17.0,
+   "flash": [
+    10.5
+   ],
+   "readAt": 11.5,
+   "tipAt": 13.0
+  },
+  {
+   "type": "stress",
+   "think": 4,
+   "word": "balcony",
+   "vi": "ban công",
+   "syll": [
+    "bal",
+    "co",
+    "ny"
+   ],
+   "stress": 0,
+   "tip": "BAL-co-ny: nhấn âm đầu",
+   "tipHl": [
+    "BAL-co-ny"
+   ],
+   "n": "3/3",
+   "start": 40.5,
+   "pal": "graph",
+   "syllAt": [
+    0.75,
+    1.25,
+    1.75
+   ],
+   "thinkAt": 2.5,
+   "revealAt": 11.0,
+   "beats": 18.0,
+   "flash": [
+    11.0
+   ],
+   "readAt": 12.0,
+   "tipAt": 14.0
+  },
+  {
+   "type": "recap",
+   "items": [
+    "mu-SE-um  (museum)",
+    "a-BROAD  (abroad)",
+    "BAL-co-ny  (balcony)"
+   ],
+   "hl": [
+    "SE",
+    "BROAD",
+    "BAL"
+   ],
+   "title": "Nhớ trọng âm",
+   "start": 58.5,
+   "pal": "graph",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5
+   ],
+   "beats": 8.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn nhấn đúng mấy từ?",
+    "👇 Comment “SE – BROAD – BAL” nhé!"
+   ],
+   "start": 66.5,
+   "pal": "candy",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "3 từ du lịch người Việt hay nhấn sai trọng âm 🎙️ museum, abroad, balcony – sửa ngay trước chuyến đi hè!\nComment “SE – BROAD – BAL” nếu bạn đọc đúng cả 3 nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• museum: mu-SE-um\n• abroad: a-BROAD\n• balcony: BAL-co-ny\n🔥 Trọng âm của “souvenir” và “luggage” rơi vào âm tiết nào?",
+ "tags": "#IELTSSpeaking #PhatAm",
+ "totalBeats": 72.5,
+ "audio": "v2/v2-2027-07-03-trong-am-museum-abroad-balcony.mp3"
+}

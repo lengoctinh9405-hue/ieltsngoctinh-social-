@@ -1,0 +1,165 @@
+{
+ "id": "v2-2027-06-27-mo-xe-cau-tourism",
+ "date": "2027-06-27",
+ "slug": "mo-xe-cau-tourism",
+ "series": "dissect",
+ "level": "Mind Master",
+ "title": "Mổ xẻ câu Band 8 – chủ đề Tourism: mass tourism & đảo ngữ “Were…”",
+ "bpm": 110,
+ "style": "pop",
+ "key": "Bb",
+ "seed": 420,
+ "palettes": [
+  "chalk",
+  "cream",
+  "navy",
+  "sky"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Câu Band 8",
+    "chủ đề du lịch",
+    "mổ xẻ từng cụm"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "🔍",
+   "sub": "Writing Task 2 – Tourism",
+   "start": 0.0,
+   "pal": "chalk",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "dissect",
+   "label": "CÂU 1 – NHƯỢNG BỘ",
+   "sentence": "Although mass tourism generates considerable revenue for local communities, it often places an unsustainable strain on fragile ecosystems.",
+   "chunks": [
+    {
+     "t": "mass tourism",
+     "label": "Cụm danh từ",
+     "vi": "du lịch đại trà"
+    },
+    {
+     "t": "generates considerable revenue for",
+     "label": "Collocation",
+     "vi": "tạo ra nguồn thu đáng kể cho"
+    },
+    {
+     "t": "places an unsustainable strain on",
+     "label": "Cụm C1",
+     "vi": "gây sức ép không thể kéo dài lên…"
+    },
+    {
+     "t": "fragile ecosystems",
+     "label": "Collocation",
+     "vi": "hệ sinh thái mong manh"
+    }
+   ],
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "cream",
+   "chunkAt": [
+    2.5,
+    6.5,
+    10.5,
+    14.5
+   ],
+   "allAt": 18.5,
+   "beats": 22.0,
+   "flash": [
+    18.5
+   ]
+  },
+  {
+   "type": "dissect",
+   "label": "CÂU 2 – ĐẢO NGỮ ĐIỀU KIỆN",
+   "sentence": "Were the authorities to cap visitor numbers at popular sites, the damage could be significantly reduced.",
+   "chunks": [
+    {
+     "t": "Were the authorities to",
+     "label": "Đảo ngữ",
+     "vi": "= If the authorities were to… (giả định)"
+    },
+    {
+     "t": "cap visitor numbers",
+     "label": "Collocation",
+     "vi": "giới hạn số lượng du khách"
+    },
+    {
+     "t": "could be significantly reduced",
+     "label": "Bị động + trạng từ",
+     "vi": "có thể được giảm đáng kể"
+    }
+   ],
+   "n": "2/2",
+   "start": 27.5,
+   "pal": "navy",
+   "chunkAt": [
+    2.5,
+    6.5,
+    10.5
+   ],
+   "allAt": 14.5,
+   "beats": 18.0,
+   "flash": [
+    14.5
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "generate considerable revenue for",
+    "place a strain on",
+    "fragile ecosystems",
+    "Were + S + to V, …",
+    "cap visitor numbers"
+   ],
+   "hl": [
+    "generate considerable revenue",
+    "place a strain on",
+    "fragile ecosystems",
+    "Were + S + to V",
+    "cap visitor numbers"
+   ],
+   "title": "5 điểm ăn tiền",
+   "start": 45.5,
+   "pal": "sky",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5,
+    5.5
+   ],
+   "beats": 10.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại cho Writing Task 2",
+    "👇 Thử viết 1 câu với “Were … to …”"
+   ],
+   "start": 55.5,
+   "pal": "chalk",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Câu Band 8 chủ đề Tourism có gì đặc biệt? 🔍 Thầy mổ xẻ từng cụm: nhượng bộ với Although, collocation học thuật và đảo ngữ điều kiện “Were … to …”.\nThử viết 1 câu với “Were the government to…” trong phần bình luận nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• Although mass tourism generates considerable revenue for local communities, it often places an unsustainable strain on fragile ecosystems.\n• Were the authorities to cap visitor numbers at popular sites, the damage could be significantly reduced.\n🔥 Viết lại câu “If tourists were to respect local customs, …” bằng đảo ngữ!",
+ "tags": "#IELTSWriting #WritingTask2",
+ "totalBeats": 61.5,
+ "audio": "v2/v2-2027-06-27-mo-xe-cau-tourism.mp3"
+}

@@ -1,0 +1,133 @@
+{
+ "id": "v2-2027-07-31-myth-fact-thi-he",
+ "date": "2027-07-31",
+ "slug": "myth-fact-thi-he",
+ "series": "myth",
+ "level": "Mind Boost",
+ "title": "Myth hay Fact: thi IELTS trên máy tính – có đếm số từ? Có điểm nhanh hơn?",
+ "bpm": 120,
+ "style": "pop",
+ "key": "F",
+ "seed": 920,
+ "palettes": [
+  "lemon",
+  "navy",
+  "blush",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Định thi IELTS",
+    "dịp hè?",
+    "MYTH hay FACT?"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "🤔",
+   "sub": "2 câu về IELTS trên máy tính",
+   "start": 0.0,
+   "pal": "lemon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "myth",
+   "claim": "Thi Writing trên máy tính, màn hình có hiện số từ bạn đã viết.",
+   "answer": "FACT",
+   "explain": [
+    "Màn hình có bộ đếm số từ – khỏi đếm tay.",
+    "Vẫn phải đạt tối thiểu 150 từ (Task 1) và 250 từ (Task 2).",
+    "Gõ chậm? Luyện gõ phím trước khi chọn thi máy."
+   ],
+   "source": "ielts.org",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "navy",
+   "btnAt": 2,
+   "thinkAt": 2.5,
+   "revealAt": 12.5,
+   "explainAt": [
+    14.0,
+    15.5,
+    17.0
+   ],
+   "sourceAt": 18.5,
+   "beats": 22.0,
+   "flash": [
+    12.5
+   ]
+  },
+  {
+   "type": "myth",
+   "claim": "Thi trên máy tính thường có kết quả sớm hơn thi trên giấy.",
+   "answer": "FACT",
+   "explain": [
+    "Thi trên máy: kết quả thường có chỉ sau vài ngày.",
+    "Thi trên giấy: thường khoảng 13 ngày sau buổi thi.",
+    "Luôn kiểm tra lịch trả kết quả tại nơi bạn đăng ký thi."
+   ],
+   "source": "ielts.org",
+   "n": "2/2",
+   "start": 27.5,
+   "pal": "blush",
+   "btnAt": 2,
+   "thinkAt": 2.5,
+   "revealAt": 12.5,
+   "explainAt": [
+    14.0,
+    15.5,
+    17.0
+   ],
+   "sourceAt": 18.5,
+   "beats": 22.0,
+   "flash": [
+    12.5
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Thi trên máy: có bộ đếm số từ khi viết",
+    "Thi trên máy: thường có kết quả sớm hơn"
+   ],
+   "hl": [
+    "bộ đếm số từ",
+    "sớm hơn"
+   ],
+   "start": 49.5,
+   "pal": "mint",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đoán đúng cả 2 không?",
+    "👇 Comment MYTH/FACT của bạn!"
+   ],
+   "start": 56.5,
+   "pal": "lemon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Định thi IELTS dịp hè? 🤔 Thi trên máy tính có đếm số từ giúp bạn không, kết quả có nhanh hơn không – MYTH hay FACT?\nĐoán trước rồi comment nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• “Thi Writing trên máy tính, màn hình có hiện số từ bạn đã viết.” → FACT\n• “Thi trên máy tính thường có kết quả sớm hơn thi trên giấy.” → FACT\n🔥 Bạn thích thi IELTS trên máy hay trên giấy? Comment lý do nhé!",
+ "tags": "#HocIELTS #IELTS",
+ "totalBeats": 62.5,
+ "audio": "v2/v2-2027-07-31-myth-fact-thi-he.mp3"
+}

@@ -1,0 +1,150 @@
+{
+ "id": "v2-2027-07-11-sai-o-dau-tourism-housing",
+ "date": "2027-07-11",
+ "slug": "sai-o-dau-tourism-housing",
+ "series": "spot",
+ "level": "Mind Boost",
+ "title": "Sai ở đâu? cause damage, afford to buy, has risen – Task 1 & Task 2",
+ "bpm": 124,
+ "style": "dance",
+ "key": "B",
+ "seed": 40,
+ "palettes": [
+  "mint",
+  "sunset",
+  "sky",
+  "lemon"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Sai ở đâu?",
+    "bản Tourism & Housing",
+    "4 giây mỗi câu"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🕵️",
+   "sub": "Lỗi collocation band 5.5–6.5",
+   "start": 0.0,
+   "pal": "mint",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "spot",
+   "context": "Writing Task 2",
+   "sentence": "Mass tourism can [make|cause] serious damage to coral reefs.",
+   "bad": "make",
+   "good": "cause",
+   "explain": "cause damage to + N (KHÔNG nói “make damage”)",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "sunset",
+   "wordAt": [
+    0.5,
+    0.7,
+    0.9,
+    1.1,
+    1.3,
+    1.5,
+    1.7000000000000002,
+    1.9000000000000001,
+    2.1
+   ],
+   "thinkAt": 2.85,
+   "revealAt": 13.35,
+   "beats": 20.35,
+   "flash": [
+    13.35
+   ],
+   "fixAt": 14.35,
+   "explainAt": 15.85
+  },
+  {
+   "type": "spot",
+   "context": "Writing Task 2",
+   "sentence": "Many young people cannot [afford_buying|afford_to_buy] a house.",
+   "bad": "afford buying",
+   "good": "afford to buy",
+   "explain": "can't afford + to V = không đủ tiền để…",
+   "n": "2/3",
+   "start": 25.85,
+   "pal": "sky",
+   "wordAt": [
+    0.5,
+    0.7,
+    0.9,
+    1.1,
+    1.3,
+    1.5,
+    1.7000000000000002
+   ],
+   "thinkAt": 2.45,
+   "revealAt": 12.95,
+   "beats": 19.95,
+   "flash": [
+    12.95
+   ],
+   "fixAt": 13.95,
+   "explainAt": 15.45
+  },
+  {
+   "type": "spot",
+   "context": "Writing Task 1",
+   "sentence": "The number of visitors to Hoi An has [raised|risen] sharply.",
+   "bad": "raised",
+   "good": "risen",
+   "explain": "rise – rose – risen (tự tăng) • raise + tân ngữ (nâng cái gì lên)",
+   "n": "3/3",
+   "start": 45.8,
+   "pal": "lemon",
+   "wordAt": [
+    0.5,
+    0.7,
+    0.9,
+    1.1,
+    1.3,
+    1.5,
+    1.7000000000000002,
+    1.9000000000000001,
+    2.1,
+    2.3
+   ],
+   "thinkAt": 3.05,
+   "revealAt": 13.55,
+   "beats": 20.55,
+   "flash": [
+    13.55
+   ],
+   "fixAt": 14.55,
+   "explainAt": 16.05
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn tìm đúng mấy lỗi?",
+    "👇 Comment 1/3, 2/3 hay 3/3!"
+   ],
+   "start": 66.35,
+   "pal": "mint",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Sai ở đâu? – bản Tourism & Housing 🕵️ 3 lỗi collocation rất hay gặp trong bài Writing band 5.5–6.5.\nComment số lỗi bạn tìm được nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• make ❌ → cause ✅ (cause damage to + N (KHÔNG nói “make damage”))\n• afford buying ❌ → afford to buy ✅ (can't afford + to V = không đủ tiền để…)\n• raised ❌ → risen ✅ (rise – rose – risen (tự tăng) • raise + tân ngữ (nâng cái gì lên))\n🔥 Sửa câu: “House prices have raised dramatically.”",
+ "tags": "#IELTSWriting #HocIELTS",
+ "totalBeats": 72.35,
+ "audio": "v2/v2-2027-07-11-sai-o-dau-tourism-housing.mp3"
+}
