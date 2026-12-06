@@ -1,0 +1,172 @@
+{
+ "id": "v2-2027-02-25-emoji-mang-xa-hoi",
+ "date": "2027-02-25",
+ "slug": "emoji-mang-xa-hoi",
+ "series": "emoji",
+ "level": "Mind Boost",
+ "title": "Đoán cụm từ qua emoji – mạng xã hội: doomscrolling, go viral, recharge my batteries",
+ "bpm": 120,
+ "style": "latin",
+ "key": "E",
+ "seed": 58,
+ "palettes": [
+  "neon",
+  "sunset",
+  "lime",
+  "ocean"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Đoán cụm từ",
+    "qua EMOJI",
+    "chủ đề mạng xã hội"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "📱",
+   "sub": "3 cụm Gen Z dùng hằng ngày",
+   "start": 0.0,
+   "pal": "neon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "📱",
+    "🌀",
+    "😵"
+   ],
+   "answer": "doomscrolling",
+   "hint": "1 từ",
+   "think": 4,
+   "vi": "lướt mạng mãi không dừng",
+   "ex": "I spent an hour doomscrolling last night.",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "sunset",
+   "emojiAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "thinkAt": 2,
+   "revealAt": 11.0,
+   "meaningAt": 12.5,
+   "exAt": 14.0,
+   "beats": 20.0,
+   "flash": [
+    11.0
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🦠",
+    "📱",
+    "📈"
+   ],
+   "answer": "go viral",
+   "hint": "2 từ",
+   "think": 4,
+   "vi": "lan truyền chóng mặt",
+   "ex": "Her dance video went viral overnight.",
+   "exHl": "went viral",
+   "n": "2/3",
+   "start": 25.5,
+   "pal": "lime",
+   "emojiAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "thinkAt": 2,
+   "revealAt": 11.0,
+   "meaningAt": 12.5,
+   "exAt": 14.0,
+   "beats": 20.0,
+   "flash": [
+    11.0
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🔋",
+    "⚡",
+    "😌"
+   ],
+   "answer": "recharge my batteries",
+   "hint": "3 từ",
+   "think": 4.5,
+   "vi": "nạp lại năng lượng",
+   "ex": "I go hiking at weekends to recharge my batteries.",
+   "n": "3/3",
+   "start": 45.5,
+   "pal": "ocean",
+   "emojiAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "thinkAt": 2,
+   "revealAt": 12.0,
+   "meaningAt": 13.5,
+   "exAt": 15.0,
+   "beats": 21.0,
+   "flash": [
+    12.0
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "doomscrolling = lướt mạng mãi không dừng",
+    "go viral = lan truyền chóng mặt",
+    "recharge my batteries = nạp lại năng lượng"
+   ],
+   "hl": [
+    "doomscrolling",
+    "go viral",
+    "recharge my batteries"
+   ],
+   "title": "Lưu lại 3 cụm",
+   "sub": "Dùng cho Speaking, tránh Writing Task 2",
+   "start": 66.5,
+   "pal": "ocean",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5
+   ],
+   "beats": 8.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn có hay doomscrolling không? 😅",
+    "👇 Comment số câu đoán đúng!"
+   ],
+   "start": 74.5,
+   "pal": "neon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Đoán cụm từ qua EMOJI – chủ đề mạng xã hội 📱 3 cụm Gen Z dùng hằng ngày, cực hợp cho Speaking chủ đề Technology.\nComment số câu bạn đoán đúng nhé 👇 (Dùng cho Speaking, tránh Writing Task 2.)",
+ "comment": "✅ Đáp án / tóm tắt:\n📱🌀😵 doomscrolling – lướt mạng mãi không dừng\n🦠📱📈 go viral – lan truyền chóng mặt\n🔋⚡😌 recharge my batteries – nạp lại năng lượng\n🔥 Kể 1 câu về video từng “go viral” mà bạn biết!",
+ "tags": "#IELTSSpeaking #Idioms",
+ "totalBeats": 80.5,
+ "audio": "v2/v2-2027-02-25-emoji-mang-xa-hoi.mp3"
+}

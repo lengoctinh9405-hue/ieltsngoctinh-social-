@@ -1,0 +1,193 @@
+{
+ "id": "v2-2027-02-28-vietlish-mua-sam",
+ "date": "2027-02-28",
+ "slug": "vietlish-mua-sam",
+ "series": "vietlish",
+ "level": "Mind Solid",
+ "title": "Người Việt nói vs bản xứ nói – đi mua sắm",
+ "bpm": 118,
+ "style": "afro",
+ "key": "D",
+ "seed": 933,
+ "palettes": [
+  "lemon",
+  "sky",
+  "blush",
+  "cream"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Đi mua sắm",
+    "nói tiếng Anh",
+    "sao cho chuẩn?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🛍️",
+   "sub": "4 câu hay nói sai",
+   "start": 0.0,
+   "pal": "lemon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chat",
+   "bad": "Too expensive, can you discount?",
+   "good": "Could you give me a discount?",
+   "hl": [
+    "give me a discount"
+   ],
+   "note": "discount là danh từ: give somebody a discount",
+   "ex": "Do you offer a student discount?",
+   "exHl": [
+    "a student discount"
+   ],
+   "n": "1/4",
+   "start": 5.5,
+   "pal": "sky",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I want to buy one T-shirt for me.",
+   "good": "I'd like to buy a T-shirt.",
+   "hl": [
+    "I'd like to buy"
+   ],
+   "note": "I'd like… lịch sự hơn “I want…”",
+   "ex": "I'd like to try this on, please.",
+   "exHl": [
+    "I'd like to try this on"
+   ],
+   "n": "2/4",
+   "start": 17.5,
+   "pal": "blush",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "Do you have size more big?",
+   "good": "Do you have this in a bigger size?",
+   "hl": [
+    "in a bigger size"
+   ],
+   "note": "so sánh hơn: bigger • “in + size/màu”",
+   "ex": "Do you have this in blue?",
+   "exHl": [
+    "in blue"
+   ],
+   "n": "3/4",
+   "start": 29.5,
+   "pal": "cream",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I will take it this.",
+   "good": "I'll take it.",
+   "hl": [
+    "I'll take it"
+   ],
+   "note": "Chốt mua hàng: I'll take it.",
+   "ex": "It fits perfectly – I'll take it!",
+   "exHl": [
+    "I'll take it"
+   ],
+   "n": "4/4",
+   "start": 41.5,
+   "pal": "sky",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Could you give me a discount?",
+    "I'd like to buy a T-shirt.",
+    "Do you have this in a bigger size?",
+    "I'll take it."
+   ],
+   "hl": [
+    "give me a discount",
+    "I'd like to buy",
+    "in a bigger size",
+    "I'll take it"
+   ],
+   "start": 53.5,
+   "pal": "cream",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn hay mua sắm ở đâu?",
+    "👇 Comment bằng tiếng Anh nhé!"
+   ],
+   "start": 62.5,
+   "pal": "lemon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Đi mua sắm nói tiếng Anh sao cho chuẩn? 🛍️ 4 câu người Việt hay nói sai khi hỏi giá, xin giảm giá, hỏi size.\nBạn hay mua sắm ở đâu? Comment bằng tiếng Anh nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• Too expensive, can you discount? ❌ → Could you give me a discount? ✅\n• I want to buy one T-shirt for me. ❌ → I'd like to buy a T-shirt. ✅\n• Do you have size more big? ❌ → Do you have this in a bigger size? ✅\n• I will take it this. ❌ → I'll take it. ✅\n🔥 Hỏi người bán: “Có màu đen không?” bằng tiếng Anh!",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-02-28-vietlish-mua-sam.mp3"
+}

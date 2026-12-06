@@ -1,0 +1,136 @@
+{
+ "id": "v2-2027-03-02-wordle-shift-steep",
+ "date": "2027-03-02",
+ "slug": "wordle-shift-steep",
+ "series": "wordle",
+ "level": "Mind Boost",
+ "title": "Đoán từ 5 chữ kiểu Wordle: shift & steep",
+ "bpm": 124,
+ "style": "chip",
+ "key": "G",
+ "seed": 11,
+ "palettes": [
+  "lime",
+  "navy",
+  "peach",
+  "sky"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Wordle IELTS",
+    "lần 3",
+    "từ vựng Task 1!"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "🟩",
+   "sub": "Đoán từ 5 chữ qua ô màu",
+   "start": 0.0,
+   "pal": "lime",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "wordle",
+   "answer": "SHIFT",
+   "guesses": [
+    "SHIRT",
+    "SHINE"
+   ],
+   "hint": "sự chuyển dịch, thay đổi",
+   "vi": "sự chuyển dịch",
+   "ex": "There has been a shift towards remote work.",
+   "exHl": "a shift towards",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "navy",
+   "rowAt": [
+    0.75,
+    2.75
+   ],
+   "hintAt": 4.75,
+   "thinkAt": 5.5,
+   "revealAt": 16.0,
+   "beats": 24.25,
+   "flash": [
+    16.0
+   ],
+   "viAt": 18.25,
+   "exAt": 20.0
+  },
+  {
+   "type": "wordle",
+   "answer": "STEEP",
+   "guesses": [
+    "SLEEP",
+    "STEAM"
+   ],
+   "hint": "dốc, mạnh (tính từ – Task 1)",
+   "vi": "dốc, mạnh",
+   "ex": "There was a steep rise in house prices.",
+   "exHl": "a steep rise",
+   "n": "2/2",
+   "start": 29.75,
+   "pal": "peach",
+   "rowAt": [
+    0.75,
+    2.75
+   ],
+   "hintAt": 4.75,
+   "thinkAt": 5.5,
+   "revealAt": 16.0,
+   "beats": 24.25,
+   "flash": [
+    16.0
+   ],
+   "viAt": 18.25,
+   "exAt": 20.0
+  },
+  {
+   "type": "recap",
+   "items": [
+    "a shift towards + N",
+    "a steep rise / a steep fall"
+   ],
+   "hl": [
+    "a shift towards",
+    "a steep rise"
+   ],
+   "title": "Lưu lại 2 từ",
+   "start": 54.0,
+   "pal": "sky",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đoán ra ở lượt mấy?",
+    "👇 Comment đáp án nhé!"
+   ],
+   "start": 61.0,
+   "pal": "lime",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Wordle IELTS lần 3 🟩 2 từ ngắn mà “đắt” trong Writing: shift và steep.\nBạn đoán ra ở lượt mấy? Comment nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n🟩 SHIFT – sự chuyển dịch\n🟩 STEEP – dốc, mạnh\n🔥 Viết 1 câu Task 1 với “a steep fall”!",
+ "tags": "#IELTSWriting #HocIELTS",
+ "totalBeats": 67.0,
+ "audio": "v2/v2-2027-03-02-wordle-shift-steep.mp3"
+}

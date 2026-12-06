@@ -1,0 +1,136 @@
+{
+ "id": "v2-2027-03-12-wordle-youth-focus",
+ "date": "2027-03-12",
+ "slug": "wordle-youth-focus",
+ "series": "wordle",
+ "level": "Mind Boost",
+ "title": "Đoán từ 5 chữ kiểu Wordle: youth & focus",
+ "bpm": 112,
+ "style": "synthwave",
+ "key": "E",
+ "seed": 594,
+ "palettes": [
+  "neon",
+  "candy",
+  "lime",
+  "sky"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Wordle IELTS",
+    "lần 4",
+    "chủ đề giới trẻ"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "🟩",
+   "sub": "Đoán từ 5 chữ qua ô màu",
+   "start": 0.0,
+   "pal": "neon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "wordle",
+   "answer": "YOUTH",
+   "guesses": [
+    "TOUCH",
+    "SOUTH"
+   ],
+   "hint": "giới trẻ, tuổi trẻ (danh từ)",
+   "vi": "giới trẻ",
+   "ex": "Social media has a huge influence on today's youth.",
+   "exHl": "today's youth",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "candy",
+   "rowAt": [
+    0.75,
+    2.75
+   ],
+   "hintAt": 4.75,
+   "thinkAt": 5.5,
+   "revealAt": 15.0,
+   "beats": 23.25,
+   "flash": [
+    15.0
+   ],
+   "viAt": 17.25,
+   "exAt": 19.0
+  },
+  {
+   "type": "wordle",
+   "answer": "FOCUS",
+   "guesses": [
+    "FOUND",
+    "FOCAL"
+   ],
+   "hint": "tập trung (động từ / danh từ)",
+   "vi": "tập trung",
+   "ex": "I find it hard to focus with my phone nearby.",
+   "exHl": "focus",
+   "n": "2/2",
+   "start": 28.75,
+   "pal": "lime",
+   "rowAt": [
+    0.75,
+    2.75
+   ],
+   "hintAt": 4.75,
+   "thinkAt": 5.5,
+   "revealAt": 15.0,
+   "beats": 23.25,
+   "flash": [
+    15.0
+   ],
+   "viAt": 17.25,
+   "exAt": 19.0
+  },
+  {
+   "type": "recap",
+   "items": [
+    "today's youth",
+    "focus on + N / V-ing"
+   ],
+   "hl": [
+    "today's youth",
+    "focus on"
+   ],
+   "title": "Lưu lại 2 từ",
+   "start": 52.0,
+   "pal": "sky",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đoán ra ở lượt mấy?",
+    "👇 Comment đáp án nhé!"
+   ],
+   "start": 59.0,
+   "pal": "neon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Wordle IELTS lần 4 🟩 2 từ rất hay gặp khi nói về giới trẻ và việc học.\nBạn đoán ra ở lượt mấy? Comment nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n🟩 YOUTH – giới trẻ\n🟩 FOCUS – tập trung\n🔥 Viết 1 câu với “focus on”!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 65.0,
+ "audio": "v2/v2-2027-03-12-wordle-youth-focus.mp3"
+}

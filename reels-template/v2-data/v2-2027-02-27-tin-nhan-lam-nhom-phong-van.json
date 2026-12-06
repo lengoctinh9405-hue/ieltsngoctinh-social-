@@ -1,0 +1,191 @@
+{
+ "id": "v2-2027-02-27-tin-nhan-lam-nhom-phong-van",
+ "date": "2027-02-27",
+ "slug": "tin-nhan-lam-nhom-phong-van",
+ "series": "convo",
+ "level": "Mind Master",
+ "title": "Học qua tin nhắn: làm nhóm & phỏng vấn làm thêm – cụm Band 7+",
+ "bpm": 116,
+ "style": "citypop",
+ "key": "A",
+ "seed": 308,
+ "palettes": [
+  "graph",
+  "peach",
+  "forest",
+  "candy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Học qua tin nhắn",
+    "làm nhóm & phỏng vấn",
+    "cụm từ Band 7+"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "💬",
+   "sub": "Dùng được cả Speaking Part 3",
+   "start": 0.0,
+   "pal": "graph",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "convo",
+   "name": "Nhóm thuyết trình",
+   "avatar": "👥",
+   "msgs": [
+    {
+     "side": "l",
+     "text": "Has everyone finished their part of the slides?"
+    },
+    {
+     "side": "r",
+     "text": "Almost. I'm putting the finishing touches to mine.",
+     "hl": [
+      "putting the finishing touches to"
+     ]
+    },
+    {
+     "side": "l",
+     "text": "Great. Let's do a run-through before Friday.",
+     "hl": [
+      "do a run-through"
+     ]
+    },
+    {
+     "side": "r",
+     "text": "Good idea – we need to iron out any problems.",
+     "hl": [
+      "iron out"
+     ]
+    }
+   ],
+   "notes": [
+    "put the finishing touches to = hoàn thiện nốt",
+    "do a run-through = tập dượt",
+    "iron out = giải quyết (vấn đề nhỏ)"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "peach",
+   "msgAt": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "notesAt": [
+    8.25,
+    10.0,
+    11.75
+   ],
+   "beats": 16.0,
+   "flash": [
+    8.25
+   ]
+  },
+  {
+   "type": "convo",
+   "name": "Quản lý quán cà phê",
+   "avatar": "☕",
+   "msgs": [
+    {
+     "side": "l",
+     "text": "Why do you want this part-time job?"
+    },
+    {
+     "side": "r",
+     "text": "I'd like to gain some hands-on experience in customer service.",
+     "hl": [
+      "gain some hands-on experience"
+     ]
+    },
+    {
+     "side": "l",
+     "text": "Can you work flexible hours?"
+    },
+    {
+     "side": "r",
+     "text": "Yes, my timetable is fairly flexible this semester.",
+     "hl": [
+      "fairly flexible"
+     ]
+    }
+   ],
+   "notes": [
+    "hands-on experience = kinh nghiệm thực tế",
+    "fairly = khá (mức vừa phải)"
+   ],
+   "n": "2/3",
+   "start": 21.5,
+   "pal": "forest",
+   "msgAt": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "notesAt": [
+    8.25,
+    10.0
+   ],
+   "beats": 14.25,
+   "flash": [
+    8.25
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "We need to ___ a few problems before the presentation.",
+   "options": [
+    "iron out",
+    "flatten"
+   ],
+   "answer": 0,
+   "think": 4.5,
+   "explain": "iron out (problems) = giải quyết những vấn đề nhỏ",
+   "n": "3/3",
+   "start": 35.75,
+   "pal": "candy",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 12.5,
+   "explainAt": 14.0,
+   "beats": 17.5,
+   "flash": [
+    12.5
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại để dùng",
+    "👇 Comment 1 câu với “hands-on experience”"
+   ],
+   "start": 53.25,
+   "pal": "graph",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Học tiếng Anh qua tin nhắn 💬 2 tình huống quen thuộc với học sinh, sinh viên: làm nhóm thuyết trình và phỏng vấn làm thêm – toàn cụm từ Band 7+.\nComment 1 câu với “hands-on experience” nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nput the finishing touches to = hoàn thiện nốt • do a run-through = tập dượt • iron out = giải quyết (vấn đề nhỏ)\nhands-on experience = kinh nghiệm thực tế • fairly = khá (mức vừa phải)\n• We need to iron out a few problems before the presentation.\n🔥 Trả lời: “Why do you want a part-time job?” bằng 2 câu!",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 59.25,
+ "audio": "v2/v2-2027-02-27-tin-nhan-lam-nhom-phong-van.mp3"
+}

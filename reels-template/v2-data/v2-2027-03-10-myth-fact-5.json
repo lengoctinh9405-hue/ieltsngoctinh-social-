@@ -1,0 +1,133 @@
+{
+ "id": "v2-2027-03-10-myth-fact-5",
+ "date": "2027-03-10",
+ "slug": "myth-fact-5",
+ "series": "myth",
+ "level": "Mind Solid",
+ "title": "Myth hay Fact: chỉ cần luyện đề? Kết quả IELTS có giá trị 2 năm?",
+ "bpm": 120,
+ "style": "pop",
+ "key": "D",
+ "seed": 829,
+ "palettes": [
+  "lemon",
+  "navy",
+  "blush",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "MYTH",
+    "hay FACT?",
+    "2 câu hỏi về IELTS"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🤔",
+   "sub": "Đoán trước rồi xem đáp án",
+   "start": 0.0,
+   "pal": "lemon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "myth",
+   "claim": "Học IELTS chỉ cần luyện đề thật nhiều, không cần học từ vựng – ngữ pháp.",
+   "answer": "MYTH",
+   "explain": [
+    "Bài thi đánh giá năng lực ngôn ngữ thật, không chỉ kỹ năng làm đề.",
+    "Thiếu nền tảng thì luyện đề nhiều vẫn dễ chững điểm.",
+    "Nên kết hợp: học nền + luyện đề có phân tích lỗi."
+   ],
+   "source": "IELTS band descriptors",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "navy",
+   "btnAt": 2,
+   "thinkAt": 2.5,
+   "revealAt": 12.5,
+   "explainAt": [
+    14.0,
+    15.5,
+    17.0
+   ],
+   "sourceAt": 18.5,
+   "beats": 22.0,
+   "flash": [
+    12.5
+   ]
+  },
+  {
+   "type": "myth",
+   "claim": "Kết quả IELTS thường được công nhận trong vòng 2 năm.",
+   "answer": "FACT",
+   "explain": [
+    "Hầu hết trường và tổ chức chấp nhận kết quả trong 2 năm.",
+    "Một số nơi có quy định riêng – luôn kiểm tra yêu cầu nơi nộp.",
+    "Nên thi gần thời điểm nộp hồ sơ."
+   ],
+   "source": "ielts.org",
+   "n": "2/2",
+   "start": 27.5,
+   "pal": "blush",
+   "btnAt": 2,
+   "thinkAt": 2.5,
+   "revealAt": 12.5,
+   "explainAt": [
+    14.0,
+    15.5,
+    17.0
+   ],
+   "sourceAt": 18.5,
+   "beats": 22.0,
+   "flash": [
+    12.5
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Học nền + luyện đề > chỉ luyện đề",
+    "Kết quả IELTS: thường có giá trị 2 năm"
+   ],
+   "hl": [
+    "Học nền + luyện đề",
+    "2 năm"
+   ],
+   "start": 49.5,
+   "pal": "mint",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đoán đúng cả 2 không?",
+    "👇 Comment MYTH/FACT của bạn!"
+   ],
+   "start": 56.5,
+   "pal": "lemon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "MYTH hay FACT? 🤔 “Chỉ cần luyện đề là lên điểm” và “Kết quả IELTS có giá trị 2 năm” – câu nào đúng?\nĐoán trước rồi comment nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• “Học IELTS chỉ cần luyện đề thật nhiều, không cần học từ vựng – ngữ pháp.” → MYTH\n• “Kết quả IELTS thường được công nhận trong vòng 2 năm.” → FACT\n🔥 Bạn định thi IELTS vào thời điểm nào? Comment cho thầy biết nhé!",
+ "tags": "#HocIELTS #IELTS",
+ "totalBeats": 62.5,
+ "audio": "v2/v2-2027-03-10-myth-fact-5.mp3"
+}

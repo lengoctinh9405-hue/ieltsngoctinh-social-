@@ -1,0 +1,173 @@
+{
+ "id": "v2-2027-02-26-trong-am-hotel-career-event",
+ "date": "2027-02-26",
+ "slug": "trong-am-hotel-career-event",
+ "series": "stress",
+ "level": "Mind Boost",
+ "title": "Trọng âm: hotel, career, event – người Việt hay nhấn sai",
+ "bpm": 122,
+ "style": "kpop",
+ "key": "B",
+ "seed": 644,
+ "palettes": [
+  "candy",
+  "forest",
+  "peach",
+  "graph"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "3 từ",
+    "người Việt hay",
+    "nhấn sai trọng âm"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "🎙️",
+   "sub": "Sửa ngay cho Speaking",
+   "start": 0.0,
+   "pal": "candy",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "stress",
+   "think": 4,
+   "word": "hotel",
+   "vi": "khách sạn",
+   "syll": [
+    "ho",
+    "tel"
+   ],
+   "stress": 1,
+   "tip": "ho-TEL, không phải HO-tel",
+   "tipHl": [
+    "ho-TEL"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "forest",
+   "syllAt": [
+    0.75,
+    1.25
+   ],
+   "thinkAt": 2.0,
+   "revealAt": 11.0,
+   "beats": 17.5,
+   "flash": [
+    11.0
+   ],
+   "readAt": 12.0,
+   "tipAt": 13.5
+  },
+  {
+   "type": "stress",
+   "think": 4,
+   "word": "career",
+   "vi": "sự nghiệp",
+   "syll": [
+    "ca",
+    "reer"
+   ],
+   "stress": 1,
+   "tip": "ca-REER, không phải CA-reer",
+   "tipHl": [
+    "ca-REER"
+   ],
+   "n": "2/3",
+   "start": 23.0,
+   "pal": "peach",
+   "syllAt": [
+    0.75,
+    1.25
+   ],
+   "thinkAt": 2.0,
+   "revealAt": 11.0,
+   "beats": 17.5,
+   "flash": [
+    11.0
+   ],
+   "readAt": 12.0,
+   "tipAt": 13.5
+  },
+  {
+   "type": "stress",
+   "think": 4,
+   "word": "event",
+   "vi": "sự kiện",
+   "syll": [
+    "e",
+    "vent"
+   ],
+   "stress": 1,
+   "tip": "e-VENT, không phải E-vent",
+   "tipHl": [
+    "e-VENT"
+   ],
+   "n": "3/3",
+   "start": 40.5,
+   "pal": "graph",
+   "syllAt": [
+    0.75,
+    1.25
+   ],
+   "thinkAt": 2.0,
+   "revealAt": 11.0,
+   "beats": 17.5,
+   "flash": [
+    11.0
+   ],
+   "readAt": 12.0,
+   "tipAt": 13.5
+  },
+  {
+   "type": "recap",
+   "items": [
+    "ho-TEL  (hotel)",
+    "ca-REER  (career)",
+    "e-VENT  (event)"
+   ],
+   "hl": [
+    "TEL",
+    "REER",
+    "VENT"
+   ],
+   "title": "Nhớ trọng âm",
+   "start": 58.0,
+   "pal": "graph",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5
+   ],
+   "beats": 8.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn nhấn đúng mấy từ?",
+    "👇 Comment từ bạn hay đọc sai nhất!"
+   ],
+   "start": 66.0,
+   "pal": "candy",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "3 từ người Việt hay nhấn sai trọng âm nhất 🎙️ hotel, career, event – bạn đọc đúng chưa?\nComment từ bạn hay đọc sai nhất nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• hotel: ho-TEL\n• career: ca-REER\n• event: e-VENT\n🔥 Trọng âm của “percent” và “success” rơi vào âm tiết nào?",
+ "tags": "#IELTSSpeaking #PhatAm",
+ "totalBeats": 72.0,
+ "audio": "v2/v2-2027-02-26-trong-am-hotel-career-event.mp3"
+}

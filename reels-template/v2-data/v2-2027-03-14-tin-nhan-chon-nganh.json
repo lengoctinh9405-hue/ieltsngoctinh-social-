@@ -1,0 +1,214 @@
+{
+ "id": "v2-2027-03-14-tin-nhan-chon-nganh",
+ "date": "2027-03-14",
+ "slug": "tin-nhan-chon-nganh",
+ "series": "convo",
+ "level": "Mind Master",
+ "title": "Học qua tin nhắn: chọn ngành & ôn thi – cụm từ Band 7+",
+ "bpm": 116,
+ "style": "citypop",
+ "key": "B",
+ "seed": 452,
+ "palettes": [
+  "candy",
+  "forest",
+  "peach",
+  "graph"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Chọn ngành",
+    "nói tiếng Anh",
+    "như du học sinh"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🎓",
+   "sub": "2 đoạn chat – cụm từ Band 7+",
+   "start": 0.0,
+   "pal": "candy",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "convo",
+   "name": "Chị họ (sinh viên)",
+   "avatar": "👩‍🎓",
+   "msgs": [
+    {
+     "side": "l",
+     "text": "So, have you decided on your major yet?"
+    },
+    {
+     "side": "r",
+     "text": "Not yet. I'm torn between economics and IT.",
+     "hl": [
+      "I'm torn between"
+     ]
+    },
+    {
+     "side": "l",
+     "text": "Why not go for the one you're passionate about?",
+     "hl": [
+      "go for"
+     ]
+    },
+    {
+     "side": "r",
+     "text": "Good point. I'll weigh up the pros and cons first.",
+     "hl": [
+      "weigh up the pros and cons"
+     ]
+    }
+   ],
+   "notes": [
+    "be torn between A and B = phân vân giữa A và B",
+    "weigh up the pros and cons = cân nhắc ưu, nhược điểm"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "forest",
+   "msgAt": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "notesAt": [
+    8.25,
+    10.0
+   ],
+   "beats": 14.25,
+   "flash": [
+    8.25
+   ]
+  },
+  {
+   "type": "convo",
+   "name": "Bạn cùng lớp",
+   "avatar": "🧑‍💻",
+   "msgs": [
+    {
+     "side": "l",
+     "text": "Are you nervous about the entrance exam?"
+    },
+    {
+     "side": "r",
+     "text": "A bit, but I'm trying to keep things in perspective.",
+     "hl": [
+      "keep things in perspective"
+     ]
+    },
+    {
+     "side": "l",
+     "text": "Same. Let's form a study group!"
+    },
+    {
+     "side": "r",
+     "text": "Count me in!",
+     "hl": [
+      "Count me in"
+     ]
+    }
+   ],
+   "notes": [
+    "keep things in perspective = bình tĩnh, nhìn mọi việc đúng mức",
+    "Count me in! = Cho mình tham gia với!"
+   ],
+   "n": "2/3",
+   "start": 19.75,
+   "pal": "peach",
+   "msgAt": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "notesAt": [
+    8.25,
+    10.0
+   ],
+   "beats": 14.25,
+   "flash": [
+    8.25
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "I'm ___ between studying abroad and staying here.",
+   "options": [
+    "torn",
+    "tearing"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "be torn between A and B = phân vân giữa A và B",
+   "n": "3/3",
+   "start": 34.0,
+   "pal": "graph",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 11.5,
+   "explainAt": 13.0,
+   "beats": 16.5,
+   "flash": [
+    11.5
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "I'm torn between A and B",
+    "weigh up the pros and cons",
+    "keep things in perspective",
+    "Count me in!"
+   ],
+   "hl": [
+    "torn between",
+    "weigh up the pros and cons",
+    "keep things in perspective",
+    "Count me in"
+   ],
+   "title": "Lưu lại 4 cụm 🎓",
+   "start": 50.5,
+   "pal": "graph",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đang phân vân ngành nào?",
+    "👇 Comment bằng câu “I'm torn between…”"
+   ],
+   "start": 59.5,
+   "pal": "candy",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Chọn ngành, ôn thi – nói bằng tiếng Anh như du học sinh 🎓 2 đoạn chat với toàn cụm từ Band 7+.\nBạn đang phân vân ngành nào? Comment bằng câu “I'm torn between…” nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nbe torn between A and B = phân vân giữa A và B • weigh up the pros and cons = cân nhắc ưu, nhược điểm\nkeep things in perspective = bình tĩnh, nhìn mọi việc đúng mức • Count me in! = Cho mình tham gia với!\n• I'm torn between studying abroad and staying here.\n🔥 Trả lời “What do you plan to study at university?” bằng 2 câu!",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 65.5,
+ "audio": "v2/v2-2027-03-14-tin-nhan-chon-nganh.mp3"
+}

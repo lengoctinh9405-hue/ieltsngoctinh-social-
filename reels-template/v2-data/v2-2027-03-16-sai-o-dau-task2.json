@@ -1,0 +1,146 @@
+{
+ "id": "v2-2027-03-16-sai-o-dau-task2",
+ "date": "2027-03-16",
+ "slug": "sai-o-dau-task2",
+ "series": "spot",
+ "level": "Mind Boost",
+ "title": "Sai ở đâu? take measures, should be encouraged, many reasons",
+ "bpm": 118,
+ "style": "funk",
+ "key": "F",
+ "seed": 110,
+ "palettes": [
+  "sky",
+  "sunset",
+  "mint",
+  "lemon"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Sai ở đâu?",
+    "bản Writing Task 2",
+    "4 giây mỗi câu"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🕵️",
+   "sub": "Lỗi collocation & ngữ pháp",
+   "start": 0.0,
+   "pal": "sky",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "spot",
+   "context": "Writing Task 2",
+   "sentence": "The government should [make|take] measures to reduce pollution.",
+   "bad": "make",
+   "good": "take",
+   "explain": "take measures (KHÔNG nói make measures)",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "sunset",
+   "wordAt": [
+    0.5,
+    0.7,
+    0.9,
+    1.1,
+    1.3,
+    1.5,
+    1.7000000000000002,
+    1.9000000000000001
+   ],
+   "thinkAt": 2.6500000000000004,
+   "revealAt": 12.65,
+   "beats": 19.65,
+   "flash": [
+    12.65
+   ],
+   "fixAt": 13.65,
+   "explainAt": 15.15
+  },
+  {
+   "type": "spot",
+   "context": "Writing Task 2",
+   "sentence": "Children should be [encourage|encouraged] to read more.",
+   "bad": "encourage",
+   "good": "encouraged",
+   "explain": "should be + V3 (câu bị động)",
+   "n": "2/3",
+   "start": 25.15,
+   "pal": "mint",
+   "wordAt": [
+    0.5,
+    0.7,
+    0.9,
+    1.1,
+    1.3,
+    1.5,
+    1.7000000000000002
+   ],
+   "thinkAt": 2.45,
+   "revealAt": 12.45,
+   "beats": 19.45,
+   "flash": [
+    12.45
+   ],
+   "fixAt": 13.45,
+   "explainAt": 14.95
+  },
+  {
+   "type": "spot",
+   "context": "Writing Task 2",
+   "sentence": "There are [much|many] reasons for this trend.",
+   "bad": "much",
+   "good": "many",
+   "explain": "reasons đếm được → many",
+   "n": "3/3",
+   "start": 44.599999999999994,
+   "pal": "lemon",
+   "wordAt": [
+    0.5,
+    0.7,
+    0.9,
+    1.1,
+    1.3,
+    1.5,
+    1.7000000000000002
+   ],
+   "thinkAt": 2.45,
+   "revealAt": 12.45,
+   "beats": 19.45,
+   "flash": [
+    12.45
+   ],
+   "fixAt": 13.45,
+   "explainAt": 14.95
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn tìm đúng mấy lỗi?",
+    "👇 Comment 1/3, 2/3 hay 3/3!"
+   ],
+   "start": 64.05,
+   "pal": "sky",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Sai ở đâu? – bản Writing Task 2 🕵️ 3 lỗi collocation và ngữ pháp rất hay gặp trong bài band 5.5–6.5.\nComment số lỗi bạn tìm được nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• make ❌ → take ✅ (take measures (KHÔNG nói make measures))\n• encourage ❌ → encouraged ✅ (should be + V3 (câu bị động))\n• much ❌ → many ✅ (reasons đếm được → many)\n🔥 Sửa câu: “We should do more efforts to protect the environment.”",
+ "tags": "#IELTSWriting #HocIELTS",
+ "totalBeats": 70.05,
+ "audio": "v2/v2-2027-03-16-sai-o-dau-task2.mp3"
+}

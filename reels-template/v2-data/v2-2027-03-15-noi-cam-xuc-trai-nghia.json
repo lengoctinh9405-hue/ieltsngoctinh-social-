@@ -1,0 +1,176 @@
+{
+ "id": "v2-2027-03-15-noi-cam-xuc-trai-nghia",
+ "date": "2027-03-15",
+ "slug": "noi-cam-xuc-trai-nghia",
+ "series": "match",
+ "level": "Mind Solid",
+ "title": "Nối từ: tính từ cảm xúc & cặp trái nghĩa",
+ "bpm": 112,
+ "style": "afro",
+ "key": "D",
+ "seed": 338,
+ "palettes": [
+  "lime",
+  "ocean",
+  "candy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Nối từ",
+    "trong 4 giây",
+    "dễ mà dễ nhầm!"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🧩",
+   "sub": "Cảm xúc + từ trái nghĩa",
+   "start": 0.0,
+   "pal": "lime",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "match",
+   "title": "Tính từ chỉ cảm xúc",
+   "pairs": [
+    [
+     "nervous",
+     "lo lắng, hồi hộp"
+    ],
+    [
+     "proud",
+     "tự hào"
+    ],
+    [
+     "relieved",
+     "nhẹ nhõm"
+    ],
+    [
+     "confused",
+     "bối rối"
+    ]
+   ],
+   "order": [
+    2,
+    0,
+    3,
+    1
+   ],
+   "note": "I was so relieved when I passed the test.",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "ocean",
+   "leftAt": [
+    0.75,
+    1.15,
+    1.55,
+    1.9500000000000002
+   ],
+   "rightAt": [
+    2.55,
+    2.95,
+    3.35,
+    3.7500000000000004
+   ],
+   "thinkAt": 4.5,
+   "revealAt": 14.0,
+   "beats": 23.0,
+   "flash": [
+    14.0
+   ],
+   "lineAt": [
+    14.0,
+    14.75,
+    15.5,
+    16.25
+   ],
+   "noteAt": 17.75
+  },
+  {
+   "type": "match",
+   "title": "Cặp từ trái nghĩa",
+   "leftLabel": "TỪ",
+   "rightLabel": "TRÁI NGHĨA",
+   "pairs": [
+    [
+     "increase",
+     "decrease"
+    ],
+    [
+     "cheap",
+     "expensive"
+    ],
+    [
+     "rural",
+     "urban"
+    ],
+    [
+     "ancient",
+     "modern"
+    ]
+   ],
+   "order": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "note": "rural (nông thôn) ↔ urban (thành thị) – dùng nhiều trong Writing",
+   "n": "2/2",
+   "start": 28.5,
+   "pal": "candy",
+   "leftAt": [
+    0.75,
+    1.15,
+    1.55,
+    1.9500000000000002
+   ],
+   "rightAt": [
+    2.55,
+    2.95,
+    3.35,
+    3.7500000000000004
+   ],
+   "thinkAt": 4.5,
+   "revealAt": 14.0,
+   "beats": 23.0,
+   "flash": [
+    14.0
+   ],
+   "lineAt": [
+    14.0,
+    14.75,
+    15.5,
+    16.25
+   ],
+   "noteAt": 17.75
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn nối đúng mấy cặp?",
+    "👇 Comment số cặp đúng!"
+   ],
+   "start": 51.5,
+   "pal": "lime",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Nối từ trong 4 giây 🧩 Tính từ chỉ cảm xúc và cặp từ trái nghĩa – dễ mà vẫn nhiều bạn nhầm.\nComment số cặp bạn nối đúng nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nnervous = lo lắng, hồi hộp • proud = tự hào • relieved = nhẹ nhõm • confused = bối rối\nincrease = decrease • cheap = expensive • rural = urban • ancient = modern\n🔥 Kể 1 lần bạn thấy “relieved” bằng 1 câu tiếng Anh!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 57.5,
+ "audio": "v2/v2-2027-03-15-noi-cam-xuc-trai-nghia.mp3"
+}

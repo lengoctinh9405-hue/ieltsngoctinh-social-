@@ -1,0 +1,162 @@
+{
+ "id": "v2-2027-03-08-8-3-ai-noi-dung",
+ "date": "2027-03-08",
+ "slug": "8-3-ai-noi-dung",
+ "series": "versus",
+ "level": "Mind Boost",
+ "title": "8/3: chúc mừng bằng tiếng Anh – ai nói chuẩn?",
+ "bpm": 120,
+ "style": "latin",
+ "key": "F",
+ "seed": 644,
+ "palettes": [
+  "valentine",
+  "cream",
+  "candy",
+  "blush"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "8/3",
+    "chúc mừng bằng tiếng Anh",
+    "ai nói chuẩn?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "💐",
+   "sub": "3 câu dùng ngay hôm nay",
+   "start": 0.0,
+   "pal": "valentine",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "versus",
+   "q": "Chúc mừng Ngày Quốc tế Phụ nữ",
+   "a": {
+    "name": "Tuấn",
+    "emoji": "👦",
+    "text": "Happy Women's Day! Thank you for everything you do."
+   },
+   "b": {
+    "name": "Đạt",
+    "emoji": "🧑",
+    "text": "Happy Women Day! Thanks for all thing you do."
+   },
+   "answer": "a",
+   "explain": "Women's Day (có ’s) • everything you do",
+   "ex": "Happy International Women's Day, Mum!",
+   "exHl": [
+    "International Women's Day"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "cream",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 13.5,
+   "beats": 19.5,
+   "flash": [
+    13.5
+   ],
+   "explainAt": 15.0,
+   "exAt": 17.0
+  },
+  {
+   "type": "versus",
+   "q": "Tặng quà cho mẹ",
+   "a": {
+    "name": "Vy",
+    "emoji": "👧",
+    "text": "This is a gift small for you."
+   },
+   "b": {
+    "name": "Khang",
+    "emoji": "👦",
+    "text": "This is a small gift for you."
+   },
+   "answer": "b",
+   "explain": "Tính từ đứng TRƯỚC danh từ: a small gift",
+   "n": "2/3",
+   "start": 25.0,
+   "pal": "candy",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 13.5,
+   "beats": 18.0,
+   "flash": [
+    13.5
+   ],
+   "explainAt": 15.0,
+   "exAt": 17.0
+  },
+  {
+   "type": "versus",
+   "q": "Khen cô giáo",
+   "a": {
+    "name": "Minh",
+    "emoji": "🧑",
+    "text": "You're such an inspiring teacher!"
+   },
+   "b": {
+    "name": "Lan",
+    "emoji": "👩",
+    "text": "You're such an inspired teacher!"
+   },
+   "answer": "a",
+   "explain": "inspiring = truyền cảm hứng cho người khác",
+   "ex": "Her speech was truly inspiring.",
+   "exHl": [
+    "inspiring"
+   ],
+   "n": "3/3",
+   "start": 43.0,
+   "pal": "blush",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 13.5,
+   "beats": 19.5,
+   "flash": [
+    13.5
+   ],
+   "explainAt": 15.0,
+   "exAt": 17.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Happy Women's Day! 💐",
+    "👇 Comment lời chúc bằng tiếng Anh"
+   ],
+   "start": 62.5,
+   "pal": "valentine",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Chúc mừng 8/3 bằng tiếng Anh – ai nói chuẩn? 💐 3 câu dùng được ngay hôm nay để chúc mẹ, chúc cô, chúc bạn.\nComment lời chúc của bạn bằng tiếng Anh nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• Đúng: Tuấn – “Happy Women's Day! Thank you for everything you do.” (Women's Day (có ’s) • everything you do)\n• Đúng: Khang – “This is a small gift for you.” (Tính từ đứng TRƯỚC danh từ: a small gift)\n• Đúng: Minh – “You're such an inspiring teacher!” (inspiring = truyền cảm hứng cho người khác)\n🔥 Viết 1 lời chúc 8/3 cho mẹ bằng tiếng Anh!",
+ "tags": "#TiengAnhGiaoTiep #WomensDay",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-03-08-8-3-ai-noi-dung.mp3"
+}

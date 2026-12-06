@@ -1,0 +1,179 @@
+{
+ "id": "v2-2027-03-06-tier-list-big-show",
+ "date": "2027-03-06",
+ "slug": "tier-list-big-show",
+ "series": "tier",
+ "level": "Mind Boost",
+ "title": "Tier list: thay cho “big” và “show” (Task 1)",
+ "bpm": 124,
+ "style": "kpop",
+ "key": "B",
+ "seed": 453,
+ "palettes": [
+  "candy",
+  "retro",
+  "graph",
+  "peach"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Tier list",
+    "“big” & “show”",
+    "lên hạng S thế nào?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🏆",
+   "sub": "Từ vựng Writing",
+   "start": 0.0,
+   "pal": "candy",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "tier",
+   "title": "Thay cho “big”",
+   "items": [
+    {
+     "t": "big",
+     "tier": "C"
+    },
+    {
+     "t": "large",
+     "tier": "B"
+    },
+    {
+     "t": "huge",
+     "tier": "B"
+    },
+    {
+     "t": "massive",
+     "tier": "B"
+    },
+    {
+     "t": "enormous",
+     "tier": "A",
+     "vi": "khổng lồ"
+    },
+    {
+     "t": "vast",
+     "tier": "A",
+     "vi": "rộng lớn (diện tích, số lượng)"
+    },
+    {
+     "t": "substantial",
+     "tier": "S",
+     "vi": "đáng kể (số lượng)"
+    }
+   ],
+   "note": "a substantial increase = mức tăng đáng kể (Task 1)",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "retro",
+   "itemAt": [
+    1.5,
+    3.25,
+    5.0,
+    6.75,
+    8.5,
+    10.25,
+    12.0
+   ],
+   "noteAt": 14.25,
+   "beats": 18.75
+  },
+  {
+   "type": "tier",
+   "title": "Thay cho “show” (câu mở bài Task 1)",
+   "items": [
+    {
+     "t": "shows",
+     "tier": "C"
+    },
+    {
+     "t": "illustrates",
+     "tier": "B"
+    },
+    {
+     "t": "presents",
+     "tier": "B"
+    },
+    {
+     "t": "compares",
+     "tier": "A",
+     "vi": "khi có từ 2 nhóm trở lên"
+    },
+    {
+     "t": "provides a breakdown of",
+     "tier": "S",
+     "vi": "phân tích chi tiết"
+    }
+   ],
+   "note": "The chart illustrates… / The table compares…",
+   "n": "2/3",
+   "start": 24.25,
+   "pal": "graph",
+   "itemAt": [
+    1.5,
+    3.25,
+    5.0,
+    6.75,
+    8.5
+   ],
+   "noteAt": 10.75,
+   "beats": 15.25
+  },
+  {
+   "type": "choice",
+   "q": "The table ___ the number of visitors to three museums.",
+   "options": [
+    "illustrates",
+    "is illustrating"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "Mô tả biểu đồ → dùng hiện tại đơn",
+   "n": "3/3",
+   "start": 39.5,
+   "pal": "peach",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 12.5,
+   "explainAt": 14.0,
+   "beats": 17.5,
+   "flash": [
+    12.5
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại tier list này",
+    "👇 Comment câu mở bài Task 1 của bạn"
+   ],
+   "start": 57.0,
+   "pal": "candy",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Tier list từ thay thế cho “big” và “show” 🏆 Câu mở bài Task 1 của bạn đang ở hạng C hay hạng S?\nComment câu mở bài Task 1 của bạn nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nS: substantial | A: enormous, vast | B: large, huge, massive | C: big\nS: provides a breakdown of | A: compares | B: illustrates, presents | C: shows\n• The table illustrates the number of visitors to three museums.\n🔥 Viết câu mở bài cho biểu đồ cột về số học sinh 3 trường!",
+ "tags": "#IELTSWriting #HocIELTS",
+ "totalBeats": 63.0,
+ "audio": "v2/v2-2027-03-06-tier-list-big-show.mp3"
+}

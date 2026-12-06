@@ -1,0 +1,193 @@
+{
+ "id": "v2-2027-03-09-vietlish-band-65",
+ "date": "2027-03-09",
+ "slug": "vietlish-band-65",
+ "series": "vietlish",
+ "level": "Mind Master",
+ "title": "Người Việt nói vs bản xứ nói – 4 lỗi band 6.5 vẫn mắc",
+ "bpm": 118,
+ "style": "funk",
+ "key": "G",
+ "seed": 360,
+ "palettes": [
+  "mint",
+  "peach",
+  "sky",
+  "lemon"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "4 lỗi",
+    "band 6.5",
+    "vẫn hay mắc"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🧐",
+   "sub": "Tinh tế mà mất điểm",
+   "start": 0.0,
+   "pal": "mint",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chat",
+   "bad": "I'm very appreciate your help.",
+   "good": "I really appreciate your help.",
+   "hl": [
+    "really appreciate"
+   ],
+   "note": "appreciate là động từ → không cần “am”",
+   "ex": "I'd appreciate it if you could reply soon.",
+   "exHl": [
+    "I'd appreciate it if"
+   ],
+   "n": "1/4",
+   "start": 5.5,
+   "pal": "peach",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "It's not easy for me to make friend.",
+   "good": "It's not easy for me to make friends.",
+   "hl": [
+    "make friends"
+   ],
+   "note": "make friends (luôn số nhiều)",
+   "ex": "I made friends quickly at university.",
+   "exHl": [
+    "made friends"
+   ],
+   "n": "2/4",
+   "start": 17.5,
+   "pal": "sky",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I want a job which related with IT.",
+   "good": "I want a job related to IT.",
+   "hl": [
+    "related to"
+   ],
+   "note": "related TO something",
+   "ex": "She studies something related to marketing.",
+   "exHl": [
+    "related to"
+   ],
+   "n": "3/4",
+   "start": 29.5,
+   "pal": "lemon",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "More people concern about their health.",
+   "good": "More people are concerned about their health.",
+   "hl": [
+    "are concerned about"
+   ],
+   "note": "be concerned about = lo lắng về",
+   "ex": "Many parents are concerned about screen time.",
+   "exHl": [
+    "are concerned about"
+   ],
+   "n": "4/4",
+   "start": 41.5,
+   "pal": "peach",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "I really appreciate your help.",
+    "It's not easy for me to make friends.",
+    "I want a job related to IT.",
+    "More people are concerned about their health."
+   ],
+   "hl": [
+    "really appreciate",
+    "make friends",
+    "related to",
+    "are concerned about"
+   ],
+   "start": 53.5,
+   "pal": "lemon",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn mắc lỗi nào?",
+    "👇 Comment số câu cho thầy biết!"
+   ],
+   "start": 62.5,
+   "pal": "mint",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "4 lỗi tinh tế mà người band 6.5 vẫn hay mắc 🧐 Nghe qua tưởng đúng nhưng giám khảo thấy ngay!\nBạn mắc lỗi nào? Comment số câu 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• I'm very appreciate your help. ❌ → I really appreciate your help. ✅\n• It's not easy for me to make friend. ❌ → It's not easy for me to make friends. ✅\n• I want a job which related with IT. ❌ → I want a job related to IT. ✅\n• More people concern about their health. ❌ → More people are concerned about their health. ✅\n🔥 Sửa câu: “I'm interesting in a job related with design.”",
+ "tags": "#IELTSSpeaking #IELTSWriting",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-03-09-vietlish-band-65.mp3"
+}

@@ -1,0 +1,151 @@
+{
+ "id": "v2-2027-03-03-xep-hang-band-2",
+ "date": "2027-03-03",
+ "slug": "xep-hang-band-2",
+ "series": "rank",
+ "level": "Mind Boost",
+ "title": "Xếp hạng Band: câu Task 1 & câu trả lời Speaking",
+ "bpm": 112,
+ "style": "pop",
+ "key": "C",
+ "seed": 846,
+ "palettes": [
+  "peach",
+  "graph",
+  "mint",
+  "navy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Xếp hạng Band",
+    "lần 2",
+    "câu nào điểm cao nhất?"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "🏅",
+   "sub": "Đoán trước rồi xem đáp án",
+   "start": 0.0,
+   "pal": "peach",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "rank",
+   "question": "Câu mô tả số liệu Task 1 – xếp thấp → cao",
+   "items": [
+    {
+     "t": "The sales go up from 20 to 40.",
+     "band": "5",
+     "why": "sai thì, thiếu đơn vị"
+    },
+    {
+     "t": "Sales went up from 20 to 40 units.",
+     "band": "6",
+     "why": "đúng nhưng đơn giản"
+    },
+    {
+     "t": "Sales doubled from 20 to 40 units over the period.",
+     "band": "7",
+     "why": "từ chính xác, gọn",
+     "hl": [
+      "doubled",
+      "over the period"
+     ]
+    }
+   ],
+   "order": [
+    1,
+    2,
+    0
+   ],
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "graph",
+   "itemAt": [
+    1.25,
+    2.0,
+    2.75
+   ],
+   "thinkAt": 3.75,
+   "revealAt": 14.25,
+   "beats": 22.75,
+   "flash": [
+    14.25
+   ],
+   "whyAt": 15.75
+  },
+  {
+   "type": "rank",
+   "question": "“What do you do in your free time?”",
+   "items": [
+    {
+     "t": "I play game and sleep.",
+     "band": "4.5",
+     "why": "sai ngữ pháp, quá ngắn"
+    },
+    {
+     "t": "In my free time, I usually play video games.",
+     "band": "6",
+     "why": "đúng, rõ ràng"
+    },
+    {
+     "t": "I'm really into strategy games – they help me unwind after school.",
+     "band": "7",
+     "why": "tự nhiên, có lý do",
+     "hl": [
+      "I'm really into",
+      "unwind"
+     ]
+    }
+   ],
+   "order": [
+    2,
+    0,
+    1
+   ],
+   "n": "2/2",
+   "start": 28.25,
+   "pal": "mint",
+   "itemAt": [
+    1.25,
+    2.0,
+    2.75
+   ],
+   "thinkAt": 3.75,
+   "revealAt": 14.25,
+   "beats": 22.75,
+   "flash": [
+    14.25
+   ],
+   "whyAt": 15.75
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn xếp đúng không?",
+    "👇 Comment thứ tự của bạn!"
+   ],
+   "start": 51.0,
+   "pal": "peach",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Xếp hạng Band – lần 2 🏅 1 câu mô tả số liệu Task 1 và 1 câu trả lời Speaking Part 1: câu nào điểm cao nhất?\nComment thứ tự bạn đoán nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nBand 5: The sales go up from 20 to 40. → Band 6: Sales went up from 20 to 40 units. → Band 7: Sales doubled from 20 to 40 units over the period.\nBand 4.5: I play game and sleep. → Band 6: In my free time, I usually play video games. → Band 7: I'm really into strategy games – they help me unwind after school.\n🔥 Nâng cấp câu “I like music very much.” lên Band 7!",
+ "tags": "#IELTSWriting #IELTSSpeaking",
+ "totalBeats": 57.0,
+ "audio": "v2/v2-2027-03-03-xep-hang-band-2.mp3"
+}

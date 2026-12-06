@@ -1,0 +1,174 @@
+{
+ "id": "v2-2027-03-01-noi-cum-tu-idioms-collocation",
+ "date": "2027-03-01",
+ "slug": "noi-cum-tu-idioms-collocation",
+ "series": "match",
+ "level": "Mind Boost",
+ "title": "Nối cụm từ: idioms thời gian & collocation Task 2",
+ "bpm": 112,
+ "style": "amapiano",
+ "key": "F",
+ "seed": 413,
+ "palettes": [
+  "ocean",
+  "candy",
+  "lime"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Nối cụm từ",
+    "với nghĩa",
+    "4 giây thôi!"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🔗",
+   "sub": "Idioms Speaking + collocation Writing",
+   "start": 0.0,
+   "pal": "ocean",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "match",
+   "title": "Idioms (Speaking)",
+   "pairs": [
+    [
+     "in the nick of time",
+     "vừa kịp lúc"
+    ],
+    [
+     "around the clock",
+     "suốt ngày đêm"
+    ],
+    [
+     "from scratch",
+     "từ con số 0"
+    ],
+    [
+     "on the spot",
+     "ngay tại chỗ"
+    ]
+   ],
+   "order": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "note": "I learned to code from scratch.",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "candy",
+   "leftAt": [
+    0.75,
+    1.15,
+    1.55,
+    1.9500000000000002
+   ],
+   "rightAt": [
+    2.55,
+    2.95,
+    3.35,
+    3.7500000000000004
+   ],
+   "thinkAt": 4.5,
+   "revealAt": 14.0,
+   "beats": 23.0,
+   "flash": [
+    14.0
+   ],
+   "lineAt": [
+    14.0,
+    14.75,
+    15.5,
+    16.25
+   ],
+   "noteAt": 17.75
+  },
+  {
+   "type": "match",
+   "title": "Collocation (Writing Task 2)",
+   "pairs": [
+    [
+     "pose a threat",
+     "gây ra mối đe doạ"
+    ],
+    [
+     "raise awareness",
+     "nâng cao nhận thức"
+    ],
+    [
+     "meet the demand",
+     "đáp ứng nhu cầu"
+    ],
+    [
+     "bridge the gap",
+     "thu hẹp khoảng cách"
+    ]
+   ],
+   "order": [
+    2,
+    0,
+    3,
+    1
+   ],
+   "note": "raise awareness of + vấn đề",
+   "n": "2/2",
+   "start": 28.5,
+   "pal": "lime",
+   "leftAt": [
+    0.75,
+    1.15,
+    1.55,
+    1.9500000000000002
+   ],
+   "rightAt": [
+    2.55,
+    2.95,
+    3.35,
+    3.7500000000000004
+   ],
+   "thinkAt": 4.5,
+   "revealAt": 14.0,
+   "beats": 23.0,
+   "flash": [
+    14.0
+   ],
+   "lineAt": [
+    14.0,
+    14.75,
+    15.5,
+    16.25
+   ],
+   "noteAt": 17.75
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn nối đúng mấy cặp?",
+    "👇 Comment số cặp đúng!"
+   ],
+   "start": 51.5,
+   "pal": "ocean",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Nối cụm từ với nghĩa 🔗 4 idioms về thời gian cho Speaking và 4 collocation “ăn điểm” cho Writing Task 2.\nComment số cặp bạn nối đúng nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nin the nick of time = vừa kịp lúc • around the clock = suốt ngày đêm • from scratch = từ con số 0 • on the spot = ngay tại chỗ\npose a threat = gây ra mối đe doạ • raise awareness = nâng cao nhận thức • meet the demand = đáp ứng nhu cầu • bridge the gap = thu hẹp khoảng cách\n🔥 Viết 1 câu Task 2 với “raise awareness of”!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 57.5,
+ "audio": "v2/v2-2027-03-01-noi-cum-tu-idioms-collocation.mp3"
+}
