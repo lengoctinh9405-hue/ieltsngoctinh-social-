@@ -1,0 +1,150 @@
+{
+ "id": "v2-2027-10-05-top5-tu-noi-nguyen-nhan-ket-qua",
+ "date": "2027-10-05",
+ "slug": "top5-tu-noi-nguyen-nhan-ket-qua",
+ "series": "top5",
+ "level": "Mind Master",
+ "title": "Top 5 từ nối nguyên nhân – kết quả cho Task 2 Band 7+",
+ "bpm": 120,
+ "style": "funk",
+ "key": "A",
+ "seed": 6,
+ "palettes": [
+  "retro",
+  "cream",
+  "forest"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Thay “so” & “because”",
+    "bằng 5 từ nối",
+    "Band 7+"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🔗",
+   "sub": "Chủ đề Economy & Transport",
+   "start": 0.0,
+   "pal": "retro",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "top5",
+   "title": "5 từ nối nguyên nhân – kết quả",
+   "items": [
+    {
+     "t": "Consequently, …",
+     "sub": "→ do đó, kết quả là…"
+    },
+    {
+     "t": "Hence, …",
+     "sub": "→ vì thế (trang trọng)"
+    },
+    {
+     "t": "Owing to + N, …",
+     "sub": "→ do, bởi vì…"
+    },
+    {
+     "t": "This, in turn, …",
+     "sub": "→ điều này, đến lượt nó, lại…"
+    },
+    {
+     "t": "…, thereby + V-ing",
+     "sub": "→ qua đó, nhờ đó…"
+    }
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "cream",
+   "itemAt": [
+    1.5,
+    4.0,
+    6.5,
+    9.0,
+    11.5
+   ],
+   "beats": 15.5,
+   "flash": [
+    11.5
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Bus fares were cut, ___ encouraging more people to leave their cars at home.",
+   "options": [
+    "thereby",
+    "therefore"
+   ],
+   "answer": 0,
+   "think": 4.5,
+   "explain": "thereby + V-ing = qua đó (nối kết quả ngay trong câu)",
+   "n": "2/3",
+   "start": 21.0,
+   "pal": "forest",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 13.0,
+   "explainAt": 14.5,
+   "beats": 18.0,
+   "flash": [
+    13.0
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "___ rising rents, many young workers live far from the city centre.",
+   "options": [
+    "Owing to",
+    "Because"
+   ],
+   "answer": 0,
+   "think": 4.5,
+   "explain": "Owing to + danh từ • Because + mệnh đề",
+   "n": "3/3",
+   "start": 39.0,
+   "pal": "cream",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 13.0,
+   "explainAt": 14.5,
+   "beats": 18.0,
+   "flash": [
+    13.0
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại cho Writing Task 2",
+    "👇 Comment 1 câu với “This, in turn, …”"
+   ],
+   "start": 57.0,
+   "pal": "retro",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Bài Task 2 toàn “so” và “because”? 🔗 5 từ nối nguyên nhân – kết quả giúp lập luận mạch lạc, chặt chẽ như bài Band 7+.\nComment 1 câu với “This, in turn, …” nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nConsequently, … → do đó, kết quả là… • Hence, … → vì thế (trang trọng) • Owing to + N, … → do, bởi vì… • This, in turn, … → điều này, đến lượt nó, lại… • …, thereby + V-ing → qua đó, nhờ đó…\n• Bus fares were cut, thereby encouraging more people to leave their cars at home.\n• Owing to rising rents, many young workers live far from the city centre.\n🔥 Viết 2 câu về giá nhà, nối bằng “This, in turn, …”!",
+ "tags": "#IELTSWriting #HocIELTS",
+ "totalBeats": 63.0,
+ "audio": "v2/v2-2027-10-05-top5-tu-noi-nguyen-nhan-ket-qua.mp3"
+}

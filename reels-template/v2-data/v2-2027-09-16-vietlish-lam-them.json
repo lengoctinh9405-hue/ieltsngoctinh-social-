@@ -1,0 +1,193 @@
+{
+ "id": "v2-2027-09-16-vietlish-lam-them",
+ "date": "2027-09-16",
+ "slug": "vietlish-lam-them",
+ "series": "vietlish",
+ "level": "Mind Solid",
+ "title": "Người Việt nói vs bản xứ nói – kể về việc làm thêm",
+ "bpm": 118,
+ "style": "funk",
+ "key": "B",
+ "seed": 351,
+ "palettes": [
+  "sunset",
+  "mint",
+  "lemon",
+  "sky"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Kể về việc làm thêm",
+    "4 lỗi",
+    "ai cũng từng mắc"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "☕",
+   "sub": "Speaking Part 1 – Work",
+   "start": 0.0,
+   "pal": "sunset",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chat",
+   "bad": "I make part-time at a café.",
+   "good": "I work part-time at a café.",
+   "hl": [
+    "work part-time"
+   ],
+   "note": "work part-time = làm bán thời gian (không dùng make)",
+   "ex": "My sister works part-time at a bookshop.",
+   "exHl": [
+    "works part-time"
+   ],
+   "n": "1/4",
+   "start": 5.5,
+   "pal": "mint",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "My boss is very kindly.",
+   "good": "My boss is very kind.",
+   "hl": [
+    "very kind"
+   ],
+   "note": "be + tính từ (kind), không dùng trạng từ",
+   "ex": "My colleagues are really friendly.",
+   "exHl": [
+    "really friendly"
+   ],
+   "n": "2/4",
+   "start": 17.5,
+   "pal": "lemon",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I get salary 3 million a month.",
+   "good": "I earn 3 million dong a month.",
+   "hl": [
+    "earn 3 million dong"
+   ],
+   "note": "earn + số tiền = kiếm được",
+   "ex": "She earns about 30,000 dong an hour.",
+   "exHl": [
+    "earns"
+   ],
+   "n": "3/4",
+   "start": 29.5,
+   "pal": "sky",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "Work part-time help me a lot.",
+   "good": "Working part-time helps me a lot.",
+   "hl": [
+    "Working part-time helps"
+   ],
+   "note": "V-ing làm chủ ngữ + động từ số ít",
+   "ex": "Saving money is harder than I thought.",
+   "exHl": [
+    "Saving money is"
+   ],
+   "n": "4/4",
+   "start": 41.5,
+   "pal": "mint",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "I work part-time at a café.",
+    "My boss is very kind.",
+    "I earn 3 million dong a month.",
+    "Working part-time helps me a lot."
+   ],
+   "hl": [
+    "work part-time",
+    "very kind",
+    "earn 3 million dong",
+    "Working part-time helps"
+   ],
+   "start": 53.5,
+   "pal": "sky",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đang làm thêm ở đâu?",
+    "👇 Comment bằng tiếng Anh nhé!"
+   ],
+   "start": 62.5,
+   "pal": "sunset",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Kể về việc làm thêm bằng tiếng Anh – 4 lỗi ai cũng từng mắc ☕ Sửa ngay để trả lời Speaking Part 1 chủ đề Work cho chuẩn.\nBạn đang làm thêm ở đâu? Comment bằng tiếng Anh nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• I make part-time at a café. ❌ → I work part-time at a café. ✅\n• My boss is very kindly. ❌ → My boss is very kind. ✅\n• I get salary 3 million a month. ❌ → I earn 3 million dong a month. ✅\n• Work part-time help me a lot. ❌ → Working part-time helps me a lot. ✅\n🔥 Trả lời “Do you have a part-time job?” bằng 2 câu!",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-09-16-vietlish-lam-them.mp3"
+}

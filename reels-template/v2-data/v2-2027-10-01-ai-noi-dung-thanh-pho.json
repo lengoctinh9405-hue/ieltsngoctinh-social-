@@ -1,0 +1,166 @@
+{
+ "id": "v2-2027-10-01-ai-noi-dung-thanh-pho",
+ "date": "2027-10-01",
+ "slug": "ai-noi-dung-thanh-pho",
+ "series": "versus",
+ "level": "Mind Solid",
+ "title": "Ai nói chuẩn hơn? wait for, live in, by motorbike",
+ "bpm": 118,
+ "style": "afro",
+ "key": "B",
+ "seed": 450,
+ "palettes": [
+  "sky",
+  "lime",
+  "blush",
+  "peach"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Ai nói",
+    "chuẩn hơn?",
+    "bản thành phố"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🏙️",
+   "sub": "3 lỗi cơ bản rất hay gặp",
+   "start": 0.0,
+   "pal": "sky",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "versus",
+   "q": "Hẹn bạn ở trạm xe buýt",
+   "a": {
+    "name": "Khoa",
+    "emoji": "👦",
+    "text": "I'll wait you at the bus stop."
+   },
+   "b": {
+    "name": "Mai",
+    "emoji": "👧",
+    "text": "I'll wait for you at the bus stop."
+   },
+   "answer": "b",
+   "explain": "wait FOR somebody = đợi ai",
+   "ex": "Don't wait for me – I'm running late.",
+   "exHl": [
+    "wait for me"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "lime",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 13.5,
+   "beats": 19.5,
+   "flash": [
+    13.5
+   ],
+   "explainAt": 15.0,
+   "exAt": 17.0
+  },
+  {
+   "type": "versus",
+   "q": "Giới thiệu nơi sống",
+   "a": {
+    "name": "Nam",
+    "emoji": "🧑",
+    "text": "I live in Ho Chi Minh City."
+   },
+   "b": {
+    "name": "Hà",
+    "emoji": "👩",
+    "text": "I live at Ho Chi Minh City."
+   },
+   "answer": "a",
+   "explain": "in + thành phố / quốc gia",
+   "ex": "My cousin lives in Da Nang.",
+   "exHl": [
+    "lives in"
+   ],
+   "n": "2/3",
+   "start": 25.0,
+   "pal": "blush",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 13.5,
+   "beats": 19.5,
+   "flash": [
+    13.5
+   ],
+   "explainAt": 15.0,
+   "exAt": 17.0
+  },
+  {
+   "type": "versus",
+   "q": "Kể cách đi học",
+   "a": {
+    "name": "Long",
+    "emoji": "👦",
+    "text": "I go to school by my motorbike."
+   },
+   "b": {
+    "name": "Thư",
+    "emoji": "👧",
+    "text": "I go to school by motorbike."
+   },
+   "answer": "b",
+   "explain": "by + phương tiện (không có my / the)",
+   "ex": "My dad goes to work on his motorbike.",
+   "exHl": [
+    "on his motorbike"
+   ],
+   "n": "3/3",
+   "start": 44.5,
+   "pal": "peach",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 13.5,
+   "beats": 19.5,
+   "flash": [
+    13.5
+   ],
+   "explainAt": 15.0,
+   "exAt": 17.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn chọn đúng mấy câu?",
+    "👇 Comment đáp án nhé!"
+   ],
+   "start": 64.0,
+   "pal": "sky",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Ai nói chuẩn hơn? – bản thành phố 🏙️ Hẹn bạn, giới thiệu nơi sống, kể cách đi học: 3 lỗi cơ bản rất hay gặp.\nComment đáp án của bạn nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• Đúng: Mai – “I'll wait for you at the bus stop.” (wait FOR somebody = đợi ai)\n• Đúng: Nam – “I live in Ho Chi Minh City.” (in + thành phố / quốc gia)\n• Đúng: Thư – “I go to school by motorbike.” (by + phương tiện (không có my / the))\n🔥 Nhắn bạn: “Mình đợi bạn ở cổng trường nhé!” bằng tiếng Anh!",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 70.0,
+ "audio": "v2/v2-2027-10-01-ai-noi-dung-thanh-pho.mp3"
+}

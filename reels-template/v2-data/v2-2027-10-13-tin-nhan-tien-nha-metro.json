@@ -1,0 +1,214 @@
+{
+ "id": "v2-2027-10-13-tin-nhan-tien-nha-metro",
+ "date": "2027-10-13",
+ "slug": "tin-nhan-tien-nha-metro",
+ "series": "convo",
+ "level": "Mind Boost",
+ "title": "Học qua tin nhắn: tiền nhà tăng & đi làm bằng metro",
+ "bpm": 116,
+ "style": "latin",
+ "key": "C",
+ "seed": 134,
+ "palettes": [
+  "graph",
+  "candy",
+  "forest",
+  "peach"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Tiền nhà tăng,",
+    "đi làm bằng metro",
+    "nói tiếng Anh sao?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🚇",
+   "sub": "2 đoạn chat – cụm từ Band 6.5+",
+   "start": 0.0,
+   "pal": "graph",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "convo",
+   "name": "Bạn cùng phòng",
+   "avatar": "🧑",
+   "msgs": [
+    {
+     "side": "l",
+     "text": "Our rent is going up by 10% next month."
+    },
+    {
+     "side": "r",
+     "text": "Seriously? That's going to stretch our budget.",
+     "hl": [
+      "stretch our budget"
+     ]
+    },
+    {
+     "side": "l",
+     "text": "Shall we divide the bills more evenly then?",
+     "hl": [
+      "divide the bills more evenly"
+     ]
+    },
+    {
+     "side": "r",
+     "text": "Good idea – let's sit down and work it out.",
+     "hl": [
+      "work it out"
+     ]
+    }
+   ],
+   "notes": [
+    "stretch the budget = làm ngân sách eo hẹp",
+    "work it out = tính toán, tìm cách giải quyết"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "candy",
+   "msgAt": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "notesAt": [
+    8.25,
+    10.0
+   ],
+   "beats": 14.25,
+   "flash": [
+    8.25
+   ]
+  },
+  {
+   "type": "convo",
+   "name": "Đồng nghiệp",
+   "avatar": "👩‍💻",
+   "msgs": [
+    {
+     "side": "l",
+     "text": "Are you driving to work tomorrow?"
+    },
+    {
+     "side": "r",
+     "text": "No, I'll take the metro – it saves me the hassle of parking.",
+     "hl": [
+      "saves me the hassle of"
+     ]
+    },
+    {
+     "side": "l",
+     "text": "Is it reliable?"
+    },
+    {
+     "side": "r",
+     "text": "Pretty much – and I can read during my commute.",
+     "hl": [
+      "during my commute"
+     ]
+    }
+   ],
+   "notes": [
+    "save sb the hassle of + V-ing = đỡ cho ai cái phiền…",
+    "commute = quãng đường đi làm hằng ngày"
+   ],
+   "n": "2/3",
+   "start": 19.75,
+   "pal": "forest",
+   "msgAt": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "notesAt": [
+    8.25,
+    10.0
+   ],
+   "beats": 14.25,
+   "flash": [
+    8.25
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Taking the metro saves me the hassle ___ parking.",
+   "options": [
+    "of finding",
+    "to find"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "save sb the hassle of + V-ing",
+   "n": "3/3",
+   "start": 34.0,
+   "pal": "peach",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 11.5,
+   "explainAt": 13.0,
+   "beats": 16.5,
+   "flash": [
+    11.5
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "stretch our budget",
+    "work it out",
+    "It saves me the hassle of parking.",
+    "during my commute"
+   ],
+   "hl": [
+    "stretch our budget",
+    "work it out",
+    "saves me the hassle of",
+    "during my commute"
+   ],
+   "title": "Lưu lại 4 cụm 🚇",
+   "start": 50.5,
+   "pal": "peach",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại để dùng",
+    "👇 Comment: bạn đi học/đi làm bằng gì?"
+   ],
+   "start": 59.5,
+   "pal": "graph",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Tiền nhà tăng, đi làm bằng metro – nói bằng tiếng Anh sao cho tự nhiên? 🚇 2 đoạn chat với bạn cùng phòng và đồng nghiệp, toàn cụm Band 6.5+.\nBạn đi học, đi làm bằng gì? Comment bằng tiếng Anh nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nstretch the budget = làm ngân sách eo hẹp • work it out = tính toán, tìm cách giải quyết\nsave sb the hassle of + V-ing = đỡ cho ai cái phiền… • commute = quãng đường đi làm hằng ngày\n• Taking the metro saves me the hassle of finding parking.\n🔥 Viết 1 câu với “It saves me the hassle of…”!",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 65.5,
+ "audio": "v2/v2-2027-10-13-tin-nhan-tien-nha-metro.mp3"
+}

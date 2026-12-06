@@ -1,0 +1,151 @@
+{
+ "id": "v2-2027-10-17-xep-hang-band-di-lai-lam-them",
+ "date": "2027-10-17",
+ "slug": "xep-hang-band-di-lai-lam-them",
+ "series": "rank",
+ "level": "Mind Boost",
+ "title": "Xếp hạng Band: “How do you get to school?” & câu Task 2 về làm thêm",
+ "bpm": 112,
+ "style": "pop",
+ "key": "D",
+ "seed": 863,
+ "palettes": [
+  "peach",
+  "graph",
+  "mint",
+  "navy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Xếp hạng Band",
+    "lần này khó hơn",
+    "câu nào điểm cao nhất?"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "🏅",
+   "sub": "Đoán trước rồi xem đáp án",
+   "start": 0.0,
+   "pal": "peach",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "rank",
+   "question": "“How do you usually get to school?”",
+   "items": [
+    {
+     "t": "I go by motorbike, it is fast.",
+     "band": "5",
+     "why": "đơn giản, nối câu sai"
+    },
+    {
+     "t": "I usually ride my motorbike because it's faster than the bus.",
+     "band": "6",
+     "why": "đúng, có lý do"
+    },
+    {
+     "t": "I mostly ride my motorbike – it lets me weave through traffic and get there within fifteen minutes.",
+     "band": "7",
+     "why": "tự nhiên, cụm từ sinh động",
+     "hl": [
+      "weave through traffic",
+      "within fifteen minutes"
+     ]
+    }
+   ],
+   "order": [
+    2,
+    0,
+    1
+   ],
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "graph",
+   "itemAt": [
+    1.25,
+    2.0,
+    2.75
+   ],
+   "thinkAt": 3.75,
+   "revealAt": 14.25,
+   "beats": 22.75,
+   "flash": [
+    14.25
+   ],
+   "whyAt": 15.75
+  },
+  {
+   "type": "rank",
+   "question": "Câu Task 2 về sinh viên đi làm thêm",
+   "items": [
+    {
+     "t": "Students should not work part time because it is bad.",
+     "band": "5",
+     "why": "chung chung, thiếu lý do"
+    },
+    {
+     "t": "Working part-time can negatively affect students' academic performance.",
+     "band": "6.5",
+     "why": "rõ ràng, đúng collocation"
+    },
+    {
+     "t": "While part-time work can foster independence, long hours may jeopardise students' academic performance.",
+     "band": "7.5",
+     "why": "cân bằng, từ vựng chính xác",
+     "hl": [
+      "foster independence",
+      "jeopardise"
+     ]
+    }
+   ],
+   "order": [
+    1,
+    2,
+    0
+   ],
+   "n": "2/2",
+   "start": 28.25,
+   "pal": "mint",
+   "itemAt": [
+    1.25,
+    2.0,
+    2.75
+   ],
+   "thinkAt": 3.75,
+   "revealAt": 14.25,
+   "beats": 22.75,
+   "flash": [
+    14.25
+   ],
+   "whyAt": 15.75
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn xếp đúng không?",
+    "👇 Comment thứ tự của bạn!"
+   ],
+   "start": 51.0,
+   "pal": "peach",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Xếp hạng Band – lần này khó hơn 🏅 1 câu Speaking Part 1 về đi lại và 1 câu Task 2 về sinh viên làm thêm: câu nào điểm cao nhất?\nComment thứ tự bạn đoán nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nBand 5: I go by motorbike, it is fast. → Band 6: I usually ride my motorbike because it's faster than the bus. → Band 7: I mostly ride my motorbike – it lets me weave through traffic and get there within fifteen minutes.\nBand 5: Students should not work part time because it is bad. → Band 6.5: Working part-time can negatively affect students' academic performance. → Band 7.5: While part-time work can foster independence, long hours may jeopardise students' academic performance.\n🔥 Nâng cấp câu “I go to school by bus.” lên Band 7!",
+ "tags": "#IELTSSpeaking #IELTSWriting",
+ "totalBeats": 57.0,
+ "audio": "v2/v2-2027-10-17-xep-hang-band-di-lai-lam-them.mp3"
+}

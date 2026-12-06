@@ -1,0 +1,192 @@
+{
+ "id": "v2-2027-10-18-pov-task2-work",
+ "date": "2027-10-18",
+ "slug": "pov-task2-work",
+ "series": "pov",
+ "level": "Mind Boost",
+ "title": "POV: bài Task 2 chủ đề Work toàn “good job”, “much money” – 7 cụm nâng cấp",
+ "bpm": 112,
+ "style": "funk",
+ "key": "F",
+ "seed": 187,
+ "palettes": [
+  "blush",
+  "neon",
+  "cream",
+  "sunset"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "POV:",
+    "bài Task 2 chủ đề Work",
+    "toàn từ “quốc dân”"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "😵",
+   "sub": "Nâng cấp ngay 7 cụm",
+   "start": 0.0,
+   "pal": "blush",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "pov",
+   "pov": "Bạn đọc lại bài Task 2 chủ đề Work và thấy…",
+   "emoji": "😵",
+   "items": [
+    "good job",
+    "much money",
+    "many jobs",
+    "big company",
+    "work hard",
+    "lose job"
+   ],
+   "punch": "Giám khảo: 😐",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "neon",
+   "emojiAt": 1.5,
+   "itemAt": [
+    2.5,
+    3.25,
+    4.0,
+    4.75,
+    5.5,
+    6.25
+   ],
+   "punchAt": 8.0,
+   "beats": 11.5,
+   "flash": [
+    0
+   ]
+  },
+  {
+   "type": "swap",
+   "title": "Nâng cấp ngay 👇",
+   "rows": [
+    {
+     "bad": "good job",
+     "good": "a rewarding career",
+     "vi": "sự nghiệp đáng giá"
+    },
+    {
+     "bad": "much money",
+     "good": "a decent income",
+     "vi": "thu nhập khá"
+    },
+    {
+     "bad": "many jobs",
+     "good": "employment opportunities",
+     "vi": "cơ hội việc làm"
+    },
+    {
+     "bad": "big company",
+     "good": "a major firm",
+     "vi": "công ty lớn"
+    }
+   ],
+   "ex": "Big cities offer more employment opportunities and a decent income.",
+   "exHl": [
+    "employment opportunities",
+    "a decent income"
+   ],
+   "n": "2/3",
+   "start": 17.0,
+   "pal": "cream",
+   "rowAt": [
+    1.0,
+    4.5,
+    8.0,
+    11.5
+   ],
+   "goodAt": [
+    2.0,
+    5.5,
+    9.0,
+    12.5
+   ],
+   "exAt": 15.5,
+   "beats": 20.0,
+   "flash": [
+    2.0,
+    5.5,
+    9.0,
+    12.5
+   ]
+  },
+  {
+   "type": "swap",
+   "title": "Thêm 3 cụm nữa 🔥",
+   "rows": [
+    {
+     "bad": "work hard",
+     "good": "put in long hours",
+     "vi": "làm việc nhiều giờ"
+    },
+    {
+     "bad": "lose job",
+     "good": "be made redundant",
+     "vi": "bị cắt giảm, mất việc"
+    },
+    {
+     "bad": "get higher position",
+     "good": "be promoted",
+     "vi": "được thăng chức"
+    }
+   ],
+   "ex": "She put in long hours and was promoted within a year.",
+   "exHl": [
+    "put in long hours",
+    "was promoted"
+   ],
+   "n": "3/3",
+   "start": 37.0,
+   "pal": "sunset",
+   "rowAt": [
+    1.0,
+    4.5,
+    8.0
+   ],
+   "goodAt": [
+    2.0,
+    5.5,
+    9.0
+   ],
+   "exAt": 12.0,
+   "beats": 16.5,
+   "flash": [
+    2.0,
+    5.5,
+    9.0
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại để bớt từ “quốc dân”",
+    "👇 Comment 1 câu dùng từ mới nhé!"
+   ],
+   "start": 53.5,
+   "pal": "blush",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "POV: đọc lại bài Task 2 chủ đề Work và thấy toàn “good job”, “much money” 😵 7 cụm nâng cấp giúp bài viết chính xác và tự nhiên hơn.\nLưu lại và comment 1 câu dùng từ mới để thầy sửa nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\ngood job → a rewarding career • much money → a decent income • many jobs → employment opportunities • big company → a major firm\nwork hard → put in long hours • lose job → be made redundant • get higher position → be promoted\n🔥 Thay “get more money” bằng 1 cụm tự nhiên hơn!",
+ "tags": "#IELTSWriting #HocIELTS",
+ "totalBeats": 59.5,
+ "audio": "v2/v2-2027-10-18-pov-task2-work.mp3"
+}

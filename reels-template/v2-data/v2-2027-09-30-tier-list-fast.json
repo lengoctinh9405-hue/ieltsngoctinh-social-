@@ -1,0 +1,174 @@
+{
+ "id": "v2-2027-09-30-tier-list-fast",
+ "date": "2027-09-30",
+ "slug": "tier-list-fast",
+ "series": "tier",
+ "level": "Mind Master",
+ "title": "Tier list: thay cho “fast” – tốc độ & nhịp sống đô thị",
+ "bpm": 120,
+ "style": "kpop",
+ "key": "G",
+ "seed": 697,
+ "palettes": [
+  "graph",
+  "retro",
+  "peach",
+  "neon"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Tier list",
+    "“fast”",
+    "lên hạng S thế nào?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "⚡",
+   "sub": "Chủ đề Urban life – Band 7+",
+   "start": 0.0,
+   "pal": "graph",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "tier",
+   "title": "Thay cho “fast”",
+   "items": [
+    {
+     "t": "fast",
+     "tier": "C"
+    },
+    {
+     "t": "quick",
+     "tier": "C"
+    },
+    {
+     "t": "rapid",
+     "tier": "B"
+    },
+    {
+     "t": "speedy",
+     "tier": "B"
+    },
+    {
+     "t": "swift",
+     "tier": "A",
+     "vi": "nhanh chóng, kịp thời (phản ứng)"
+    },
+    {
+     "t": "at a breakneck pace",
+     "tier": "S",
+     "vi": "với tốc độ chóng mặt"
+    }
+   ],
+   "note": "swift action = hành động kịp thời",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "retro",
+   "itemAt": [
+    1.5,
+    3.25,
+    5.0,
+    6.75,
+    8.5,
+    10.25
+   ],
+   "noteAt": 12.5,
+   "beats": 17.0
+  },
+  {
+   "type": "tier",
+   "title": "Thay cho “fast life” (nhịp sống)",
+   "items": [
+    {
+     "t": "fast life",
+     "tier": "C"
+    },
+    {
+     "t": "busy life",
+     "tier": "B"
+    },
+    {
+     "t": "a fast-paced lifestyle",
+     "tier": "A",
+     "vi": "lối sống nhịp độ nhanh"
+    },
+    {
+     "t": "a relentless pace of life",
+     "tier": "A",
+     "vi": "nhịp sống không ngơi nghỉ"
+    },
+    {
+     "t": "a frenetic pace of life",
+     "tier": "S",
+     "vi": "nhịp sống cuồng quay"
+    }
+   ],
+   "note": "Cities are expanding at a breakneck pace.",
+   "n": "2/3",
+   "start": 22.5,
+   "pal": "peach",
+   "itemAt": [
+    1.5,
+    3.25,
+    5.0,
+    6.75,
+    8.5
+   ],
+   "noteAt": 10.75,
+   "beats": 15.25
+  },
+  {
+   "type": "choice",
+   "q": "The government took ___ action to reduce congestion.",
+   "options": [
+    "swift",
+    "swiftly"
+   ],
+   "answer": 0,
+   "think": 4.5,
+   "explain": "Trước danh từ (action) dùng tính từ → swift action",
+   "n": "3/3",
+   "start": 37.75,
+   "pal": "neon",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 13.0,
+   "explainAt": 14.5,
+   "beats": 18.0,
+   "flash": [
+    13.0
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại tier list này",
+    "👇 Comment 1 câu với “a frenetic pace of life”"
+   ],
+   "start": 55.75,
+   "pal": "graph",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Tier list cách thay “fast” ⚡ Từ “fast life” hạng C lên “a frenetic pace of life” hạng S – cực hợp cho Task 2 chủ đề Urban life.\nComment 1 câu với “a fast-paced lifestyle” nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nS: at a breakneck pace | A: swift | B: rapid, speedy | C: fast, quick\nS: a frenetic pace of life | A: a fast-paced lifestyle, a relentless pace of life | B: busy life | C: fast life\n• The government took swift action to reduce congestion.\n🔥 Viết 1 câu Task 2 với “at a breakneck pace”!",
+ "tags": "#IELTSWriting #HocIELTS",
+ "totalBeats": 61.75,
+ "audio": "v2/v2-2027-09-30-tier-list-fast.mp3"
+}

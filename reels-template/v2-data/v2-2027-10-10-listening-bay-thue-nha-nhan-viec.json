@@ -1,0 +1,186 @@
+{
+ "id": "v2-2027-10-10-listening-bay-thue-nha-nhan-viec",
+ "date": "2027-10-10",
+ "slug": "listening-bay-thue-nha-nhan-viec",
+ "series": "listening",
+ "level": "Mind Master",
+ "title": "Bẫy Listening: “all the bills… but” & ngày bắt đầu bị đổi",
+ "bpm": 116,
+ "style": "pop",
+ "key": "D",
+ "seed": 488,
+ "palettes": [
+  "navy",
+  "cream",
+  "lemon",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Nghe thấy rồi",
+    "mà vẫn sai?",
+    "2 bẫy Listening Band 7+"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🎧",
+   "sub": "Đọc lời thoại – đoán đáp án",
+   "start": 0.0,
+   "pal": "navy",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "evidence",
+   "label": "LISTENING • BẪY “BUT”",
+   "mode": "transcript",
+   "lines": [
+    {
+     "who": "A",
+     "name": "Agent",
+     "text": "The rent is £850 a month, and that includes all the bills."
+    },
+    {
+     "who": "B",
+     "name": "Student",
+     "text": "Great – so the internet is covered too?"
+    },
+    {
+     "who": "A",
+     "name": "Agent",
+     "text": "Well, water and electricity are, but you'd need to arrange your own internet."
+    }
+   ],
+   "question": "Which is NOT included in the rent?",
+   "options": [
+    "Water",
+    "Electricity",
+    "Internet"
+   ],
+   "answer": 2,
+   "evidence": "arrange your own internet",
+   "trap": "includes all the bills",
+   "explain": "“all the bills” bị sửa lại bằng “but you'd need to arrange your own internet”.",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "cream",
+   "lineAt": [
+    0.5,
+    1.75,
+    3.0
+   ],
+   "qAt": 4.75,
+   "optAt": [
+    5.5,
+    5.9,
+    6.3
+   ],
+   "thinkAt": 6.75,
+   "revealAt": 16.25,
+   "explainAt": 17.75,
+   "beats": 23.25,
+   "flash": [
+    16.25
+   ]
+  },
+  {
+   "type": "evidence",
+   "label": "LISTENING • BẪY ĐỔI NGÀY",
+   "mode": "transcript",
+   "lines": [
+    {
+     "who": "A",
+     "name": "Manager",
+     "text": "We'd like you to start on the 3rd of March."
+    },
+    {
+     "who": "B",
+     "name": "Candidate",
+     "text": "Actually, I've got exams until the 5th."
+    },
+    {
+     "who": "A",
+     "name": "Manager",
+     "text": "No problem – let's make it the 8th instead."
+    }
+   ],
+   "question": "When will the candidate start work?",
+   "options": [
+    "3rd March",
+    "5th March",
+    "8th March"
+   ],
+   "answer": 2,
+   "evidence": "let's make it the 8th instead",
+   "trap": "the 3rd of March",
+   "explain": "Ngày 3 là kế hoạch cũ, ngày 5 là ngày thi xong; chốt lại: the 8th instead.",
+   "n": "2/2",
+   "start": 28.75,
+   "pal": "lemon",
+   "lineAt": [
+    0.5,
+    1.75,
+    3.0
+   ],
+   "qAt": 4.75,
+   "optAt": [
+    5.5,
+    5.9,
+    6.3
+   ],
+   "thinkAt": 6.75,
+   "revealAt": 16.25,
+   "explainAt": 17.75,
+   "beats": 23.25,
+   "flash": [
+    16.25
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Bẫy “but”: all the bills… but…",
+    "Bẫy đổi ngày: Actually… / … instead"
+   ],
+   "hl": [
+    "but",
+    "instead"
+   ],
+   "title": "Nhớ 2 bẫy này",
+   "start": 52.0,
+   "pal": "mint",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn có bị “lừa” không?",
+    "👇 Comment đáp án 2 câu nhé!"
+   ],
+   "start": 59.0,
+   "pal": "navy",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Nghe thấy đáp án rồi mà vẫn sai? 🎧 2 bẫy Listening hay gặp: “all the bills… but…” và ngày hẹn bị đổi phút chót.\nĐọc lời thoại, đoán trước rồi comment đáp án nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• Which is NOT included in the rent? → Internet (“all the bills” bị sửa lại bằng “but you'd need to arrange your own internet”.)\n• When will the candidate start work? → 8th March (Ngày 3 là kế hoạch cũ, ngày 5 là ngày thi xong; chốt lại: the 8th instead.)\n🔥 Bạn từng mắc bẫy “but” trong Listening chưa? Kể thầy nghe nhé!",
+ "tags": "#IELTSListening #HocIELTS",
+ "totalBeats": 65.0,
+ "audio": "v2/v2-2027-10-10-listening-bay-thue-nha-nhan-viec.mp3"
+}

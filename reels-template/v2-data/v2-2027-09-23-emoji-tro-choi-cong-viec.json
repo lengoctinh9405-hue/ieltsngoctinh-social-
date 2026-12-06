@@ -1,0 +1,174 @@
+{
+ "id": "v2-2027-09-23-emoji-tro-choi-cong-viec",
+ "date": "2027-09-23",
+ "slug": "emoji-tro-choi-cong-viec",
+ "series": "emoji",
+ "level": "Mind Boost",
+ "title": "Đoán cụm từ qua emoji – trò chơi & công việc: move the goalposts, call the shots, lay your cards on the table",
+ "bpm": 120,
+ "style": "latin",
+ "key": "B",
+ "seed": 268,
+ "palettes": [
+  "grape",
+  "lemon",
+  "ocean",
+  "blush"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Đoán thành ngữ",
+    "qua EMOJI",
+    "bản trò chơi 🎲"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🃏",
+   "sub": "3 cụm nghe là thấy “pro”",
+   "start": 0.0,
+   "pal": "grape",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🥅",
+    "➡️",
+    "😤"
+   ],
+   "answer": "move the goalposts",
+   "hint": "3 từ",
+   "think": 4.5,
+   "vi": "đổi luật, đổi yêu cầu giữa chừng",
+   "ex": "Our boss keeps moving the goalposts on this project.",
+   "exHl": "moving the goalposts",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "lemon",
+   "emojiAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "thinkAt": 2,
+   "revealAt": 12.0,
+   "meaningAt": 13.5,
+   "exAt": 15.0,
+   "beats": 21.0,
+   "flash": [
+    12.0
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "📣",
+    "🎯",
+    "👔"
+   ],
+   "answer": "call the shots",
+   "hint": "3 từ",
+   "think": 4.5,
+   "vi": "nắm quyền quyết định",
+   "ex": "At my part-time job, the manager calls the shots.",
+   "exHl": "calls the shots",
+   "n": "2/3",
+   "start": 26.5,
+   "pal": "ocean",
+   "emojiAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "thinkAt": 2,
+   "revealAt": 12.0,
+   "meaningAt": 13.5,
+   "exAt": 15.0,
+   "beats": 21.0,
+   "flash": [
+    12.0
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🃏",
+    "⬇️",
+    "😇"
+   ],
+   "answer": "lay your cards on the table",
+   "hint": "6 từ",
+   "think": 4.5,
+   "vi": "nói thẳng, thật lòng",
+   "ex": "Let me lay my cards on the table: I need more time.",
+   "exHl": "lay my cards on the table",
+   "n": "3/3",
+   "start": 47.5,
+   "pal": "blush",
+   "emojiAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "thinkAt": 2,
+   "revealAt": 12.0,
+   "meaningAt": 13.5,
+   "exAt": 15.0,
+   "beats": 21.0,
+   "flash": [
+    12.0
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "move the goalposts = đổi luật, đổi yêu cầu giữa chừng",
+    "call the shots = nắm quyền quyết định",
+    "lay your cards on the table = nói thẳng, thật lòng"
+   ],
+   "hl": [
+    "move the goalposts",
+    "call the shots",
+    "lay your cards on the table"
+   ],
+   "title": "Lưu lại 3 cụm",
+   "sub": "Dùng cho Speaking, tránh Writing Task 2",
+   "start": 68.5,
+   "pal": "blush",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5
+   ],
+   "beats": 8.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đoán đúng mấy câu? 🎲",
+    "👇 Comment số câu nhé!"
+   ],
+   "start": 76.5,
+   "pal": "grape",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Đoán thành ngữ qua EMOJI – bản trò chơi 🎲 3 cụm nghe là thấy “pro”, rất hợp kể chuyện làm nhóm, đi làm.\nComment số câu bạn đoán đúng nhé 👇 (Dùng cho Speaking, tránh Writing Task 2.)",
+ "comment": "✅ Đáp án / tóm tắt:\n🥅➡️😤 move the goalposts – đổi luật, đổi yêu cầu giữa chừng\n📣🎯👔 call the shots – nắm quyền quyết định\n🃏⬇️😇 lay your cards on the table – nói thẳng, thật lòng\n🔥 Ở nhà bạn, ai là người “calls the shots”? Trả lời bằng 1 câu!",
+ "tags": "#IELTSSpeaking #Idioms",
+ "totalBeats": 82.5,
+ "audio": "v2/v2-2027-09-23-emoji-tro-choi-cong-viec.mp3"
+}

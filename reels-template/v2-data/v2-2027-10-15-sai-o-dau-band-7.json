@@ -1,0 +1,154 @@
+{
+ "id": "v2-2027-10-15-sai-o-dau-band-7",
+ "date": "2027-10-15",
+ "slug": "sai-o-dau-band-7",
+ "series": "spot",
+ "level": "Mind Master",
+ "title": "Sai ở đâu? Giả định cách, the more… the worse, which – lỗi band 7",
+ "bpm": 124,
+ "style": "dance",
+ "key": "G",
+ "seed": 91,
+ "palettes": [
+  "mint",
+  "sunset",
+  "sky",
+  "lemon"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Sai ở đâu?",
+    "bản Band 7+",
+    "khó nhất từ trước!"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🧐",
+   "sub": "Lỗi tinh tế người giỏi vẫn mắc",
+   "start": 0.0,
+   "pal": "mint",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "spot",
+   "context": "Writing Task 2",
+   "sentence": "It is essential that every worker [receives|receive] fair pay.",
+   "bad": "receives",
+   "good": "receive",
+   "explain": "It is essential that + S + V nguyên mẫu (giả định cách)",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "sunset",
+   "wordAt": [
+    0.5,
+    0.7,
+    0.9,
+    1.1,
+    1.3,
+    1.5,
+    1.7000000000000002,
+    1.9000000000000001,
+    2.1
+   ],
+   "thinkAt": 2.85,
+   "revealAt": 13.35,
+   "beats": 20.35,
+   "flash": [
+    13.35
+   ],
+   "fixAt": 14.35,
+   "explainAt": 15.85
+  },
+  {
+   "type": "spot",
+   "context": "Writing Task 2",
+   "sentence": "The more cars there are, [worse|the_worse] the air quality becomes.",
+   "bad": "worse",
+   "good": "the worse",
+   "explain": "The more…, the + so sánh hơn… (càng… càng…)",
+   "n": "2/3",
+   "start": 25.85,
+   "pal": "sky",
+   "wordAt": [
+    0.5,
+    0.7,
+    0.9,
+    1.1,
+    1.3,
+    1.5,
+    1.7000000000000002,
+    1.9000000000000001,
+    2.1,
+    2.3
+   ],
+   "thinkAt": 3.05,
+   "revealAt": 13.55,
+   "beats": 20.55,
+   "flash": [
+    13.55
+   ],
+   "fixAt": 14.55,
+   "explainAt": 16.05
+  },
+  {
+   "type": "spot",
+   "context": "Writing Task 2",
+   "sentence": "The new metro line, [that|which] opened last year, has eased congestion.",
+   "bad": "that",
+   "good": "which",
+   "explain": "Mệnh đề không xác định (có dấu phẩy) → which, không dùng that",
+   "n": "3/3",
+   "start": 46.400000000000006,
+   "pal": "lemon",
+   "wordAt": [
+    0.5,
+    0.7,
+    0.9,
+    1.1,
+    1.3,
+    1.5,
+    1.7000000000000002,
+    1.9000000000000001,
+    2.1,
+    2.3,
+    2.5
+   ],
+   "thinkAt": 3.25,
+   "revealAt": 13.75,
+   "beats": 20.75,
+   "flash": [
+    13.75
+   ],
+   "fixAt": 14.75,
+   "explainAt": 16.25
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn tìm đúng mấy lỗi?",
+    "👇 Comment 1/3, 2/3 hay 3/3!"
+   ],
+   "start": 67.15,
+   "pal": "mint",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Sai ở đâu? – bản Band 7+ 🧐 3 lỗi tinh tế mà người viết giỏi vẫn mắc: giả định cách, “The more…, the…” và mệnh đề có dấu phẩy.\nComment số lỗi bạn tìm được nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• receives ❌ → receive ✅ (It is essential that + S + V nguyên mẫu (giả định cách))\n• worse ❌ → the worse ✅ (The more…, the + so sánh hơn… (càng… càng…))\n• that ❌ → which ✅ (Mệnh đề không xác định (có dấu phẩy) → which, không dùng that)\n🔥 Hoàn thành câu: “The longer people commute, ___.”",
+ "tags": "#IELTSWriting #HocIELTS",
+ "totalBeats": 73.15,
+ "audio": "v2/v2-2027-10-15-sai-o-dau-band-7.mp3"
+}

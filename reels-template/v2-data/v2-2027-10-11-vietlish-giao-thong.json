@@ -1,0 +1,193 @@
+{
+ "id": "v2-2027-10-11-vietlish-giao-thong",
+ "date": "2027-10-11",
+ "slug": "vietlish-giao-thong",
+ "series": "vietlish",
+ "level": "Mind Solid",
+ "title": "Người Việt nói vs bản xứ nói – thành phố & đi lại",
+ "bpm": 118,
+ "style": "funk",
+ "key": "F",
+ "seed": 922,
+ "palettes": [
+  "mint",
+  "peach",
+  "sky",
+  "lemon"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Kể về thành phố",
+    "nói tiếng Anh",
+    "sao cho đúng?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🛵",
+   "sub": "4 lỗi rất hay gặp",
+   "start": 0.0,
+   "pal": "mint",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chat",
+   "bad": "My city is very crowd.",
+   "good": "My city is very crowded.",
+   "hl": [
+    "very crowded"
+   ],
+   "note": "crowd là danh từ → crowded (tính từ)",
+   "ex": "The market is always crowded at weekends.",
+   "exHl": [
+    "crowded"
+   ],
+   "n": "1/4",
+   "start": 5.5,
+   "pal": "peach",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "My city has a lot of motorbike.",
+   "good": "My city has a lot of motorbikes.",
+   "hl": [
+    "a lot of motorbikes"
+   ],
+   "note": "a lot of + danh từ đếm được số nhiều",
+   "ex": "There are a lot of food stalls on my street.",
+   "exHl": [
+    "a lot of food stalls"
+   ],
+   "n": "2/4",
+   "start": 17.5,
+   "pal": "sky",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "My house is near the school about 2 km.",
+   "good": "My house is about 2 km from the school.",
+   "hl": [
+    "about 2 km from"
+   ],
+   "note": "khoảng cách: số km + from + nơi chốn",
+   "ex": "The airport is 7 km from the city centre.",
+   "exHl": [
+    "7 km from"
+   ],
+   "n": "3/4",
+   "start": 29.5,
+   "pal": "lemon",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "You must to wear a helmet.",
+   "good": "You must wear a helmet.",
+   "hl": [
+    "must wear"
+   ],
+   "note": "must + động từ nguyên mẫu (không có to)",
+   "ex": "You must stop at a red light.",
+   "exHl": [
+    "must stop"
+   ],
+   "n": "4/4",
+   "start": 41.5,
+   "pal": "peach",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "My city is very crowded.",
+    "My city has a lot of motorbikes.",
+    "My house is about 2 km from the school.",
+    "You must wear a helmet."
+   ],
+   "hl": [
+    "very crowded",
+    "a lot of motorbikes",
+    "about 2 km from",
+    "must wear"
+   ],
+   "start": 53.5,
+   "pal": "lemon",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Nhà bạn cách trường bao xa?",
+    "👇 Comment bằng tiếng Anh nhé!"
+   ],
+   "start": 62.5,
+   "pal": "mint",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Kể về thành phố và chuyện đi lại bằng tiếng Anh sao cho đúng? 🛵 4 lỗi cơ bản mà rất nhiều bạn vẫn mắc.\nNhà bạn cách trường bao xa? Comment bằng tiếng Anh nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• My city is very crowd. ❌ → My city is very crowded. ✅\n• My city has a lot of motorbike. ❌ → My city has a lot of motorbikes. ✅\n• My house is near the school about 2 km. ❌ → My house is about 2 km from the school. ✅\n• You must to wear a helmet. ❌ → You must wear a helmet. ✅\n🔥 Trả lời: “How do you get to school?” bằng 2 câu!",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-10-11-vietlish-giao-thong.mp3"
+}

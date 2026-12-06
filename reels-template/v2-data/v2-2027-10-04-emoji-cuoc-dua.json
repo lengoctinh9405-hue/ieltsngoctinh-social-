@@ -1,0 +1,174 @@
+{
+ "id": "v2-2027-10-04-emoji-cuoc-dua",
+ "date": "2027-10-04",
+ "slug": "emoji-cuoc-dua",
+ "series": "emoji",
+ "level": "Mind Boost",
+ "title": "Đoán cụm từ qua emoji – cuộc đua: the rat race, jump the gun, a whole new ball game",
+ "bpm": 120,
+ "style": "pop",
+ "key": "F",
+ "seed": 388,
+ "palettes": [
+  "sunset",
+  "lime",
+  "grape",
+  "ocean"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Đoán thành ngữ",
+    "qua EMOJI",
+    "bản đường đua 🏁"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🏃",
+   "sub": "3 cụm về công việc & cạnh tranh",
+   "start": 0.0,
+   "pal": "sunset",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🐀",
+    "🏃",
+    "💼"
+   ],
+   "answer": "the rat race",
+   "hint": "3 từ",
+   "think": 4,
+   "vi": "vòng xoáy cơm áo, guồng quay công việc",
+   "ex": "Many city workers dream of escaping the rat race.",
+   "exHl": "escaping the rat race",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "lime",
+   "emojiAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "thinkAt": 2,
+   "revealAt": 11.0,
+   "meaningAt": 12.5,
+   "exAt": 14.0,
+   "beats": 20.0,
+   "flash": [
+    11.0
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🏃",
+    "⏩",
+    "🏁"
+   ],
+   "answer": "jump the gun",
+   "hint": "3 từ",
+   "think": 4.5,
+   "vi": "hành động quá vội, hấp tấp",
+   "ex": "Don't jump the gun – wait for the official results.",
+   "exHl": "jump the gun",
+   "n": "2/3",
+   "start": 25.5,
+   "pal": "grape",
+   "emojiAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "thinkAt": 2,
+   "revealAt": 12.0,
+   "meaningAt": 13.5,
+   "exAt": 15.0,
+   "beats": 21.0,
+   "flash": [
+    12.0
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🏀",
+    "🆕",
+    "🎮"
+   ],
+   "answer": "a whole new ball game",
+   "hint": "5 từ",
+   "think": 4.5,
+   "vi": "chuyện hoàn toàn khác",
+   "ex": "Working full-time is a whole new ball game.",
+   "exHl": "a whole new ball game",
+   "n": "3/3",
+   "start": 46.5,
+   "pal": "ocean",
+   "emojiAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "thinkAt": 2,
+   "revealAt": 12.0,
+   "meaningAt": 13.5,
+   "exAt": 15.0,
+   "beats": 21.0,
+   "flash": [
+    12.0
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "the rat race = vòng xoáy cơm áo, guồng quay công việc",
+    "jump the gun = hành động quá vội, hấp tấp",
+    "a whole new ball game = chuyện hoàn toàn khác"
+   ],
+   "hl": [
+    "the rat race",
+    "jump the gun",
+    "a whole new ball game"
+   ],
+   "title": "Lưu lại 3 cụm",
+   "sub": "Dùng cho Speaking, tránh Writing Task 2",
+   "start": 67.5,
+   "pal": "ocean",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5
+   ],
+   "beats": 8.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn có muốn thoát “the rat race”? 😅",
+    "👇 Comment số câu đoán đúng!"
+   ],
+   "start": 75.5,
+   "pal": "sunset",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Đoán thành ngữ qua EMOJI – bản đường đua 🏁 3 cụm về công việc và cạnh tranh, dùng cực tự nhiên trong Speaking.\nComment số câu bạn đoán đúng nhé 👇 (Dùng cho Speaking, tránh Writing Task 2.)",
+ "comment": "✅ Đáp án / tóm tắt:\n🐀🏃💼 the rat race – vòng xoáy cơm áo, guồng quay công việc\n🏃⏩🏁 jump the gun – hành động quá vội, hấp tấp\n🏀🆕🎮 a whole new ball game – chuyện hoàn toàn khác\n🔥 Kể 1 lần bạn “jumped the gun” bằng 1 câu tiếng Anh!",
+ "tags": "#IELTSSpeaking #Idioms",
+ "totalBeats": 81.5,
+ "audio": "v2/v2-2027-10-04-emoji-cuoc-dua.mp3"
+}

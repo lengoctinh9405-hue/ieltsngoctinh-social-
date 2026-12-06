@@ -1,0 +1,133 @@
+{
+ "id": "v2-2027-10-19-myth-fact-academic-gt",
+ "date": "2027-10-19",
+ "slug": "myth-fact-academic-gt",
+ "series": "myth",
+ "level": "Mind Boost",
+ "title": "Myth hay Fact: Academic và General Training giống hệt nhau? Được ghi chú ở Speaking Part 2?",
+ "bpm": 120,
+ "style": "latin",
+ "key": "A",
+ "seed": 359,
+ "palettes": [
+  "lemon",
+  "navy",
+  "blush",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "MYTH",
+    "hay FACT?",
+    "2 câu hỏi về IELTS"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🤔",
+   "sub": "Đoán trước rồi xem đáp án",
+   "start": 0.0,
+   "pal": "lemon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "myth",
+   "claim": "Đề Reading và Writing của IELTS Academic và General Training giống hệt nhau.",
+   "answer": "MYTH",
+   "explain": [
+    "Listening và Speaking: giống nhau ở cả 2 hình thức.",
+    "Reading và Writing: khác nhau về nội dung và dạng bài.",
+    "Chọn hình thức theo yêu cầu nơi bạn nộp (học tập, làm việc, định cư)."
+   ],
+   "source": "ielts.org",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "navy",
+   "btnAt": 2,
+   "thinkAt": 2.5,
+   "revealAt": 12.5,
+   "explainAt": [
+    14.0,
+    15.5,
+    17.0
+   ],
+   "sourceAt": 18.5,
+   "beats": 22.0,
+   "flash": [
+    12.5
+   ]
+  },
+  {
+   "type": "myth",
+   "claim": "Ở Speaking Part 2, bạn được ghi chú trong 1 phút chuẩn bị.",
+   "answer": "FACT",
+   "explain": [
+    "Bạn có 1 phút chuẩn bị và được phát giấy, bút để ghi chú.",
+    "Sau đó nói tối đa 2 phút về chủ đề trên thẻ.",
+    "Mẹo: chỉ ghi từ khoá, đừng viết cả câu."
+   ],
+   "source": "ielts.org",
+   "n": "2/2",
+   "start": 27.5,
+   "pal": "blush",
+   "btnAt": 2,
+   "thinkAt": 2.5,
+   "revealAt": 12.5,
+   "explainAt": [
+    14.0,
+    15.5,
+    17.0
+   ],
+   "sourceAt": 18.5,
+   "beats": 22.0,
+   "flash": [
+    12.5
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Academic ≠ General Training ở Reading & Writing",
+    "Part 2: 1 phút chuẩn bị, được ghi chú"
+   ],
+   "hl": [
+    "Reading & Writing",
+    "1 phút chuẩn bị"
+   ],
+   "start": 49.5,
+   "pal": "mint",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đoán đúng cả 2 không?",
+    "👇 Comment MYTH/FACT của bạn!"
+   ],
+   "start": 56.5,
+   "pal": "lemon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "MYTH hay FACT? 🤔 “Academic và General Training giống hệt nhau” và “Được ghi chú ở Speaking Part 2” – câu nào đúng?\nĐoán trước rồi comment nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• “Đề Reading và Writing của IELTS Academic và General Training giống hệt nhau.” → MYTH\n• “Ở Speaking Part 2, bạn được ghi chú trong 1 phút chuẩn bị.” → FACT\n🔥 Bạn định thi Academic hay General Training? Vì sao?",
+ "tags": "#HocIELTS #IELTS",
+ "totalBeats": 62.5,
+ "audio": "v2/v2-2027-10-19-myth-fact-academic-gt.mp3"
+}

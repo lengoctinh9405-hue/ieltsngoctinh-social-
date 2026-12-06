@@ -1,0 +1,174 @@
+{
+ "id": "v2-2027-10-21-emoji-the-thao-de",
+ "date": "2027-10-21",
+ "slug": "emoji-the-thao-de",
+ "series": "emoji",
+ "level": "Mind Solid",
+ "title": "Đoán cụm từ qua emoji – thể thao bản dễ: team player, learn the ropes, throw in the towel",
+ "bpm": 120,
+ "style": "afro",
+ "key": "E",
+ "seed": 668,
+ "palettes": [
+  "lemon",
+  "grape",
+  "ocean",
+  "sunset"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Đoán cụm từ",
+    "qua EMOJI",
+    "bản thể thao dễ"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🥊",
+   "sub": "3 cụm dùng ngay khi nói về công việc",
+   "start": 0.0,
+   "pal": "lemon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "⚽",
+    "🤝",
+    "👥"
+   ],
+   "answer": "team player",
+   "hint": "2 từ",
+   "think": 4,
+   "vi": "người làm việc nhóm tốt",
+   "ex": "I'm a team player, so I enjoy group projects.",
+   "exHl": "a team player",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "grape",
+   "emojiAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "thinkAt": 2,
+   "revealAt": 11.0,
+   "meaningAt": 12.5,
+   "exAt": 14.0,
+   "beats": 20.0,
+   "flash": [
+    11.0
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "⛵",
+    "🆕",
+    "📖"
+   ],
+   "answer": "learn the ropes",
+   "hint": "3 từ",
+   "think": 4.5,
+   "vi": "học việc, làm quen việc mới",
+   "ex": "It took me a month to learn the ropes at my new job.",
+   "exHl": "learn the ropes",
+   "n": "2/3",
+   "start": 25.5,
+   "pal": "ocean",
+   "emojiAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "thinkAt": 2,
+   "revealAt": 12.0,
+   "meaningAt": 13.5,
+   "exAt": 15.0,
+   "beats": 21.0,
+   "flash": [
+    12.0
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🥊",
+    "🏳️",
+    "😩"
+   ],
+   "answer": "throw in the towel",
+   "hint": "4 từ",
+   "think": 4.5,
+   "vi": "bỏ cuộc",
+   "ex": "Don't throw in the towel – you're almost there!",
+   "exHl": "throw in the towel",
+   "n": "3/3",
+   "start": 46.5,
+   "pal": "sunset",
+   "emojiAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "thinkAt": 2,
+   "revealAt": 12.0,
+   "meaningAt": 13.5,
+   "exAt": 15.0,
+   "beats": 21.0,
+   "flash": [
+    12.0
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "team player = người làm việc nhóm tốt",
+    "learn the ropes = học việc, làm quen việc mới",
+    "throw in the towel = bỏ cuộc"
+   ],
+   "hl": [
+    "team player",
+    "learn the ropes",
+    "throw in the towel"
+   ],
+   "title": "Lưu lại 3 cụm",
+   "sub": "Dùng cho Speaking, tránh Writing Task 2",
+   "start": 67.5,
+   "pal": "sunset",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5
+   ],
+   "beats": 8.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn có phải “team player”? 🤝",
+    "👇 Comment số câu đoán đúng!"
+   ],
+   "start": 75.5,
+   "pal": "lemon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Đoán cụm từ qua EMOJI – bản thể thao dễ 🥊 3 cụm rất hợp khi kể về việc học nhóm và đi làm thêm.\nComment số câu bạn đoán đúng nhé 👇 (Dùng cho Speaking, tránh Writing Task 2.)",
+ "comment": "✅ Đáp án / tóm tắt:\n⚽🤝👥 team player – người làm việc nhóm tốt\n⛵🆕📖 learn the ropes – học việc, làm quen việc mới\n🥊🏳️😩 throw in the towel – bỏ cuộc\n🔥 Bạn có phải là “a team player” không? Trả lời bằng 1 câu!",
+ "tags": "#IELTSSpeaking #Idioms",
+ "totalBeats": 81.5,
+ "audio": "v2/v2-2027-10-21-emoji-the-thao-de.mp3"
+}

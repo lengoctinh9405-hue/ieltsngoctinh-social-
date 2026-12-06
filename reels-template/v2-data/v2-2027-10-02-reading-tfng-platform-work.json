@@ -1,0 +1,155 @@
+{
+ "id": "v2-2027-10-02-reading-tfng-platform-work",
+ "date": "2027-10-02",
+ "slug": "reading-tfng-platform-work",
+ "series": "reading",
+ "level": "Mind Boost",
+ "title": "Giải nhanh Reading True/False/Not Given – việc làm qua ứng dụng",
+ "bpm": 124,
+ "style": "dance",
+ "key": "C",
+ "seed": 459,
+ "palettes": [
+  "ocean",
+  "cream",
+  "mint",
+  "sky"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Reading",
+    "True / False / Not Given",
+    "chủ đề việc làm"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "📖",
+   "sub": "3 câu – bạn đúng mấy câu?",
+   "start": 0.0,
+   "pal": "ocean",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "evidence",
+   "label": "READING • TFNG",
+   "mode": "passage",
+   "passage": "In 2010, fewer than 5% of workers in the city found jobs through digital platforms. By 2025, this figure had risen to almost one in five, with food delivery accounting for the largest share. Most platform workers say they value the freedom to choose their own hours, but many describe their earnings as unpredictable.",
+   "question": "Food delivery was the biggest type of platform work in 2025.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": 0,
+   "evidence": "food delivery accounting for the largest share",
+   "explain": "Paraphrase: the biggest type = accounting for the largest share.",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "cream",
+   "qAt": 3.5,
+   "optAt": [
+    4.25,
+    4.65,
+    5.05
+   ],
+   "thinkAt": 5.5,
+   "revealAt": 16.0,
+   "explainAt": 17.5,
+   "beats": 23.0,
+   "flash": [
+    16.0
+   ]
+  },
+  {
+   "type": "evidence",
+   "label": "READING • TFNG",
+   "mode": "passage",
+   "passage": "In 2010, fewer than 5% of workers in the city found jobs through digital platforms. By 2025, this figure had risen to almost one in five, with food delivery accounting for the largest share. Most platform workers say they value the freedom to choose their own hours, but many describe their earnings as unpredictable.",
+   "question": "Most platform workers dislike being able to choose their own hours.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": 1,
+   "evidence": "value the freedom to choose their own hours",
+   "trap": "unpredictable",
+   "explain": "Bài nói họ coi trọng (value) sự tự do chọn giờ → ngược với dislike.",
+   "n": "2/3",
+   "start": 28.5,
+   "pal": "mint",
+   "qAt": 3.5,
+   "optAt": [
+    4.25,
+    4.65,
+    5.05
+   ],
+   "thinkAt": 5.5,
+   "revealAt": 16.0,
+   "explainAt": 17.5,
+   "beats": 23.0,
+   "flash": [
+    16.0
+   ]
+  },
+  {
+   "type": "evidence",
+   "label": "READING • TFNG",
+   "mode": "passage",
+   "passage": "In 2010, fewer than 5% of workers in the city found jobs through digital platforms. By 2025, this figure had risen to almost one in five, with food delivery accounting for the largest share. Most platform workers say they value the freedom to choose their own hours, but many describe their earnings as unpredictable.",
+   "question": "Platform workers earn less than people in office jobs.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": 2,
+   "evidence": "earnings as unpredictable",
+   "explain": "Bài chỉ nói thu nhập bấp bênh, không so sánh với dân văn phòng → NOT GIVEN.",
+   "n": "3/3",
+   "start": 51.5,
+   "pal": "sky",
+   "qAt": 3.5,
+   "optAt": [
+    4.25,
+    4.65,
+    5.05
+   ],
+   "thinkAt": 5.5,
+   "revealAt": 16.0,
+   "explainAt": 17.5,
+   "beats": 23.0,
+   "flash": [
+    16.0
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đúng mấy câu?",
+    "👇 Comment 1/3, 2/3 hay 3/3 nhé!"
+   ],
+   "start": 74.5,
+   "pal": "ocean",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Cùng thầy giải nhanh 3 câu True / False / Not Given 📖 Chủ đề việc làm qua ứng dụng – xem cách tìm “bằng chứng” và tránh bẫy so sánh.\nBạn đúng mấy câu? Comment 1/3, 2/3 hay 3/3 nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• Food delivery was the biggest type of platform work in 2025. → TRUE (Paraphrase: the biggest type = accounting for the largest share.)\n• Most platform workers dislike being able to choose their own hours. → FALSE (Bài nói họ coi trọng (value) sự tự do chọn giờ → ngược với dislike.)\n• Platform workers earn less than people in office jobs. → NOT GIVEN (Bài chỉ nói thu nhập bấp bênh, không so sánh với dân văn phòng → NOT GIVEN.)\n🔥 Tìm từ đồng nghĩa với “unpredictable” trong đoạn văn bạn từng đọc!",
+ "tags": "#IELTSReading #HocIELTS",
+ "totalBeats": 80.5,
+ "audio": "v2/v2-2027-10-02-reading-tfng-platform-work.mp3"
+}

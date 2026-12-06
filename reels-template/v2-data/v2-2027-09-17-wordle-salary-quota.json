@@ -1,0 +1,136 @@
+{
+ "id": "v2-2027-09-17-wordle-salary-quota",
+ "date": "2027-09-17",
+ "slug": "wordle-salary-quota",
+ "series": "wordle",
+ "level": "Mind Boost",
+ "title": "Đoán từ kiểu Wordle: salary & quota",
+ "bpm": 122,
+ "style": "chip",
+ "key": "G",
+ "seed": 662,
+ "palettes": [
+  "lime",
+  "navy",
+  "peach",
+  "candy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Wordle IELTS",
+    "chủ đề công việc",
+    "đoán được không?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🟩",
+   "sub": "1 từ 6 chữ + 1 từ 5 chữ",
+   "start": 0.0,
+   "pal": "lime",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "wordle",
+   "answer": "SALARY",
+   "guesses": [
+    "SURELY",
+    "SALADS"
+   ],
+   "hint": "tiền lương (theo tháng/năm)",
+   "vi": "tiền lương",
+   "ex": "Graduates in IT often receive a competitive starting salary.",
+   "exHl": "starting salary",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "navy",
+   "rowAt": [
+    0.75,
+    3.0
+   ],
+   "hintAt": 5.25,
+   "thinkAt": 6.0,
+   "revealAt": 16.0,
+   "beats": 24.5,
+   "flash": [
+    16.0
+   ],
+   "viAt": 18.5,
+   "exAt": 20.25
+  },
+  {
+   "type": "wordle",
+   "answer": "QUOTA",
+   "guesses": [
+    "QUOTE",
+    "QUITE"
+   ],
+   "hint": "chỉ tiêu, hạn mức (danh từ)",
+   "vi": "chỉ tiêu",
+   "ex": "Sales staff have to meet a monthly quota.",
+   "exHl": "meet a monthly quota",
+   "n": "2/2",
+   "start": 30.0,
+   "pal": "peach",
+   "rowAt": [
+    0.75,
+    2.75
+   ],
+   "hintAt": 4.75,
+   "thinkAt": 5.5,
+   "revealAt": 15.5,
+   "beats": 23.75,
+   "flash": [
+    15.5
+   ],
+   "viAt": 17.75,
+   "exAt": 19.5
+  },
+  {
+   "type": "recap",
+   "items": [
+    "a starting salary = lương khởi điểm",
+    "meet a quota = đạt chỉ tiêu"
+   ],
+   "hl": [
+    "starting salary",
+    "meet a quota"
+   ],
+   "title": "Lưu lại 2 từ",
+   "start": 53.75,
+   "pal": "candy",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đoán ra ở lượt mấy?",
+    "👇 Comment đáp án nhé!"
+   ],
+   "start": 60.75,
+   "pal": "lime",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Wordle IELTS – chủ đề công việc 🟩 Đoán 1 từ 6 chữ và 1 từ 5 chữ qua các ô màu.\nBạn đoán ra ở lượt mấy? Comment nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n🟩 SALARY – tiền lương\n🟩 QUOTA – chỉ tiêu\n🔥 Viết 1 câu với “starting salary”!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 66.75,
+ "audio": "v2/v2-2027-09-17-wordle-salary-quota.mp3"
+}

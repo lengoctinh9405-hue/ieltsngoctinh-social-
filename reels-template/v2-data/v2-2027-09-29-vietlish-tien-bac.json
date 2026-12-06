@@ -1,0 +1,193 @@
+{
+ "id": "v2-2027-09-29-vietlish-tien-bac",
+ "date": "2027-09-29",
+ "slug": "vietlish-tien-bac",
+ "series": "vietlish",
+ "level": "Mind Boost",
+ "title": "Người Việt nói vs bản xứ nói – chuyện tiền bạc",
+ "bpm": 118,
+ "style": "latin",
+ "key": "E",
+ "seed": 207,
+ "palettes": [
+  "lemon",
+  "blush",
+  "sky",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Nói chuyện tiền bạc",
+    "bằng tiếng Anh",
+    "4 lỗi rất hay gặp"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "💰",
+   "sub": "Speaking – chủ đề Money",
+   "start": 0.0,
+   "pal": "lemon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chat",
+   "bad": "I'm broken this month.",
+   "good": "I'm broke this month.",
+   "hl": [
+    "broke"
+   ],
+   "note": "broke = cháy túi, hết tiền • broken = bị hỏng",
+   "ex": "I'm always broke at the end of the month.",
+   "exHl": [
+    "broke"
+   ],
+   "n": "1/4",
+   "start": 5.5,
+   "pal": "blush",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I earn money by sell clothes online.",
+   "good": "I earn money by selling clothes online.",
+   "hl": [
+    "by selling"
+   ],
+   "note": "by + V-ing = bằng cách…",
+   "ex": "You can save money by cooking at home.",
+   "exHl": [
+    "by cooking"
+   ],
+   "n": "2/4",
+   "start": 17.5,
+   "pal": "sky",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I save money for buy a laptop.",
+   "good": "I'm saving up for a laptop.",
+   "hl": [
+    "saving up for"
+   ],
+   "note": "save up for + N = để dành tiền mua",
+   "ex": "I'm saving up to travel to Japan.",
+   "exHl": [
+    "saving up to travel"
+   ],
+   "n": "3/4",
+   "start": 29.5,
+   "pal": "mint",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "My family's economy is difficult.",
+   "good": "My family is struggling financially.",
+   "hl": [
+    "struggling financially"
+   ],
+   "note": "economy = nền kinh tế, không dùng cho gia đình",
+   "ex": "Many young people are struggling financially.",
+   "exHl": [
+    "struggling financially"
+   ],
+   "n": "4/4",
+   "start": 41.5,
+   "pal": "blush",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "I'm broke this month.",
+    "I earn money by selling clothes online.",
+    "I'm saving up for a laptop.",
+    "My family is struggling financially."
+   ],
+   "hl": [
+    "broke",
+    "by selling",
+    "saving up for",
+    "struggling financially"
+   ],
+   "start": 53.5,
+   "pal": "mint",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đang “saving up for” gì?",
+    "👇 Comment bằng tiếng Anh nhé!"
+   ],
+   "start": 62.5,
+   "pal": "lemon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Nói chuyện tiền bạc bằng tiếng Anh – 4 lỗi rất hay gặp 💰 Nghe quen tai nhưng người bản xứ không nói vậy đâu!\nBạn đang “saving up for” món gì? Comment bằng tiếng Anh nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• I'm broken this month. ❌ → I'm broke this month. ✅\n• I earn money by sell clothes online. ❌ → I earn money by selling clothes online. ✅\n• I save money for buy a laptop. ❌ → I'm saving up for a laptop. ✅\n• My family's economy is difficult. ❌ → My family is struggling financially. ✅\n🔥 Sửa câu: “My laptop is broke, so I need a new one.”",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-09-29-vietlish-tien-bac.mp3"
+}

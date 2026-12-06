@@ -1,0 +1,136 @@
+{
+ "id": "v2-2027-10-03-wordle-rent-sector",
+ "date": "2027-10-03",
+ "slug": "wordle-rent-sector",
+ "series": "wordle",
+ "level": "Mind Boost",
+ "title": "Đoán từ kiểu Wordle: rent & sector",
+ "bpm": 122,
+ "style": "chip",
+ "key": "D",
+ "seed": 386,
+ "palettes": [
+  "neon",
+  "peach",
+  "forest",
+  "lime"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Wordle IELTS",
+    "tiền nhà & việc làm",
+    "đoán được không?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🟨",
+   "sub": "1 từ 4 chữ + 1 từ 6 chữ",
+   "start": 0.0,
+   "pal": "neon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "wordle",
+   "answer": "RENT",
+   "guesses": [
+    "REST",
+    "TENT"
+   ],
+   "hint": "tiền thuê nhà (danh từ / động từ)",
+   "vi": "tiền thuê nhà",
+   "ex": "Rent takes up almost half of my monthly income.",
+   "exHl": "Rent takes up",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "peach",
+   "rowAt": [
+    0.75,
+    2.5
+   ],
+   "hintAt": 4.25,
+   "thinkAt": 5.0,
+   "revealAt": 15.0,
+   "beats": 23.0,
+   "flash": [
+    15.0
+   ],
+   "viAt": 17.0,
+   "exAt": 18.75
+  },
+  {
+   "type": "wordle",
+   "answer": "SECTOR",
+   "guesses": [
+    "SENIOR",
+    "SECRET"
+   ],
+   "hint": "khu vực, lĩnh vực (kinh tế)",
+   "vi": "khu vực kinh tế",
+   "ex": "More graduates now prefer to work in the private sector.",
+   "exHl": "the private sector",
+   "n": "2/2",
+   "start": 28.5,
+   "pal": "forest",
+   "rowAt": [
+    0.75,
+    3.0
+   ],
+   "hintAt": 5.25,
+   "thinkAt": 6.0,
+   "revealAt": 16.0,
+   "beats": 24.5,
+   "flash": [
+    16.0
+   ],
+   "viAt": 18.5,
+   "exAt": 20.25
+  },
+  {
+   "type": "recap",
+   "items": [
+    "take up half of my income = chiếm nửa thu nhập",
+    "the private / public sector"
+   ],
+   "hl": [
+    "take up",
+    "private / public sector"
+   ],
+   "title": "Lưu lại 2 từ",
+   "start": 53.0,
+   "pal": "lime",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đoán ra ở lượt mấy?",
+    "👇 Comment đáp án nhé!"
+   ],
+   "start": 60.0,
+   "pal": "neon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Wordle IELTS – tiền nhà và việc làm 🟨 1 từ 4 chữ và 1 từ 6 chữ rất hay gặp trong chủ đề Economy.\nBạn đoán ra ở lượt mấy? Comment nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n🟩 RENT – tiền thuê nhà\n🟩 SECTOR – khu vực kinh tế\n🔥 Bạn muốn làm ở “the private sector” hay “the public sector”? Vì sao?",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 66.0,
+ "audio": "v2/v2-2027-10-03-wordle-rent-sector.mp3"
+}

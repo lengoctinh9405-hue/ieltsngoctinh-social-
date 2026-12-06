@@ -1,0 +1,175 @@
+{
+ "id": "v2-2027-09-14-tier-list-many-people",
+ "date": "2027-09-14",
+ "slug": "tier-list-many-people",
+ "series": "tier",
+ "level": "Mind Boost",
+ "title": "Tier list: thay cho “many people” và “people”",
+ "bpm": 118,
+ "style": "kpop",
+ "key": "E",
+ "seed": 861,
+ "palettes": [
+  "retro",
+  "peach",
+  "graph",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Tier list",
+    "“many people”",
+    "lên hạng S thế nào?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "👥",
+   "sub": "Writing Task 2 – chủ đề Work & City",
+   "start": 0.0,
+   "pal": "retro",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "tier",
+   "title": "Thay cho “many people”",
+   "items": [
+    {
+     "t": "many people",
+     "tier": "C"
+    },
+    {
+     "t": "lots of people",
+     "tier": "C"
+    },
+    {
+     "t": "the majority of people",
+     "tier": "B"
+    },
+    {
+     "t": "a considerable number of people",
+     "tier": "A",
+     "vi": "khá nhiều người"
+    },
+    {
+     "t": "a growing number of people",
+     "tier": "A",
+     "vi": "ngày càng nhiều người"
+    },
+    {
+     "t": "a sizeable proportion of the population",
+     "tier": "S",
+     "vi": "một tỷ lệ lớn dân số"
+    }
+   ],
+   "note": "a number of + N số nhiều + động từ số nhiều",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "peach",
+   "itemAt": [
+    1.5,
+    3.25,
+    5.0,
+    6.75,
+    8.5,
+    10.25
+   ],
+   "noteAt": 12.5,
+   "beats": 17.0
+  },
+  {
+   "type": "tier",
+   "title": "Thay “people” cho chính xác",
+   "items": [
+    {
+     "t": "people",
+     "tier": "C"
+    },
+    {
+     "t": "individuals",
+     "tier": "B"
+    },
+    {
+     "t": "the general public",
+     "tier": "A",
+     "vi": "công chúng, người dân nói chung"
+    },
+    {
+     "t": "commuters",
+     "tier": "A",
+     "vi": "người đi làm, đi học hằng ngày"
+    },
+    {
+     "t": "the workforce",
+     "tier": "S",
+     "vi": "lực lượng lao động"
+    }
+   ],
+   "note": "Giao thông → commuters • Việc làm → the workforce",
+   "n": "2/3",
+   "start": 22.5,
+   "pal": "graph",
+   "itemAt": [
+    1.5,
+    3.25,
+    5.0,
+    6.75,
+    8.5
+   ],
+   "noteAt": 10.75,
+   "beats": 15.25
+  },
+  {
+   "type": "choice",
+   "q": "A growing number of ___ now work from home.",
+   "options": [
+    "employees",
+    "employee"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "a growing number of + N số nhiều → employees",
+   "n": "3/3",
+   "start": 37.75,
+   "pal": "mint",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 12.0,
+   "explainAt": 13.5,
+   "beats": 17.0,
+   "flash": [
+    12.0
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại tier list này",
+    "👇 Comment 1 câu với “commuters”"
+   ],
+   "start": 54.75,
+   "pal": "retro",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Tier list cách thay “many people” và “people” 👥 Từ hạng C “many people” lên hạng S “a sizeable proportion of the population”.\nComment 1 câu với “commuters” hoặc “the workforce” nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nS: a sizeable proportion of the population | A: a considerable number of people, a growing number of people | B: the majority of people | C: many people, lots of people\nS: the workforce | A: the general public, commuters | B: individuals | C: people\n• A growing number of employees now work from home.\n🔥 Viết 1 câu Task 2 với “a growing number of commuters”!",
+ "tags": "#IELTSWriting #HocIELTS",
+ "totalBeats": 60.75,
+ "audio": "v2/v2-2027-09-14-tier-list-many-people.mp3"
+}

@@ -1,0 +1,221 @@
+{
+ "id": "v2-2027-09-22-task1-bar-phuong-tien-di-lam",
+ "date": "2027-09-22",
+ "slug": "task1-bar-phuong-tien-di-lam",
+ "series": "task1chart",
+ "level": "Mind Boost",
+ "title": "Task 1 Bar chart – phương tiện đi làm: percentage points, fivefold",
+ "bpm": 120,
+ "style": "funk",
+ "key": "A",
+ "seed": 428,
+ "palettes": [
+  "graph",
+  "navy",
+  "cream"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Bar chart",
+    "phương tiện đi làm",
+    "viết sao cho chuẩn?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🚇",
+   "sub": "3 câu mẫu + giải thích",
+   "start": 0.0,
+   "pal": "graph",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chart",
+   "kind": "bar",
+   "title": "Main way of commuting to work (%)",
+   "x": [
+    "Motorbike",
+    "Car",
+    "Bus",
+    "Metro"
+   ],
+   "yMax": 80,
+   "ticks": [
+    0,
+    20,
+    40,
+    60,
+    80
+   ],
+   "unit": "%",
+   "series": [
+    {
+     "name": "2015",
+     "color": "#2BA8E0",
+     "values": [
+      70,
+      7,
+      16,
+      2
+     ]
+    },
+    {
+     "name": "2025",
+     "color": "#FB8F2C",
+     "values": [
+      58,
+      13,
+      14,
+      10
+     ]
+    }
+   ],
+   "note": "Số liệu minh hoạ",
+   "start": 5.5,
+   "pal": "navy",
+   "beats": 8,
+   "axesAt": 0,
+   "drawFrom": 1,
+   "drawTo": 6
+  },
+  {
+   "type": "sentence",
+   "label": "OVERVIEW",
+   "focus": "all",
+   "text": "Overall, motorbikes were the most common means of commuting in both years, despite a noticeable decline in their share.",
+   "hl": [
+    "the most common means of commuting",
+    "a noticeable decline"
+   ],
+   "explain": [
+    "means of commuting = phương tiện đi làm",
+    "noticeable = dễ nhận thấy"
+   ],
+   "n": "1/3",
+   "start": 13.5,
+   "pal": "cream",
+   "focusAt": 0,
+   "textAt": 0.5,
+   "hlAt": 4.5,
+   "explainAt": [
+    6.0,
+    7.5
+   ],
+   "beats": 11.5,
+   "flash": [
+    4.5
+   ]
+  },
+  {
+   "type": "sentence",
+   "label": "CHI TIẾT 1",
+   "focus": [
+    0,
+    1
+   ],
+   "text": "The share of people commuting by motorbike dropped by 12 percentage points, from 70% to 58%.",
+   "hl": [
+    "dropped by 12 percentage points"
+   ],
+   "explain": [
+    "percentage points = điểm phần trăm (so sánh 2 tỷ lệ %)"
+   ],
+   "n": "2/3",
+   "start": 25.0,
+   "pal": "navy",
+   "focusAt": 0,
+   "textAt": 0.5,
+   "hlAt": 4.5,
+   "explainAt": [
+    6.0
+   ],
+   "beats": 10.0,
+   "flash": [
+    4.5
+   ]
+  },
+  {
+   "type": "sentence",
+   "label": "CHI TIẾT 2",
+   "focus": [
+    0,
+    1
+   ],
+   "text": "Meanwhile, the figure for cars nearly doubled to 13%, and metro use rose fivefold to 10%.",
+   "hl": [
+    "nearly doubled",
+    "rose fivefold"
+   ],
+   "explain": [
+    "nearly doubled = tăng gần gấp đôi",
+    "fivefold = gấp năm lần"
+   ],
+   "n": "3/3",
+   "start": 35.0,
+   "pal": "cream",
+   "focusAt": 0,
+   "textAt": 0.5,
+   "hlAt": 4.5,
+   "explainAt": [
+    6.0,
+    7.5
+   ],
+   "beats": 11.5,
+   "flash": [
+    4.5
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "the most common means of commuting",
+    "a noticeable decline",
+    "drop by 12 percentage points",
+    "rise fivefold"
+   ],
+   "hl": [
+    "means of commuting",
+    "noticeable decline",
+    "percentage points",
+    "fivefold"
+   ],
+   "title": "4 cụm ăn điểm",
+   "start": 46.5,
+   "pal": "cream",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại để viết Bar chart",
+    "👇 Comment 1 câu về xe buýt nhé!"
+   ],
+   "start": 55.5,
+   "pal": "graph",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Bar chart về phương tiện đi làm 🚇 Biểu đồ tự vẽ + 3 câu mẫu: overview, “percentage points” và “fivefold”.\nThử viết 1 câu về xe buýt (16% → 14%) trong phần bình luận nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• Overall, motorbikes were the most common means of commuting in both years, despite a noticeable decline in their share.\n• The share of people commuting by motorbike dropped by 12 percentage points, from 70% to 58%.\n• Meanwhile, the figure for cars nearly doubled to 13%, and metro use rose fivefold to 10%.\n🔥 Viết 1 câu so sánh Bus và Metro năm 2025!",
+ "tags": "#IELTSWriting #WritingTask1",
+ "totalBeats": 61.5,
+ "audio": "v2/v2-2027-09-22-task1-bar-phuong-tien-di-lam.mp3"
+}
