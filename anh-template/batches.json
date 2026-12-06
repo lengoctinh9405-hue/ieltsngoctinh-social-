@@ -1,0 +1,364 @@
+{
+ "a1": {
+  "start": "2026-12-21",
+  "end": "2027-01-24",
+  "n": 35,
+  "vocab_topics": [
+   "Education & học đường",
+   "Environment",
+   "Health & fitness",
+   "Work & careers",
+   "Family & relationships"
+  ],
+  "grammar_points": [
+   "Present perfect vs past simple",
+   "Câu điều kiện loại 1–2 trong Task 2",
+   "Câu điều kiện hỗn hợp",
+   "Bị động trong Task 1 (process)",
+   "Gerund vs to-infinitive"
+  ],
+  "task1_types": [
+   "line",
+   "bar",
+   "pie"
+  ],
+  "counts": {
+   "grammar": 5,
+   "mistake": 2,
+   "pdf": 5,
+   "phrase": 3,
+   "quiz": 5,
+   "skill": 2,
+   "speaking": 2,
+   "task1": 2,
+   "upgrade": 1,
+   "vocab": 5,
+   "writing": 3
+  }
+ },
+ "a2": {
+  "start": "2027-01-25",
+  "end": "2027-02-28",
+  "n": 35,
+  "vocab_topics": [
+   "Cities & housing",
+   "Transport",
+   "Tourism & travel",
+   "Festivals & Tết",
+   "Sports"
+  ],
+  "grammar_points": [
+   "So sánh hơn / nhất & so sánh kép (the more…, the more…)",
+   "Danh từ đếm được / không đếm được",
+   "Hoà hợp chủ ngữ – động từ",
+   "Câu chẻ (It is… that / What…is)",
+   "Đảo ngữ (Not only, Rarely, Only when…)"
+  ],
+  "task1_types": [
+   "table",
+   "process",
+   "map"
+  ],
+  "counts": {
+   "grammar": 5,
+   "mistake": 2,
+   "pdf": 5,
+   "phrase": 2,
+   "quiz": 5,
+   "skill": 1,
+   "speaking": 3,
+   "task1": 3,
+   "upgrade": 2,
+   "vocab": 5,
+   "writing": 2
+  }
+ },
+ "a3": {
+  "start": "2027-03-01",
+  "end": "2027-04-04",
+  "n": 35,
+  "vocab_topics": [
+   "News & media",
+   "Advertising",
+   "Crime & law",
+   "Government & society",
+   "Arts & culture"
+  ],
+  "grammar_points": [
+   "Danh từ hoá (nominalisation)",
+   "Mệnh đề phân từ (Having done…, Faced with…)",
+   "Mệnh đề danh từ (What…, Whether…, The fact that…)",
+   "Modal suy đoán (may/might/must have)",
+   "used to / be used to / get used to"
+  ],
+  "task1_types": [
+   "mixed (bar + line)",
+   "line",
+   "bar"
+  ],
+  "counts": {
+   "grammar": 5,
+   "mistake": 1,
+   "phrase": 3,
+   "quiz": 5,
+   "skill": 4,
+   "speaking": 2,
+   "task1": 2,
+   "upgrade": 2,
+   "vocab": 5,
+   "writing": 6
+  }
+ },
+ "a4": {
+  "start": "2027-04-05",
+  "end": "2027-05-09",
+  "n": 35,
+  "vocab_topics": [
+   "Science & research",
+   "Shopping & consumerism",
+   "Globalisation",
+   "Language learning",
+   "Animals & wildlife"
+  ],
+  "grammar_points": [
+   "Các thì tương lai & dự đoán xu hướng Task 1",
+   "Câu tường thuật trong Speaking",
+   "Giới từ sau tính từ (aware of, responsible for…)",
+   "Lượng từ (few/a few, little/a little, much/many)",
+   "Hedging (tend to, arguably, to some extent)"
+  ],
+  "task1_types": [
+   "pie",
+   "table",
+   "process"
+  ],
+  "counts": {
+   "grammar": 5,
+   "mistake": 2,
+   "phrase": 2,
+   "quiz": 5,
+   "skill": 5,
+   "speaking": 3,
+   "task1": 3,
+   "upgrade": 1,
+   "vocab": 5,
+   "writing": 4
+  }
+ },
+ "a5": {
+  "start": "2027-05-10",
+  "end": "2027-06-13",
+  "n": 35,
+  "vocab_topics": [
+   "Energy",
+   "Climate change & weather",
+   "Social media",
+   "Artificial intelligence",
+   "Childhood & parenting"
+  ],
+  "grammar_points": [
+   "Trạng từ liên kết (moreover, nevertheless, consequently)",
+   "Dấu câu & lỗi comma splice",
+   "Cấu trúc song song (parallelism)",
+   "wish / if only",
+   "so / such / too / enough"
+  ],
+  "task1_types": [
+   "map",
+   "mixed (bar + line)",
+   "line"
+  ],
+  "counts": {
+   "grammar": 5,
+   "mistake": 2,
+   "phrase": 3,
+   "quiz": 5,
+   "skill": 3,
+   "speaking": 2,
+   "task1": 2,
+   "upgrade": 2,
+   "vocab": 5,
+   "writing": 6
+  }
+ },
+ "a6": {
+  "start": "2027-06-14",
+  "end": "2027-07-18",
+  "n": 35,
+  "vocab_topics": [
+   "Ageing population",
+   "Fashion & appearance",
+   "Music",
+   "Films & TV",
+   "Books & reading"
+  ],
+  "grammar_points": [
+   "Thể sai khiến (have/get something done)",
+   "Động từ + V-ing/that (suggest, recommend, insist)",
+   "which nối cả mệnh đề (…, which means…)",
+   "while / whereas / on the other hand",
+   "It is + adj + to V / It is + adj + that"
+  ],
+  "task1_types": [
+   "bar",
+   "pie",
+   "table"
+  ],
+  "counts": {
+   "grammar": 5,
+   "mistake": 1,
+   "phrase": 2,
+   "quiz": 5,
+   "skill": 5,
+   "speaking": 3,
+   "task1": 3,
+   "upgrade": 2,
+   "vocab": 5,
+   "writing": 4
+  }
+ },
+ "a7": {
+  "start": "2027-07-19",
+  "end": "2027-08-22",
+  "n": 35,
+  "vocab_topics": [
+   "Friendship",
+   "Personality (tính cách)",
+   "Emotions & feelings",
+   "Food & cooking",
+   "Money & personal finance"
+  ],
+  "grammar_points": [
+   "There is/are vs It is",
+   "Vị trí trạng từ",
+   "Đồng vị ngữ (apposition)",
+   "Mạo từ nâng cao (the + nhóm người, a + số liệu)",
+   "Thì hiện tại hoàn thành tiếp diễn"
+  ],
+  "task1_types": [
+   "process",
+   "map",
+   "mixed (bar + line)"
+  ],
+  "counts": {
+   "grammar": 5,
+   "mistake": 2,
+   "phrase": 3,
+   "quiz": 5,
+   "skill": 4,
+   "speaking": 2,
+   "task1": 2,
+   "upgrade": 1,
+   "vocab": 5,
+   "writing": 6
+  }
+ },
+ "a8": {
+  "start": "2027-08-23",
+  "end": "2027-09-26",
+  "n": 35,
+  "vocab_topics": [
+   "Business & startups",
+   "Hobbies & free time",
+   "Architecture & buildings",
+   "History & heritage",
+   "Volunteering & charity"
+  ],
+  "grammar_points": [
+   "Câu phức với although/even though/even if",
+   "Rút gọn mệnh đề trạng ngữ (When/While + V-ing)",
+   "Cấu trúc nhấn mạnh với do/does/did",
+   "Trật tự tính từ",
+   "Động từ khuyết thiếu khuyên bảo (should/ought to/had better)"
+  ],
+  "task1_types": [
+   "line",
+   "bar",
+   "pie"
+  ],
+  "counts": {
+   "grammar": 5,
+   "mistake": 2,
+   "phrase": 2,
+   "quiz": 5,
+   "skill": 4,
+   "speaking": 3,
+   "task1": 3,
+   "upgrade": 2,
+   "vocab": 5,
+   "writing": 4
+  }
+ },
+ "a9": {
+  "start": "2027-09-27",
+  "end": "2027-10-31",
+  "n": 35,
+  "vocab_topics": [
+   "Urban vs rural life",
+   "Work-life balance",
+   "Online learning",
+   "Pollution & waste",
+   "Natural disasters"
+  ],
+  "grammar_points": [
+   "Tính từ đuôi -ed/-ing",
+   "Cụm danh từ dài (noun phrases) trong Writing",
+   "Cấu trúc as … as / not as … as / twice as … as",
+   "Câu hỏi đuôi & câu hỏi gián tiếp trong Speaking",
+   "Thì quá khứ hoàn thành khi kể chuyện (Part 2)"
+  ],
+  "task1_types": [
+   "table",
+   "process",
+   "map"
+  ],
+  "counts": {
+   "grammar": 5,
+   "mistake": 1,
+   "phrase": 3,
+   "quiz": 5,
+   "skill": 4,
+   "speaking": 2,
+   "task1": 2,
+   "upgrade": 2,
+   "vocab": 5,
+   "writing": 6
+  }
+ },
+ "a10": {
+  "start": "2027-11-01",
+  "end": "2027-12-01",
+  "n": 31,
+  "vocab_topics": [
+   "Space exploration",
+   "Video games",
+   "Sleep & stress",
+   "University life",
+   "Water & oceans"
+  ],
+  "grammar_points": [
+   "Chủ ngữ giả 'It' khi đưa quan điểm khách quan",
+   "Unless / provided that / as long as",
+   "Đại từ thay thế để tránh lặp (this, such, the former/the latter)",
+   "Cấu trúc nguyên nhân – kết quả (due to, result in, lead to)",
+   "Động từ tường thuật (claim, argue, suggest)"
+  ],
+  "task1_types": [
+   "mixed (bar + line)",
+   "line",
+   "bar"
+  ],
+  "counts": {
+   "grammar": 5,
+   "mistake": 2,
+   "phrase": 2,
+   "quiz": 4,
+   "skill": 4,
+   "speaking": 2,
+   "task1": 2,
+   "upgrade": 1,
+   "vocab": 5,
+   "writing": 4
+  }
+ }
+}
