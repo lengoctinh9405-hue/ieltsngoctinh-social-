@@ -84,11 +84,6 @@
      "vi": "quá phụ thuộc vào điện thoại"
     },
     {
-     "bad": "very convenient",
-     "good": "highly convenient",
-     "vi": "rất tiện lợi (trang trọng hơn)"
-    },
-    {
      "bad": "play game a lot",
      "good": "spend long hours gaming",
      "vi": "dành nhiều giờ chơi game"
@@ -104,28 +99,30 @@
    "rowAt": [
     1.0,
     4.5,
-    8.0,
-    11.5
+    8.0
    ],
    "goodAt": [
     2.0,
     5.5,
-    9.0,
-    12.5
+    9.0
    ],
-   "exAt": 15.5,
-   "beats": 20.0,
+   "exAt": 12.0,
+   "beats": 16.5,
    "flash": [
     2.0,
     5.5,
-    9.0,
-    12.5
+    9.0
    ]
   },
   {
    "type": "swap",
-   "title": "Thêm 2 cụm nữa 🔥",
+   "title": "Thêm 3 cụm nữa 🔥",
    "rows": [
+    {
+     "bad": "very convenient",
+     "good": "highly convenient",
+     "vi": "rất tiện lợi (trang trọng hơn)"
+    },
     {
      "bad": "social media is bad",
      "good": "social media has its downsides",
@@ -138,20 +135,23 @@
     }
    ],
    "n": "3/3",
-   "start": 37.0,
+   "start": 33.5,
    "pal": "sunset",
    "rowAt": [
     1.0,
-    4.5
+    4.5,
+    8.0
    ],
    "goodAt": [
     2.0,
-    5.5
+    5.5,
+    9.0
    ],
-   "beats": 10.0,
+   "beats": 13.5,
    "flash": [
     2.0,
-    5.5
+    5.5,
+    9.0
    ]
   },
   {
@@ -201,7 +201,7 @@
   }
  ],
  "caption": "POV: đề Task 2 về công nghệ và bài của bạn toàn từ “cơ bản” 😬 6 cụm nâng cấp giúp câu văn học thuật và chính xác hơn.\nLưu lại và comment 1 câu dùng cụm mới để thầy sửa nhé 👇",
- "comment": "✅ Đáp án / tóm tắt:\ntechnology is good → technology brings considerable benefits • use phone too much → are excessively reliant on smartphones • very convenient → highly convenient • play game a lot → spend long hours gaming\nsocial media is bad → social media has its downsides • the internet is useful → the internet is a valuable source of information\n🔥 Nâng cấp câu “Children play game too much.”",
+ "comment": "✅ Đáp án / tóm tắt:\ntechnology is good → technology brings considerable benefits • use phone too much → are excessively reliant on smartphones • play game a lot → spend long hours gaming\nvery convenient → highly convenient • social media is bad → social media has its downsides • the internet is useful → the internet is a valuable source of information\n🔥 Nâng cấp câu “Children play game too much.”",
  "tags": "#IELTSWriting #HocIELTS",
  "totalBeats": 64.0,
  "audio": "v2/v2-2027-09-08-pov-task2-cong-nghe.mp3"
