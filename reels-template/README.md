@@ -42,3 +42,11 @@ Hiệu ứng (sfx/): Pixabay 382717 (whoosh) + pop tự tạo. BẮT BUỘC: anh
 - Thêm 6 thể loại nhạc tự sáng tác trong beat.py (không tải nhạc ngoài được vì môi trường chỉ mở registry gói): jersey (jersey club, có tiếng “bed squeak”), amapiano (log drum), kpop (brass stab), disco (nu-disco, bass quãng tám), citypop (slap bass + e-piano), synthwave (arp 16 nốt). SFX mới: flip (lật ô Wordle), spin (vòng quay), whip, squeak.
 - Thêm bảng màu: peach, lime, retro, candy, graph, valentine, forest; nền mới: blobs, zigzag, retro (mặt trời sọc + lưới neon), grid (giấy kẻ ô), hearts.
 - Soạn nhanh bằng v2/kit.py (tự gán level theo chu kỳ S-B-B-B-M, id, bình luận đầu tiên). Nội dung: v2/batch_b6.py, batch_b7.py, batch_b8.py.
+
+## Đợt 3 (240 Reel, 06/04 → 01/12/2027)
+- Dữ liệu: `v2/batch_c1.py` … `v2/batch_c6.py` (40 Reel/file), lịch: `v2/LICH-240-REELS-DOT-3.md`.
+- Kiểm tra trước khi render: `python3 v2/check_dur.py batch_cN` (30–42 giây, không trùng nhạc 2 ngày liền).
+- Render: `SKIP_DONE=1 python3 v2/publish.py batch_cN` (bỏ qua Reel đã có mp4 trong `videos/`).
+
+## Bài ảnh Fanpage (353 bài, 14/12/2026 → 01/12/2027)
+Xem `../anh-template/` (gen.py, HUONG-DAN-SOAN.md) và `../anh-mbs/README.md`.
