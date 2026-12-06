@@ -1,0 +1,171 @@
+{
+ "id": "v2-2027-03-27-emoji-tien-bac",
+ "date": "2027-03-27",
+ "slug": "emoji-tien-bac",
+ "series": "emoji",
+ "level": "Mind Boost",
+ "title": "Đoán cụm từ qua emoji – tiền bạc: splash out, a rip-off, tighten your belt",
+ "bpm": 122,
+ "style": "dance",
+ "key": "E",
+ "seed": 0,
+ "palettes": [
+  "sunset",
+  "grape",
+  "lemon",
+  "ocean"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Đoán cụm từ",
+    "qua EMOJI",
+    "chủ đề tiền bạc 💸"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🤑",
+   "sub": "3 cụm sinh viên dùng hằng ngày",
+   "start": 0.0,
+   "pal": "sunset",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "💸",
+    "💦"
+   ],
+   "answer": "splash out",
+   "hint": "2 từ",
+   "think": 4,
+   "vi": "vung tiền mua sắm",
+   "ex": "I splashed out on new headphones.",
+   "exHl": "splashed out on",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "grape",
+   "emojiAt": [
+    0.0,
+    0.5
+   ],
+   "thinkAt": 2,
+   "revealAt": 11.0,
+   "meaningAt": 12.5,
+   "exAt": 14.0,
+   "beats": 20.0,
+   "flash": [
+    11.0
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "😱",
+    "🧾",
+    "💰"
+   ],
+   "answer": "a rip-off",
+   "hint": "a … (có gạch nối)",
+   "think": 4.5,
+   "vi": "giá cắt cổ, bị “chặt chém”",
+   "ex": "Twenty dollars for a coffee? That's a rip-off!",
+   "n": "2/3",
+   "start": 25.5,
+   "pal": "lemon",
+   "emojiAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "thinkAt": 2,
+   "revealAt": 12.0,
+   "meaningAt": 13.5,
+   "exAt": 15.0,
+   "beats": 21.0,
+   "flash": [
+    12.0
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "👖",
+    "🔒",
+    "💰"
+   ],
+   "answer": "tighten your belt",
+   "hint": "3 từ",
+   "think": 4.5,
+   "vi": "thắt lưng buộc bụng",
+   "ex": "Students often have to tighten their belts at the end of the month.",
+   "exHl": "tighten their belts",
+   "n": "3/3",
+   "start": 46.5,
+   "pal": "ocean",
+   "emojiAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "thinkAt": 2,
+   "revealAt": 12.0,
+   "meaningAt": 13.5,
+   "exAt": 15.0,
+   "beats": 21.0,
+   "flash": [
+    12.0
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "splash out = vung tiền mua sắm",
+    "a rip-off = giá cắt cổ, bị “chặt chém”",
+    "tighten your belt = thắt lưng buộc bụng"
+   ],
+   "hl": [
+    "splash out",
+    "a rip-off",
+    "tighten your belt"
+   ],
+   "title": "Lưu lại 3 cụm",
+   "sub": "Dùng cho Speaking, tránh Writing Task 2",
+   "start": 67.5,
+   "pal": "ocean",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5
+   ],
+   "beats": 8.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Cuối tháng bạn có phải “tighten your belt”? 😅",
+    "👇 Comment số câu đoán đúng!"
+   ],
+   "start": 75.5,
+   "pal": "sunset",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Đoán cụm từ qua EMOJI – chủ đề tiền bạc 🤑 3 cụm sinh viên nào cũng “thấm”, nhất là dịp cuối tháng!\nComment số câu bạn đoán đúng nhé 👇 (Dùng cho Speaking, tránh Writing Task 2.)",
+ "comment": "✅ Đáp án / tóm tắt:\n💸💦 splash out – vung tiền mua sắm\n😱🧾💰 a rip-off – giá cắt cổ, bị “chặt chém”\n👖🔒💰 tighten your belt – thắt lưng buộc bụng\n🔥 Kể 1 lần bạn “splash out” bằng tiếng Anh!",
+ "tags": "#IELTSSpeaking #Idioms",
+ "totalBeats": 81.5,
+ "audio": "v2/v2-2027-03-27-emoji-tien-bac.mp3"
+}

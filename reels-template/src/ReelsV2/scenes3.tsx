@@ -123,7 +123,7 @@ const RankScene: React.FC<SceneProps> = ({ s, fpb, lb, p, bpm }) => {
   const { fps } = useVideoConfig();
   const n = s.items.length;
   const rev = lb >= s.revealAt;
-  const H = 230;
+  const H = s.items.some((it: any) => it.t.length > 68) ? 292 : 230;
   const sp = rev ? spring({ frame: f - s.revealAt * fpb, fps, config: { damping: 14 } }) : 0;
   return (
     <AbsoluteFill style={{ ...PAD, alignItems: "center" }}>

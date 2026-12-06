@@ -1,0 +1,136 @@
+{
+ "id": "v2-2027-03-23-wordle-score-cram",
+ "date": "2027-03-23",
+ "slug": "wordle-score-cram",
+ "series": "wordle",
+ "level": "Mind Boost",
+ "title": "Đoán từ kiểu Wordle: score & cram",
+ "bpm": 122,
+ "style": "chip",
+ "key": "F",
+ "seed": 761,
+ "palettes": [
+  "neon",
+  "peach",
+  "lime",
+  "candy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Wordle IELTS",
+    "lần 5",
+    "chủ đề thi cử!"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "🟩",
+   "sub": "1 từ 5 chữ + 1 từ 4 chữ",
+   "start": 0.0,
+   "pal": "neon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "wordle",
+   "answer": "SCORE",
+   "guesses": [
+    "STORE",
+    "SCARE"
+   ],
+   "hint": "điểm số",
+   "vi": "điểm số",
+   "ex": "I need an overall score of 6.5 to apply.",
+   "exHl": "overall score",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "peach",
+   "rowAt": [
+    0.75,
+    2.75
+   ],
+   "hintAt": 4.75,
+   "thinkAt": 5.5,
+   "revealAt": 15.5,
+   "beats": 23.75,
+   "flash": [
+    15.5
+   ],
+   "viAt": 17.75,
+   "exAt": 19.5
+  },
+  {
+   "type": "wordle",
+   "answer": "CRAM",
+   "guesses": [
+    "CLAM",
+    "TRAM"
+   ],
+   "hint": "học nhồi nhét (động từ)",
+   "vi": "học nhồi, học gạo",
+   "ex": "Cramming the night before an exam rarely works.",
+   "exHl": "Cramming",
+   "n": "2/2",
+   "start": 29.25,
+   "pal": "lime",
+   "rowAt": [
+    0.75,
+    2.5
+   ],
+   "hintAt": 4.25,
+   "thinkAt": 5.0,
+   "revealAt": 15.0,
+   "beats": 23.0,
+   "flash": [
+    15.0
+   ],
+   "viAt": 17.0,
+   "exAt": 18.75
+  },
+  {
+   "type": "recap",
+   "items": [
+    "an overall score of 6.5",
+    "cram for an exam = học nhồi"
+   ],
+   "hl": [
+    "overall score",
+    "cram"
+   ],
+   "title": "Lưu lại 2 từ",
+   "start": 52.25,
+   "pal": "candy",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đoán ra ở lượt mấy?",
+    "👇 Comment đáp án nhé!"
+   ],
+   "start": 59.25,
+   "pal": "neon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Wordle IELTS lần 5 🟩 Chủ đề thi cử: 1 từ 5 chữ và 1 từ 4 chữ học sinh nào cũng cần.\nBạn đoán ra ở lượt mấy? Comment nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n🟩 SCORE – điểm số\n🟩 CRAM – học nhồi, học gạo\n🔥 Bạn có hay “cram” trước kỳ thi không? Trả lời bằng 1 câu tiếng Anh!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 65.25,
+ "audio": "v2/v2-2027-03-23-wordle-score-cram.mp3"
+}

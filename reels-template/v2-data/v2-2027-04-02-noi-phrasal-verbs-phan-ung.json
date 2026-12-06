@@ -1,0 +1,176 @@
+{
+ "id": "v2-2027-04-02-noi-phrasal-verbs-phan-ung",
+ "date": "2027-04-02",
+ "slug": "noi-phrasal-verbs-phan-ung",
+ "series": "match",
+ "level": "Mind Boost",
+ "title": "Nối cụm từ: phrasal verbs Task 2 & câu phản ứng khi nói",
+ "bpm": 112,
+ "style": "amapiano",
+ "key": "B",
+ "seed": 304,
+ "palettes": [
+  "ocean",
+  "peach",
+  "lime"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Nối cụm từ",
+    "trong 4 giây",
+    "Writing + Speaking"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🔗",
+   "sub": "8 cụm dùng ngay được",
+   "start": 0.0,
+   "pal": "ocean",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "match",
+   "title": "Phrasal verbs (Writing Task 2)",
+   "pairs": [
+    [
+     "cut down on",
+     "cắt giảm"
+    ],
+    [
+     "come up with",
+     "nghĩ ra"
+    ],
+    [
+     "look into",
+     "xem xét, điều tra"
+    ],
+    [
+     "phase out",
+     "loại bỏ dần"
+    ]
+   ],
+   "order": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "note": "Governments should phase out single-use plastics.",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "peach",
+   "leftAt": [
+    0.75,
+    1.15,
+    1.55,
+    1.9500000000000002
+   ],
+   "rightAt": [
+    2.55,
+    2.95,
+    3.35,
+    3.7500000000000004
+   ],
+   "thinkAt": 4.5,
+   "revealAt": 14.0,
+   "beats": 23.0,
+   "flash": [
+    14.0
+   ],
+   "lineAt": [
+    14.0,
+    14.75,
+    15.5,
+    16.25
+   ],
+   "noteAt": 17.75
+  },
+  {
+   "type": "match",
+   "title": "Câu phản ứng (Speaking)",
+   "leftLabel": "CÂU NÓI",
+   "rightLabel": "NGHĨA",
+   "pairs": [
+    [
+     "Fair enough.",
+     "Cũng hợp lý."
+    ],
+    [
+     "No way!",
+     "Thật á? / Không đời nào!"
+    ],
+    [
+     "Same here.",
+     "Mình cũng vậy."
+    ],
+    [
+     "It depends.",
+     "Còn tuỳ."
+    ]
+   ],
+   "order": [
+    2,
+    0,
+    3,
+    1
+   ],
+   "note": "Dùng khi trò chuyện thân mật",
+   "n": "2/2",
+   "start": 28.5,
+   "pal": "lime",
+   "leftAt": [
+    0.75,
+    1.15,
+    1.55,
+    1.9500000000000002
+   ],
+   "rightAt": [
+    2.55,
+    2.95,
+    3.35,
+    3.7500000000000004
+   ],
+   "thinkAt": 4.5,
+   "revealAt": 14.0,
+   "beats": 23.0,
+   "flash": [
+    14.0
+   ],
+   "lineAt": [
+    14.0,
+    14.75,
+    15.5,
+    16.25
+   ],
+   "noteAt": 17.75
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn nối đúng mấy cặp?",
+    "👇 Comment số cặp đúng!"
+   ],
+   "start": 51.5,
+   "pal": "ocean",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Nối cụm từ trong 4 giây 🔗 4 phrasal verbs “ăn điểm” cho Writing Task 2 và 4 câu phản ứng tự nhiên khi nói chuyện.\nComment số cặp bạn nối đúng nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\ncut down on = cắt giảm • come up with = nghĩ ra • look into = xem xét, điều tra • phase out = loại bỏ dần\nFair enough. = Cũng hợp lý. • No way! = Thật á? / Không đời nào! • Same here. = Mình cũng vậy. • It depends. = Còn tuỳ.\n🔥 Viết 1 câu Task 2 với “cut down on”!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 57.5,
+ "audio": "v2/v2-2027-04-02-noi-phrasal-verbs-phan-ung.mp3"
+}

@@ -1,0 +1,215 @@
+{
+ "id": "v2-2027-03-25-tin-nhan-goi-mon",
+ "date": "2027-03-25",
+ "slug": "tin-nhan-goi-mon",
+ "series": "convo",
+ "level": "Mind Solid",
+ "title": "Học qua tin nhắn: gọi trà sữa & rủ bạn đặt pizza",
+ "bpm": 112,
+ "style": "amapiano",
+ "key": "G",
+ "seed": 78,
+ "palettes": [
+  "candy",
+  "cream",
+  "lime",
+  "peach"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Gọi món",
+    "bằng tiếng Anh",
+    "sao cho tự nhiên?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🧋",
+   "sub": "2 tình huống siêu đời thường",
+   "start": 0.0,
+   "pal": "candy",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "convo",
+   "name": "Quán trà sữa",
+   "avatar": "🧋",
+   "msgs": [
+    {
+     "side": "l",
+     "text": "Hi! What can I get for you?"
+    },
+    {
+     "side": "r",
+     "text": "Can I have a large milk tea with less sugar, please?",
+     "hl": [
+      "Can I have",
+      "with less sugar"
+     ]
+    },
+    {
+     "side": "l",
+     "text": "Sure. Anything else?"
+    },
+    {
+     "side": "r",
+     "text": "That's all, thanks.",
+     "hl": [
+      "That's all"
+     ]
+    }
+   ],
+   "notes": [
+    "Can I have…, please? = cho mình… (gọi món lịch sự)",
+    "That's all = vậy thôi ạ"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "cream",
+   "msgAt": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "notesAt": [
+    8.25,
+    10.0
+   ],
+   "beats": 14.25,
+   "flash": [
+    8.25
+   ]
+  },
+  {
+   "type": "convo",
+   "name": "Bạn cùng phòng",
+   "avatar": "🧑‍🎤",
+   "msgs": [
+    {
+     "side": "l",
+     "text": "I'm starving. Shall we order some pizza?",
+     "hl": [
+      "I'm starving"
+     ]
+    },
+    {
+     "side": "r",
+     "text": "Sure! Let's split the bill.",
+     "hl": [
+      "split the bill"
+     ]
+    },
+    {
+     "side": "l",
+     "text": "Deal! Pepperoni or seafood?"
+    },
+    {
+     "side": "r",
+     "text": "Either is fine with me.",
+     "hl": [
+      "Either is fine with me"
+     ]
+    }
+   ],
+   "notes": [
+    "split the bill = chia tiền",
+    "Either is fine with me = cái nào cũng được"
+   ],
+   "n": "2/3",
+   "start": 19.75,
+   "pal": "lime",
+   "msgAt": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "notesAt": [
+    8.25,
+    10.0
+   ],
+   "beats": 14.25,
+   "flash": [
+    8.25
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Can I have a milk tea ___ less sugar?",
+   "options": [
+    "with",
+    "by"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "with less sugar / with no ice",
+   "n": "3/3",
+   "start": 34.0,
+   "pal": "peach",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 11.5,
+   "explainAt": 13.0,
+   "beats": 16.5,
+   "flash": [
+    11.5
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Can I have…, please?",
+    "with less sugar / with no ice",
+    "Let's split the bill.",
+    "Either is fine with me."
+   ],
+   "hl": [
+    "Can I have",
+    "less sugar",
+    "split the bill",
+    "Either is fine"
+   ],
+   "title": "Lưu lại 4 câu 🧋",
+   "start": 50.5,
+   "pal": "peach",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn hay gọi món gì?",
+    "👇 Comment bằng tiếng Anh nhé!"
+   ],
+   "start": 59.5,
+   "pal": "candy",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Gọi món bằng tiếng Anh sao cho tự nhiên? 🧋 2 tình huống siêu đời thường: gọi trà sữa và rủ bạn cùng phòng đặt pizza.\nBạn hay gọi món gì? Comment bằng tiếng Anh nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nCan I have…, please? = cho mình… (gọi món lịch sự) • That's all = vậy thôi ạ\nsplit the bill = chia tiền • Either is fine with me = cái nào cũng được\n• Can I have a milk tea with less sugar?\n🔥 Gọi 1 ly trà sữa “ít đá, không đường” bằng tiếng Anh!",
+ "tags": "#TiengAnhGiaoTiep #HocIELTS",
+ "totalBeats": 65.5,
+ "audio": "v2/v2-2027-03-25-tin-nhan-goi-mon.mp3"
+}

@@ -1,0 +1,193 @@
+{
+ "id": "v2-2027-03-30-vietlish-di-kham-benh",
+ "date": "2027-03-30",
+ "slug": "vietlish-di-kham-benh",
+ "series": "vietlish",
+ "level": "Mind Solid",
+ "title": "Người Việt nói vs bản xứ nói – đi khám bệnh",
+ "bpm": 118,
+ "style": "afro",
+ "key": "F",
+ "seed": 907,
+ "palettes": [
+  "mint",
+  "sky",
+  "cream",
+  "blush"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Đi khám bệnh",
+    "nói tiếng Anh",
+    "sao cho đúng?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🤒",
+   "sub": "4 câu hay nói sai",
+   "start": 0.0,
+   "pal": "mint",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chat",
+   "bad": "I have a headache since yesterday.",
+   "good": "I've had a headache since yesterday.",
+   "hl": [
+    "I've had"
+   ],
+   "note": "since + mốc thời gian → hiện tại hoàn thành",
+   "ex": "I've had a cold for three days.",
+   "exHl": [
+    "I've had a cold"
+   ],
+   "n": "1/4",
+   "start": 5.5,
+   "pal": "sky",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I go to doctor.",
+   "good": "I went to see a doctor.",
+   "hl": [
+    "see a doctor"
+   ],
+   "note": "see a doctor (cần mạo từ a)",
+   "ex": "You should see a doctor if it gets worse.",
+   "exHl": [
+    "see a doctor"
+   ],
+   "n": "2/4",
+   "start": 17.5,
+   "pal": "cream",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I feel not well today.",
+   "good": "I don't feel well today.",
+   "hl": [
+    "don't feel well"
+   ],
+   "note": "Phủ định dùng trợ động từ: don't feel",
+   "ex": "I didn't feel well, so I stayed at home.",
+   "exHl": [
+    "didn't feel well"
+   ],
+   "n": "3/4",
+   "start": 29.5,
+   "pal": "blush",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "The doctor said me to rest.",
+   "good": "The doctor told me to rest.",
+   "hl": [
+    "told me to rest"
+   ],
+   "note": "tell somebody to + V (say không đi trực tiếp với người)",
+   "ex": "My mum told me to drink more water.",
+   "exHl": [
+    "told me to drink"
+   ],
+   "n": "4/4",
+   "start": 41.5,
+   "pal": "sky",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "I've had a headache since yesterday.",
+    "I went to see a doctor.",
+    "I don't feel well today.",
+    "The doctor told me to rest."
+   ],
+   "hl": [
+    "I've had",
+    "see a doctor",
+    "don't feel well",
+    "told me to rest"
+   ],
+   "start": 53.5,
+   "pal": "blush",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn từng nói sai câu nào?",
+    "👇 Comment số câu cho thầy biết!"
+   ],
+   "start": 62.5,
+   "pal": "mint",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Đi khám bệnh nói tiếng Anh sao cho đúng? 🤒 4 câu người Việt hay nói sai khi kể về sức khoẻ.\nBạn từng nói sai câu nào? Comment số câu 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• I have a headache since yesterday. ❌ → I've had a headache since yesterday. ✅\n• I go to doctor. ❌ → I went to see a doctor. ✅\n• I feel not well today. ❌ → I don't feel well today. ✅\n• The doctor said me to rest. ❌ → The doctor told me to rest. ✅\n🔥 Sửa câu: “The teacher said us to be quiet.”",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-03-30-vietlish-di-kham-benh.mp3"
+}

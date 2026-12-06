@@ -1,0 +1,133 @@
+{
+ "id": "v2-2027-04-01-ca-thang-tu-myth-fact",
+ "date": "2027-04-01",
+ "slug": "ca-thang-tu-myth-fact",
+ "series": "myth",
+ "level": "Mind Boost",
+ "title": "Cá tháng Tư: Myth hay Fact về IELTS Speaking & Writing",
+ "bpm": 124,
+ "style": "chip",
+ "key": "C",
+ "seed": 764,
+ "palettes": [
+  "lemon",
+  "navy",
+  "candy",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Cá tháng Tư 🐟",
+    "thật hay đùa?",
+    "MYTH hay FACT?"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "🤡",
+   "sub": "2 câu về bài thi IELTS",
+   "start": 0.0,
+   "pal": "lemon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "myth",
+   "claim": "Speaking chỉ chấm phát âm, không chấm từ vựng.",
+   "answer": "MYTH",
+   "explain": [
+    "Speaking chấm 4 tiêu chí ngang nhau.",
+    "Fluency & Coherence • Lexical Resource • Grammar • Pronunciation.",
+    "Từ vựng chiếm 1/4 số điểm – đừng bỏ qua!"
+   ],
+   "source": "ielts.org – Speaking band descriptors",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "navy",
+   "btnAt": 2,
+   "thinkAt": 2.5,
+   "revealAt": 13.0,
+   "explainAt": [
+    14.5,
+    16.0,
+    17.5
+   ],
+   "sourceAt": 19.0,
+   "beats": 22.5,
+   "flash": [
+    13.0
+   ]
+  },
+  {
+   "type": "myth",
+   "claim": "Writing Task 1 nên làm trong khoảng 20 phút.",
+   "answer": "FACT",
+   "explain": [
+    "Writing có 60 phút cho cả 2 task.",
+    "Gợi ý: Task 1 khoảng 20 phút, Task 2 khoảng 40 phút.",
+    "Task 2 có trọng số lớn hơn nên cần nhiều thời gian hơn."
+   ],
+   "source": "ielts.org – Writing test format",
+   "n": "2/2",
+   "start": 28.0,
+   "pal": "candy",
+   "btnAt": 2,
+   "thinkAt": 2.5,
+   "revealAt": 13.0,
+   "explainAt": [
+    14.5,
+    16.0,
+    17.5
+   ],
+   "sourceAt": 19.0,
+   "beats": 22.5,
+   "flash": [
+    13.0
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Speaking: 4 tiêu chí, từ vựng = 1/4",
+    "Writing: Task 1 ~20 phút, Task 2 ~40 phút"
+   ],
+   "hl": [
+    "4 tiêu chí",
+    "~20 phút"
+   ],
+   "start": 50.5,
+   "pal": "mint",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Hôm nay bạn bị “lừa” chưa? 🐟",
+    "👇 Comment MYTH/FACT của bạn!"
+   ],
+   "start": 57.5,
+   "pal": "lemon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Cá tháng Tư: thật hay đùa? 🐟 2 câu về bài thi IELTS – bạn có bị “lừa” không?\nĐoán MYTH hay FACT rồi comment nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• “Speaking chỉ chấm phát âm, không chấm từ vựng.” → MYTH\n• “Writing Task 1 nên làm trong khoảng 20 phút.” → FACT\n🔥 Bạn thường dành bao nhiêu phút cho Task 1? Comment cho thầy biết!",
+ "tags": "#HocIELTS #IELTS",
+ "totalBeats": 63.5,
+ "audio": "v2/v2-2027-04-01-ca-thang-tu-myth-fact.mp3"
+}

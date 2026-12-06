@@ -1,0 +1,193 @@
+{
+ "id": "v2-2027-03-21-vietlish-du-lich",
+ "date": "2027-03-21",
+ "slug": "vietlish-du-lich",
+ "series": "vietlish",
+ "level": "Mind Boost",
+ "title": "Người Việt nói vs bản xứ nói – kể chuyện du lịch",
+ "bpm": 120,
+ "style": "afro",
+ "key": "C",
+ "seed": 285,
+ "palettes": [
+  "ocean",
+  "cream",
+  "blush",
+  "lemon"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Kể chuyện du lịch",
+    "bằng tiếng Anh",
+    "4 lỗi hay gặp"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "✈️",
+   "sub": "Speaking Part 1 & 2",
+   "start": 0.0,
+   "pal": "ocean",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chat",
+   "bad": "I have a plan to travel to Korea.",
+   "good": "I'm planning to travel to Korea.",
+   "hl": [
+    "I'm planning to"
+   ],
+   "note": "be planning to + V: tự nhiên hơn",
+   "ex": "I'm planning to visit my cousins this summer.",
+   "exHl": [
+    "I'm planning to visit"
+   ],
+   "n": "1/4",
+   "start": 5.5,
+   "pal": "cream",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "Can you take for me a photo?",
+   "good": "Could you take a photo of me?",
+   "hl": [
+    "take a photo of me"
+   ],
+   "note": "take a photo of somebody",
+   "ex": "Could you take a photo of us, please?",
+   "exHl": [
+    "take a photo of us"
+   ],
+   "n": "2/4",
+   "start": 17.5,
+   "pal": "blush",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "The trip makes me very relax.",
+   "good": "The trip was really relaxing.",
+   "hl": [
+    "really relaxing"
+   ],
+   "note": "relaxing = khiến thư giãn • relaxed = cảm thấy thư giãn",
+   "ex": "I felt so relaxed on the beach.",
+   "exHl": [
+    "relaxed"
+   ],
+   "n": "3/4",
+   "start": 29.5,
+   "pal": "lemon",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I went to Da Nang by plane in 1 hour.",
+   "good": "It took me an hour to fly to Da Nang.",
+   "hl": [
+    "It took me an hour"
+   ],
+   "note": "It takes + người + thời gian + to V",
+   "ex": "It takes me 20 minutes to get to school.",
+   "exHl": [
+    "It takes me 20 minutes"
+   ],
+   "n": "4/4",
+   "start": 41.5,
+   "pal": "cream",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "I'm planning to travel to Korea.",
+    "Could you take a photo of me?",
+    "The trip was really relaxing.",
+    "It took me an hour to fly to Da Nang."
+   ],
+   "hl": [
+    "I'm planning to",
+    "take a photo of me",
+    "really relaxing",
+    "It took me an hour"
+   ],
+   "start": 53.5,
+   "pal": "lemon",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Chuyến đi đáng nhớ nhất của bạn?",
+    "👇 Comment bằng tiếng Anh nhé!"
+   ],
+   "start": 62.5,
+   "pal": "ocean",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Kể chuyện du lịch bằng tiếng Anh ✈️ 4 lỗi rất hay gặp ở Speaking Part 1 và Part 2 – sửa ngay cho tự nhiên.\nChuyến đi đáng nhớ nhất của bạn là gì? Comment bằng tiếng Anh nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• I have a plan to travel to Korea. ❌ → I'm planning to travel to Korea. ✅\n• Can you take for me a photo? ❌ → Could you take a photo of me? ✅\n• The trip makes me very relax. ❌ → The trip was really relaxing. ✅\n• I went to Da Nang by plane in 1 hour. ❌ → It took me an hour to fly to Da Nang. ✅\n🔥 Trả lời: “How long does it take you to get to school?”",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-03-21-vietlish-du-lich.mp3"
+}

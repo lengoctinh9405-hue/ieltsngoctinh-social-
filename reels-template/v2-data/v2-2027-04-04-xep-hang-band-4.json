@@ -1,0 +1,151 @@
+{
+ "id": "v2-2027-04-04-xep-hang-band-4",
+ "date": "2027-04-04",
+ "slug": "xep-hang-band-4",
+ "series": "rank",
+ "level": "Mind Solid",
+ "title": "Xếp hạng Band: Speaking Part 1 & câu mở bài Task 1",
+ "bpm": 112,
+ "style": "pop",
+ "key": "E",
+ "seed": 315,
+ "palettes": [
+  "peach",
+  "graph",
+  "mint",
+  "navy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Xếp hạng Band",
+    "lần 4",
+    "đoán đúng không?"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "🏅",
+   "sub": "Speaking + Writing Task 1",
+   "start": 0.0,
+   "pal": "peach",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "rank",
+   "question": "“Do you like music?” – xếp từ thấp → cao",
+   "items": [
+    {
+     "t": "Yes. Music is good.",
+     "band": "4.5",
+     "why": "quá ngắn, chung chung"
+    },
+    {
+     "t": "Yes, I like music because it makes me happy.",
+     "band": "5.5",
+     "why": "đúng nhưng cơ bản"
+    },
+    {
+     "t": "Definitely – I listen to K-pop on my way to school; it really lifts my mood.",
+     "band": "7",
+     "why": "tự nhiên, có chi tiết",
+     "hl": [
+      "Definitely",
+      "lifts my mood"
+     ]
+    }
+   ],
+   "order": [
+    2,
+    1,
+    0
+   ],
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "graph",
+   "itemAt": [
+    1.25,
+    2.0,
+    2.75
+   ],
+   "thinkAt": 3.75,
+   "revealAt": 14.25,
+   "beats": 22.75,
+   "flash": [
+    14.25
+   ],
+   "whyAt": 15.75
+  },
+  {
+   "type": "rank",
+   "question": "Câu mở bài Task 1 – xếp từ thấp → cao",
+   "items": [
+    {
+     "t": "The chart is about people.",
+     "band": "4.5",
+     "why": "thiếu thông tin"
+    },
+    {
+     "t": "The chart shows how many people use buses.",
+     "band": "5.5",
+     "why": "có ý nhưng thiếu nơi, thời gian"
+    },
+    {
+     "t": "The bar chart compares the number of bus users in three cities in 2025.",
+     "band": "7",
+     "why": "đủ: loại biểu đồ, đối tượng, nơi, thời gian",
+     "hl": [
+      "compares",
+      "the number of"
+     ]
+    }
+   ],
+   "order": [
+    1,
+    2,
+    0
+   ],
+   "n": "2/2",
+   "start": 28.25,
+   "pal": "mint",
+   "itemAt": [
+    1.25,
+    2.0,
+    2.75
+   ],
+   "thinkAt": 3.75,
+   "revealAt": 14.25,
+   "beats": 22.75,
+   "flash": [
+    14.25
+   ],
+   "whyAt": 15.75
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn xếp đúng không?",
+    "👇 Comment thứ tự của bạn!"
+   ],
+   "start": 51.0,
+   "pal": "peach",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Xếp hạng Band – lần 4 🏅 1 câu trả lời Speaking Part 1 và 1 câu mở bài Writing Task 1: câu nào điểm cao nhất?\nComment thứ tự bạn đoán nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nBand 4.5: Yes. Music is good. → Band 5.5: Yes, I like music because it makes me happy. → Band 7: Definitely – I listen to K-pop on my way to school; it really lifts my mood.\nBand 4.5: The chart is about people. → Band 5.5: The chart shows how many people use buses. → Band 7: The bar chart compares the number of bus users in three cities in 2025.\n🔥 Viết câu mở bài Task 1 cho biểu đồ đường về giá nhà ở 2 thành phố, 2010–2025!",
+ "tags": "#IELTSSpeaking #IELTSWriting",
+ "totalBeats": 57.0,
+ "audio": "v2/v2-2027-04-04-xep-hang-band-4.mp3"
+}

@@ -1,0 +1,185 @@
+{
+ "id": "v2-2027-03-26-trong-am-tion-ic",
+ "date": "2027-03-26",
+ "slug": "trong-am-tion-ic",
+ "series": "stress",
+ "level": "Mind Boost",
+ "title": "Trọng âm: education, economy, economic – quy tắc đuôi -tion, -ic",
+ "bpm": 112,
+ "style": "synthwave",
+ "key": "B",
+ "seed": 147,
+ "palettes": [
+  "retro",
+  "mint",
+  "graph",
+  "peach"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Đuôi -tion, -ic",
+    "trọng âm ở đâu?",
+    "1 quy tắc nhớ mãi"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🎵",
+   "sub": "Pronunciation",
+   "start": 0.0,
+   "pal": "retro",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "stress",
+   "think": 4,
+   "word": "education",
+   "vi": "giáo dục",
+   "syll": [
+    "ed",
+    "u",
+    "ca",
+    "tion"
+   ],
+   "stress": 2,
+   "tip": "Đuôi -tion: nhấn âm ngay trước -tion → ed-u-CA-tion",
+   "tipHl": [
+    "ed-u-CA-tion"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "mint",
+   "syllAt": [
+    0.75,
+    1.25,
+    1.75,
+    2.25
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 11.5,
+   "beats": 19.0,
+   "flash": [
+    11.5
+   ],
+   "readAt": 12.5,
+   "tipAt": 15.0
+  },
+  {
+   "type": "stress",
+   "think": 4,
+   "word": "economy",
+   "vi": "nền kinh tế",
+   "syll": [
+    "e",
+    "con",
+    "o",
+    "my"
+   ],
+   "stress": 1,
+   "tip": "e-CON-o-my: nhấn âm 2",
+   "tipHl": [
+    "e-CON-o-my"
+   ],
+   "n": "2/3",
+   "start": 24.5,
+   "pal": "graph",
+   "syllAt": [
+    0.75,
+    1.25,
+    1.75,
+    2.25
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 11.5,
+   "beats": 19.0,
+   "flash": [
+    11.5
+   ],
+   "readAt": 12.5,
+   "tipAt": 15.0
+  },
+  {
+   "type": "stress",
+   "think": 4,
+   "word": "economic",
+   "vi": "thuộc kinh tế",
+   "syll": [
+    "e",
+    "co",
+    "nom",
+    "ic"
+   ],
+   "stress": 2,
+   "tip": "Đuôi -ic: nhấn âm ngay trước -ic → e-co-NOM-ic",
+   "tipHl": [
+    "e-co-NOM-ic"
+   ],
+   "n": "3/3",
+   "start": 43.5,
+   "pal": "peach",
+   "syllAt": [
+    0.75,
+    1.25,
+    1.75,
+    2.25
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 11.5,
+   "beats": 19.0,
+   "flash": [
+    11.5
+   ],
+   "readAt": 12.5,
+   "tipAt": 15.0
+  },
+  {
+   "type": "recap",
+   "items": [
+    "ed-u-CA-tion  (education)",
+    "e-CON-o-my  (economy)",
+    "e-co-NOM-ic  (economic)"
+   ],
+   "hl": [
+    "CA",
+    "CON",
+    "NOM"
+   ],
+   "title": "Nhớ trọng âm",
+   "start": 62.5,
+   "pal": "peach",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5
+   ],
+   "beats": 8.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đọc đúng mấy từ?",
+    "👇 Comment “CA – CON – NOM” nhé!"
+   ],
+   "start": 70.5,
+   "pal": "retro",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Đuôi -tion, -ic – trọng âm nằm ở đâu? 🎵 1 quy tắc nhớ mãi, áp dụng cho rất nhiều từ học thuật.\nComment “CA – CON – NOM” nếu bạn đọc đúng cả 3 nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• education: ed-u-CA-tion\n• economy: e-CON-o-my\n• economic: e-co-NOM-ic\n🔥 Trọng âm của “information” và “scientific” rơi vào âm tiết nào?",
+ "tags": "#IELTSSpeaking #PhatAm",
+ "totalBeats": 76.5,
+ "audio": "v2/v2-2027-03-26-trong-am-tion-ic.mp3"
+}
