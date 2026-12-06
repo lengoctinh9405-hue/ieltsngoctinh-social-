@@ -1,0 +1,193 @@
+{
+ "id": "v2-2027-10-26-vietlish-moi-truong",
+ "date": "2027-10-26",
+ "slug": "vietlish-moi-truong",
+ "series": "vietlish",
+ "level": "Mind Solid",
+ "title": "Người Việt nói vs bản xứ nói – nói về môi trường",
+ "bpm": 118,
+ "style": "funk",
+ "key": "C",
+ "seed": 137,
+ "palettes": [
+  "forest",
+  "mint",
+  "sky",
+  "cream"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Nói về môi trường",
+    "4 lỗi cơ bản",
+    "ai cũng từng mắc"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🌱",
+   "sub": "Speaking Part 1 & Writing",
+   "start": 0.0,
+   "pal": "forest",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chat",
+   "bad": "Pollution is very serious problem.",
+   "good": "Pollution is a very serious problem.",
+   "hl": [
+    "a very serious problem"
+   ],
+   "note": "problem đếm được, số ít → cần “a”",
+   "ex": "Traffic is a big problem in my city.",
+   "exHl": [
+    "a big problem"
+   ],
+   "n": "1/4",
+   "start": 5.5,
+   "pal": "mint",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "We must protect environment.",
+   "good": "We must protect the environment.",
+   "hl": [
+    "the environment"
+   ],
+   "note": "môi trường tự nhiên → luôn là “the environment”",
+   "ex": "Cycling is good for the environment.",
+   "exHl": [
+    "the environment"
+   ],
+   "n": "2/4",
+   "start": 17.5,
+   "pal": "sky",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "There are many rubbishes on the beach.",
+   "good": "There is a lot of rubbish on the beach.",
+   "hl": [
+    "a lot of rubbish"
+   ],
+   "note": "rubbish không đếm được → a lot of + is",
+   "ex": "Please don't leave rubbish in the park.",
+   "exHl": [
+    "rubbish"
+   ],
+   "n": "3/4",
+   "start": 29.5,
+   "pal": "cream",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "Plastic bags is harmful.",
+   "good": "Plastic bags are harmful.",
+   "hl": [
+    "are harmful"
+   ],
+   "note": "Chủ ngữ số nhiều → are",
+   "ex": "Plastic straws are being replaced by paper ones.",
+   "exHl": [
+    "are being replaced"
+   ],
+   "n": "4/4",
+   "start": 41.5,
+   "pal": "mint",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Pollution is a very serious problem.",
+    "We must protect the environment.",
+    "There is a lot of rubbish on the beach.",
+    "Plastic bags are harmful."
+   ],
+   "hl": [
+    "a very serious problem",
+    "the environment",
+    "a lot of rubbish",
+    "are harmful"
+   ],
+   "start": 53.5,
+   "pal": "cream",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn từng nói sai câu nào?",
+    "👇 Comment số câu cho thầy biết!"
+   ],
+   "start": 62.5,
+   "pal": "forest",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Nói về môi trường bằng tiếng Anh 🌱 4 lỗi cơ bản mà rất nhiều bạn mắc ngay câu đầu tiên.\nBạn từng nói sai câu nào? Comment số câu nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• Pollution is very serious problem. ❌ → Pollution is a very serious problem. ✅\n• We must protect environment. ❌ → We must protect the environment. ✅\n• There are many rubbishes on the beach. ❌ → There is a lot of rubbish on the beach. ✅\n• Plastic bags is harmful. ❌ → Plastic bags are harmful. ✅\n🔥 Sửa câu: “Air pollution make people sick.”",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-10-26-vietlish-moi-truong.mp3"
+}

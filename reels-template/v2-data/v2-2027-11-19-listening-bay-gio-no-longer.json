@@ -1,0 +1,186 @@
+{
+ "id": "v2-2027-11-19-listening-bay-gio-no-longer",
+ "date": "2027-11-19",
+ "slug": "listening-bay-gio-no-longer",
+ "series": "listening",
+ "level": "Mind Master",
+ "title": "Bẫy Listening: giờ bị đổi & “no longer”",
+ "bpm": 116,
+ "style": "pop",
+ "key": "B",
+ "seed": 698,
+ "palettes": [
+  "navy",
+  "cream",
+  "lemon",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Nghe đúng từ",
+    "mà vẫn chọn sai?",
+    "2 bẫy Listening"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🎧",
+   "sub": "Đọc lời thoại – đoán đáp án",
+   "start": 0.0,
+   "pal": "navy",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "evidence",
+   "label": "LISTENING • BẪY GIỜ GIẤC",
+   "mode": "transcript",
+   "lines": [
+    {
+     "who": "A",
+     "name": "Guide",
+     "text": "The science museum normally closes at 6 pm."
+    },
+    {
+     "who": "B",
+     "name": "Visitor",
+     "text": "Great, so we've got plenty of time."
+    },
+    {
+     "who": "A",
+     "name": "Guide",
+     "text": "Actually, during the winter months, it closes an hour earlier."
+    }
+   ],
+   "question": "What time does the museum close in winter?",
+   "options": [
+    "5 pm",
+    "6 pm",
+    "7 pm"
+   ],
+   "answer": 0,
+   "evidence": "closes an hour earlier",
+   "trap": "6 pm",
+   "explain": "“normally” là giờ thường ngày; mùa đông đóng sớm hơn 1 tiếng → 5 pm.",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "cream",
+   "lineAt": [
+    0.5,
+    1.75,
+    3.0
+   ],
+   "qAt": 4.75,
+   "optAt": [
+    5.5,
+    5.9,
+    6.3
+   ],
+   "thinkAt": 6.75,
+   "revealAt": 16.25,
+   "explainAt": 17.75,
+   "beats": 23.25,
+   "flash": [
+    16.25
+   ]
+  },
+  {
+   "type": "evidence",
+   "label": "LISTENING • BẪY “NO LONGER”",
+   "mode": "transcript",
+   "lines": [
+    {
+     "who": "A",
+     "name": "Staff",
+     "text": "We accept paper, glass and most plastics."
+    },
+    {
+     "who": "B",
+     "name": "Resident",
+     "text": "What about batteries and old clothes?"
+    },
+    {
+     "who": "A",
+     "name": "Staff",
+     "text": "Batteries go to a special collection point, I'm afraid, and we no longer take clothes."
+    }
+   ],
+   "question": "Which item can residents recycle at the centre?",
+   "options": [
+    "Batteries",
+    "Glass",
+    "Clothes"
+   ],
+   "answer": 1,
+   "evidence": "We accept paper, glass and most plastics",
+   "trap": "we no longer take clothes",
+   "explain": "“no longer” = không còn nhận nữa; pin phải mang đến điểm khác → chỉ còn Glass.",
+   "n": "2/2",
+   "start": 28.75,
+   "pal": "lemon",
+   "lineAt": [
+    0.5,
+    1.75,
+    3.0
+   ],
+   "qAt": 4.75,
+   "optAt": [
+    5.5,
+    5.9,
+    6.3
+   ],
+   "thinkAt": 6.75,
+   "revealAt": 16.25,
+   "explainAt": 17.75,
+   "beats": 23.25,
+   "flash": [
+    16.25
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Bẫy giờ giấc: normally… Actually… → tự tính lại",
+    "Bẫy “no longer / I'm afraid” → bị loại"
+   ],
+   "hl": [
+    "tự tính lại",
+    "no longer"
+   ],
+   "title": "Nhớ 2 bẫy này",
+   "start": 52.0,
+   "pal": "mint",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn có bị “lừa” không?",
+    "👇 Comment đáp án 2 câu nhé!"
+   ],
+   "start": 59.0,
+   "pal": "navy",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Nghe đúng từ mà vẫn chọn sai? 🎧 2 bẫy Listening chủ đề khoa học – môi trường: giờ bị đổi và cụm “no longer”.\nĐọc lời thoại, đoán trước rồi comment đáp án nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• What time does the museum close in winter? → 5 pm (“normally” là giờ thường ngày; mùa đông đóng sớm hơn 1 tiếng → 5 pm.)\n• Which item can residents recycle at the centre? → Glass (“no longer” = không còn nhận nữa; pin phải mang đến điểm khác → chỉ còn Glass.)\n🔥 Bạn từng mất điểm vì bẫy Listening nào? Comment cho thầy biết!",
+ "tags": "#IELTSListening #HocIELTS",
+ "totalBeats": 65.0,
+ "audio": "v2/v2-2027-11-19-listening-bay-gio-no-longer.mp3"
+}

@@ -1,0 +1,143 @@
+{
+ "id": "v2-2027-11-05-sai-o-dau-mua-sam-co-ban",
+ "date": "2027-11-05",
+ "slug": "sai-o-dau-mua-sam-co-ban",
+ "series": "spot",
+ "level": "Mind Solid",
+ "title": "Sai ở đâu? 3 lỗi cơ bản khi kể chuyện mua sắm & đi học",
+ "bpm": 124,
+ "style": "dance",
+ "key": "E",
+ "seed": 444,
+ "palettes": [
+  "sunset",
+  "mint",
+  "blush",
+  "lemon"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Lỗi cơ bản",
+    "mà nói nhanh",
+    "ai cũng mắc!"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🔎",
+   "sub": "Mỗi câu 1 lỗi – 4 giây",
+   "start": 0.0,
+   "pal": "sunset",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "spot",
+   "context": "Speaking Part 1",
+   "sentence": "How much [is|are] these shoes?",
+   "bad": "is",
+   "good": "are",
+   "explain": "shoes (số nhiều) → How much are…?",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "mint",
+   "wordAt": [
+    0.5,
+    0.7,
+    0.9,
+    1.1,
+    1.3
+   ],
+   "thinkAt": 2.05,
+   "revealAt": 12.55,
+   "beats": 19.55,
+   "flash": [
+    12.55
+   ],
+   "fixAt": 13.55,
+   "explainAt": 15.05
+  },
+  {
+   "type": "spot",
+   "context": "Speaking Part 1",
+   "sentence": "She [buyed|bought] a new phone last week.",
+   "bad": "buyed",
+   "good": "bought",
+   "explain": "buy → bought (động từ bất quy tắc)",
+   "n": "2/3",
+   "start": 25.05,
+   "pal": "blush",
+   "wordAt": [
+    0.5,
+    0.7,
+    0.9,
+    1.1,
+    1.3,
+    1.5,
+    1.7000000000000002
+   ],
+   "thinkAt": 2.45,
+   "revealAt": 12.95,
+   "beats": 19.95,
+   "flash": [
+    12.95
+   ],
+   "fixAt": 13.95,
+   "explainAt": 15.45
+  },
+  {
+   "type": "spot",
+   "context": "Speaking Part 1",
+   "sentence": "We [was|were] late for our science class.",
+   "bad": "was",
+   "good": "were",
+   "explain": "We → were",
+   "n": "3/3",
+   "start": 45.0,
+   "pal": "lemon",
+   "wordAt": [
+    0.5,
+    0.7,
+    0.9,
+    1.1,
+    1.3,
+    1.5,
+    1.7000000000000002
+   ],
+   "thinkAt": 2.45,
+   "revealAt": 12.95,
+   "beats": 19.95,
+   "flash": [
+    12.95
+   ],
+   "fixAt": 13.95,
+   "explainAt": 15.45
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn tìm đúng mấy lỗi?",
+    "👇 Comment 1/3, 2/3 hay 3/3!"
+   ],
+   "start": 64.95,
+   "pal": "sunset",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "3 lỗi cơ bản mà khi nói nhanh ai cũng dễ mắc 🔎 Mỗi câu có đúng 1 lỗi – bạn tìm ra trong 4 giây không?\nComment số lỗi bạn tìm được nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• is ❌ → are ✅ (shoes (số nhiều) → How much are…?)\n• buyed ❌ → bought ✅ (buy → bought (động từ bất quy tắc))\n• was ❌ → were ✅ (We → were)\n🔥 Sửa câu: “How much is these jeans?”",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 70.95,
+ "audio": "v2/v2-2027-11-05-sai-o-dau-mua-sam-co-ban.mp3"
+}

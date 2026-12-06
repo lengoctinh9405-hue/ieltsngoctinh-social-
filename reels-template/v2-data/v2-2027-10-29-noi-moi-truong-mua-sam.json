@@ -1,0 +1,174 @@
+{
+ "id": "v2-2027-10-29-noi-moi-truong-mua-sam",
+ "date": "2027-10-29",
+ "slug": "noi-moi-truong-mua-sam",
+ "series": "match",
+ "level": "Mind Boost",
+ "title": "Nối cụm từ: collocation Environment & từ vựng mua sắm",
+ "bpm": 108,
+ "style": "amapiano",
+ "key": "F",
+ "seed": 987,
+ "palettes": [
+  "ocean",
+  "lime",
+  "candy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Nối cụm từ",
+    "trong 4 giây",
+    "Environment + Shopping"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🔗",
+   "sub": "8 cụm dùng ngay được",
+   "start": 0.0,
+   "pal": "ocean",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "match",
+   "title": "Collocation Environment (Task 2)",
+   "pairs": [
+    [
+     "deplete natural resources",
+     "làm cạn kiệt tài nguyên"
+    ],
+    [
+     "curb deforestation",
+     "kiềm chế nạn phá rừng"
+    ],
+    [
+     "endangered species",
+     "loài có nguy cơ tuyệt chủng"
+    ],
+    [
+     "landfill sites",
+     "bãi chôn lấp rác"
+    ]
+   ],
+   "order": [
+    2,
+    0,
+    3,
+    1
+   ],
+   "note": "Stricter laws are needed to curb deforestation.",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "lime",
+   "leftAt": [
+    0.75,
+    1.15,
+    1.55,
+    1.9500000000000002
+   ],
+   "rightAt": [
+    2.55,
+    2.95,
+    3.35,
+    3.7500000000000004
+   ],
+   "thinkAt": 4.5,
+   "revealAt": 13.5,
+   "beats": 22.5,
+   "flash": [
+    13.5
+   ],
+   "lineAt": [
+    13.5,
+    14.25,
+    15.0,
+    15.75
+   ],
+   "noteAt": 17.25
+  },
+  {
+   "type": "match",
+   "title": "Mua sắm (Speaking)",
+   "pairs": [
+    [
+     "shop around",
+     "so sánh giá trước khi mua"
+    ],
+    [
+     "retail therapy",
+     "mua sắm để xả stress"
+    ],
+    [
+     "window-shopping",
+     "ngắm đồ, không mua"
+    ],
+    [
+     "brand-conscious",
+     "chuộng hàng hiệu"
+    ]
+   ],
+   "order": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "note": "It's always worth shopping around before you buy a phone.",
+   "n": "2/2",
+   "start": 28.0,
+   "pal": "candy",
+   "leftAt": [
+    0.75,
+    1.15,
+    1.55,
+    1.9500000000000002
+   ],
+   "rightAt": [
+    2.55,
+    2.95,
+    3.35,
+    3.7500000000000004
+   ],
+   "thinkAt": 4.5,
+   "revealAt": 13.5,
+   "beats": 22.5,
+   "flash": [
+    13.5
+   ],
+   "lineAt": [
+    13.5,
+    14.25,
+    15.0,
+    15.75
+   ],
+   "noteAt": 17.25
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn nối đúng mấy cặp?",
+    "👇 Comment số cặp đúng!"
+   ],
+   "start": 50.5,
+   "pal": "ocean",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Nối cụm từ trong 4 giây 🔗 4 collocation Environment cho Writing Task 2 và 4 cụm mua sắm siêu tự nhiên cho Speaking.\nComment số cặp bạn nối đúng nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\ndeplete natural resources = làm cạn kiệt tài nguyên • curb deforestation = kiềm chế nạn phá rừng • endangered species = loài có nguy cơ tuyệt chủng • landfill sites = bãi chôn lấp rác\nshop around = so sánh giá trước khi mua • retail therapy = mua sắm để xả stress • window-shopping = ngắm đồ, không mua • brand-conscious = chuộng hàng hiệu\n🔥 Bạn có “brand-conscious” không? Trả lời bằng 1 câu tiếng Anh!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 56.5,
+ "audio": "v2/v2-2027-10-29-noi-moi-truong-mua-sam.mp3"
+}

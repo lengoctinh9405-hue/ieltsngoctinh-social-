@@ -1,0 +1,193 @@
+{
+ "id": "v2-2027-11-15-vietlish-mon-khoa-hoc",
+ "date": "2027-11-15",
+ "slug": "vietlish-mon-khoa-hoc",
+ "series": "vietlish",
+ "level": "Mind Solid",
+ "title": "Người Việt nói vs bản xứ nói – nói về môn Khoa học",
+ "bpm": 118,
+ "style": "afro",
+ "key": "G",
+ "seed": 613,
+ "palettes": [
+  "mint",
+  "peach",
+  "sky",
+  "lemon"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Nói về",
+    "môn Khoa học",
+    "4 lỗi hay gặp"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🧪",
+   "sub": "Speaking Part 1 – Study",
+   "start": 0.0,
+   "pal": "mint",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chat",
+   "bad": "Science help us understand the world.",
+   "good": "Science helps us understand the world.",
+   "hl": [
+    "helps us"
+   ],
+   "note": "Science (số ít) → helps",
+   "ex": "Biology helps me understand my own body.",
+   "exHl": [
+    "helps me"
+   ],
+   "n": "1/4",
+   "start": 5.5,
+   "pal": "peach",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "Our teacher gave us many homeworks.",
+   "good": "Our teacher gave us a lot of homework.",
+   "hl": [
+    "a lot of homework"
+   ],
+   "note": "homework không đếm được → không thêm -s",
+   "ex": "We had a lot of homework last weekend.",
+   "exHl": [
+    "a lot of homework"
+   ],
+   "n": "2/4",
+   "start": 17.5,
+   "pal": "sky",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "Biology is the subject which I like it most.",
+   "good": "Biology is the subject I like most.",
+   "hl": [
+    "the subject I like most"
+   ],
+   "note": "Mệnh đề quan hệ: không thêm “it” ở cuối",
+   "ex": "This is the lab we use every Friday.",
+   "exHl": [
+    "the lab we use"
+   ],
+   "n": "3/4",
+   "start": 29.5,
+   "pal": "lemon",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "The experiment was failed.",
+   "good": "The experiment failed.",
+   "hl": [
+    "The experiment failed"
+   ],
+   "note": "fail là nội động từ → không dùng bị động",
+   "ex": "Our first attempt failed, so we tried again.",
+   "exHl": [
+    "failed"
+   ],
+   "n": "4/4",
+   "start": 41.5,
+   "pal": "peach",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Science helps us understand the world.",
+    "Our teacher gave us a lot of homework.",
+    "Biology is the subject I like most.",
+    "The experiment failed."
+   ],
+   "hl": [
+    "helps us",
+    "a lot of homework",
+    "the subject I like most",
+    "The experiment failed"
+   ],
+   "start": 53.5,
+   "pal": "lemon",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn thích môn Khoa học nào?",
+    "👇 Comment bằng tiếng Anh nhé!"
+   ],
+   "start": 62.5,
+   "pal": "mint",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Nói về môn Khoa học bằng tiếng Anh 🧪 4 lỗi cơ bản rất hay gặp ở Speaking Part 1 chủ đề Study.\nBạn thích môn nào nhất? Comment bằng tiếng Anh nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• Science help us understand the world. ❌ → Science helps us understand the world. ✅\n• Our teacher gave us many homeworks. ❌ → Our teacher gave us a lot of homework. ✅\n• Biology is the subject which I like it most. ❌ → Biology is the subject I like most. ✅\n• The experiment was failed. ❌ → The experiment failed. ✅\n🔥 Sửa câu: “Chemistry are my favourite subject.”",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-11-15-vietlish-mon-khoa-hoc.mp3"
+}

@@ -1,0 +1,212 @@
+{
+ "id": "v2-2027-11-10-tin-nhan-sieu-thi-bao-tang",
+ "date": "2027-11-10",
+ "slug": "tin-nhan-sieu-thi-bao-tang",
+ "series": "convo",
+ "level": "Mind Solid",
+ "title": "Học qua tin nhắn: thanh toán ở siêu thị & rủ bạn đi bảo tàng khoa học",
+ "bpm": 116,
+ "style": "afro",
+ "key": "C",
+ "seed": 957,
+ "palettes": [
+  "peach",
+  "cream",
+  "sky",
+  "candy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Câu đơn giản",
+    "dùng mỗi ngày",
+    "nói sao cho đúng?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🛒",
+   "sub": "2 tình huống siêu quen",
+   "start": 0.0,
+   "pal": "peach",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "convo",
+   "name": "Thu ngân siêu thị",
+   "avatar": "🛒",
+   "msgs": [
+    {
+     "side": "l",
+     "text": "Do you need a bag?"
+    },
+    {
+     "side": "r",
+     "text": "No, thanks. I brought my own bag.",
+     "hl": [
+      "I brought my own bag"
+     ]
+    },
+    {
+     "side": "l",
+     "text": "Great! That's 85,000 dong, please."
+    },
+    {
+     "side": "r",
+     "text": "Can I pay with my phone?",
+     "hl": [
+      "pay with my phone"
+     ]
+    }
+   ],
+   "notes": [
+    "bring my own bag = mang túi của mình",
+    "pay with my phone = trả bằng điện thoại"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "cream",
+   "msgAt": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "notesAt": [
+    8.25,
+    10.0
+   ],
+   "beats": 14.25,
+   "flash": [
+    8.25
+   ]
+  },
+  {
+   "type": "convo",
+   "name": "Bạn cùng lớp",
+   "avatar": "🧑‍🔬",
+   "msgs": [
+    {
+     "side": "l",
+     "text": "Are you free on Sunday?"
+    },
+    {
+     "side": "r",
+     "text": "Yes, I am. Why?"
+    },
+    {
+     "side": "l",
+     "text": "Let's go to the science museum!",
+     "hl": [
+      "Let's go to"
+     ]
+    },
+    {
+     "side": "r",
+     "text": "Sounds fun! What time shall we meet?",
+     "hl": [
+      "Sounds fun!",
+      "What time shall we meet?"
+     ]
+    }
+   ],
+   "notes": [
+    "Sounds fun! = nghe vui đó!",
+    "What time shall we meet? = mấy giờ mình gặp?"
+   ],
+   "n": "2/3",
+   "start": 19.75,
+   "pal": "sky",
+   "msgAt": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "notesAt": [
+    8.25,
+    10.0
+   ],
+   "beats": 14.25,
+   "flash": [
+    8.25
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Let's ___ to the science museum!",
+   "options": [
+    "go",
+    "going"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "Let's + động từ nguyên mẫu",
+   "n": "3/3",
+   "start": 34.0,
+   "pal": "candy",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 11.5,
+   "explainAt": 13.0,
+   "beats": 16.5,
+   "flash": [
+    11.5
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "I brought my own bag.",
+    "Can I pay with my phone?",
+    "Sounds fun!",
+    "What time shall we meet?"
+   ],
+   "hl": [
+    "my own bag",
+    "pay with my phone",
+    "Sounds fun",
+    "What time shall we meet"
+   ],
+   "title": "Lưu lại 4 câu 🛒",
+   "start": 50.5,
+   "pal": "candy",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Cuối tuần này bạn đi đâu?",
+    "👇 Comment bằng tiếng Anh nhé!"
+   ],
+   "start": 59.5,
+   "pal": "peach",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Câu đơn giản dùng mỗi ngày mà nói đúng mới tự tin 🛒 2 tình huống siêu quen: thanh toán ở siêu thị và rủ bạn đi bảo tàng khoa học.\nCuối tuần này bạn đi đâu? Comment bằng tiếng Anh nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nbring my own bag = mang túi của mình • pay with my phone = trả bằng điện thoại\nSounds fun! = nghe vui đó! • What time shall we meet? = mấy giờ mình gặp?\n• Let's go to the science museum!\n🔥 Rủ bạn đi xem phim cuối tuần bằng 2 câu tiếng Anh!",
+ "tags": "#TiengAnhGiaoTiep #HocIELTS",
+ "totalBeats": 65.5,
+ "audio": "v2/v2-2027-11-10-tin-nhan-sieu-thi-bao-tang.mp3"
+}

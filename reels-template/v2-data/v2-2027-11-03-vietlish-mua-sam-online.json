@@ -1,0 +1,193 @@
+{
+ "id": "v2-2027-11-03-vietlish-mua-sam-online",
+ "date": "2027-11-03",
+ "slug": "vietlish-mua-sam-online",
+ "series": "vietlish",
+ "level": "Mind Boost",
+ "title": "Người Việt nói vs bản xứ nói – mua sắm online",
+ "bpm": 118,
+ "style": "funk",
+ "key": "A",
+ "seed": 897,
+ "palettes": [
+  "lemon",
+  "sky",
+  "blush",
+  "cream"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Mua sắm online",
+    "nói tiếng Anh",
+    "sao cho chuẩn?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🛒",
+   "sub": "4 lỗi hay gặp",
+   "start": 0.0,
+   "pal": "lemon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chat",
+   "bad": "I often buy online things.",
+   "good": "I often buy things online.",
+   "hl": [
+    "buy things online"
+   ],
+   "note": "online (trạng từ) đứng sau: buy things online",
+   "ex": "More and more people buy groceries online.",
+   "exHl": [
+    "buy groceries online"
+   ],
+   "n": "1/4",
+   "start": 5.5,
+   "pal": "sky",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "This shop has a big sale off.",
+   "good": "This shop is having a big sale.",
+   "hl": [
+    "having a big sale"
+   ],
+   "note": "“sale off” là tiếng Anh kiểu Việt → a sale / on sale",
+   "ex": "These shoes are on sale for half price.",
+   "exHl": [
+    "on sale"
+   ],
+   "n": "2/4",
+   "start": 17.5,
+   "pal": "blush",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I spend a lot of money for clothes.",
+   "good": "I spend a lot of money on clothes.",
+   "hl": [
+    "money on clothes"
+   ],
+   "note": "spend money ON something",
+   "ex": "I try not to spend too much on snacks.",
+   "exHl": [
+    "spend too much on"
+   ],
+   "n": "3/4",
+   "start": 29.5,
+   "pal": "cream",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "I want to return this shirt because it's not fit.",
+   "good": "I'd like to return this shirt because it doesn't fit.",
+   "hl": [
+    "it doesn't fit"
+   ],
+   "note": "fit là động từ: It doesn't fit (me).",
+   "ex": "These jeans fit perfectly.",
+   "exHl": [
+    "fit perfectly"
+   ],
+   "n": "4/4",
+   "start": 41.5,
+   "pal": "sky",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "I often buy things online.",
+    "This shop is having a big sale.",
+    "I spend a lot of money on clothes.",
+    "I'd like to return this shirt because it doesn't fit."
+   ],
+   "hl": [
+    "buy things online",
+    "having a big sale",
+    "money on clothes",
+    "it doesn't fit"
+   ],
+   "start": 53.5,
+   "pal": "cream",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn hay mua gì online?",
+    "👇 Comment bằng tiếng Anh nhé!"
+   ],
+   "start": 62.5,
+   "pal": "lemon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Mua sắm online nói tiếng Anh sao cho chuẩn? 🛒 4 lỗi rất hay gặp khi kể chuyện săn sale, đổi trả hàng.\nBạn hay mua gì online? Comment bằng tiếng Anh nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• I often buy online things. ❌ → I often buy things online. ✅\n• This shop has a big sale off. ❌ → This shop is having a big sale. ✅\n• I spend a lot of money for clothes. ❌ → I spend a lot of money on clothes. ✅\n• I want to return this shirt because it's not fit. ❌ → I'd like to return this shirt because it doesn't fit. ✅\n🔥 Sửa câu: “I bought this dress in sale off.”",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-11-03-vietlish-mua-sam-online.mp3"
+}

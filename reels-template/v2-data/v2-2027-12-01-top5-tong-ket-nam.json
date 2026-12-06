@@ -1,0 +1,150 @@
+{
+ "id": "v2-2027-12-01-top5-tong-ket-nam",
+ "date": "2027-12-01",
+ "slug": "top5-tong-ket-nam",
+ "series": "top5",
+ "level": "Mind Boost",
+ "title": "Top 5 câu nói về cuối năm – tổng kết năm cho Speaking",
+ "bpm": 116,
+ "style": "afro",
+ "key": "C",
+ "seed": 69,
+ "palettes": [
+  "sunset",
+  "navy",
+  "candy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Tháng 12 rồi!",
+    "tổng kết năm",
+    "bằng tiếng Anh"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🎉",
+   "sub": "5 câu nói tự nhiên",
+   "start": 0.0,
+   "pal": "sunset",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "top5",
+   "title": "5 câu nói về cuối năm",
+   "items": [
+    {
+     "t": "It's been a rollercoaster of a year.",
+     "sub": "→ một năm nhiều thăng trầm"
+    },
+    {
+     "t": "I've come a long way.",
+     "sub": "→ mình đã tiến bộ rất nhiều"
+    },
+    {
+     "t": "I'm wrapping up the semester.",
+     "sub": "→ đang hoàn tất học kỳ"
+    },
+    {
+     "t": "I'm counting down to the holidays.",
+     "sub": "→ đang đếm ngược tới kỳ nghỉ"
+    },
+    {
+     "t": "I want to end the year on a high note.",
+     "sub": "→ muốn kết thúc năm thật trọn vẹn"
+    }
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "navy",
+   "itemAt": [
+    1.5,
+    4.0,
+    6.5,
+    9.0,
+    11.5
+   ],
+   "beats": 15.5,
+   "flash": [
+    11.5
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "I want to end the year ___ a high note.",
+   "options": [
+    "on",
+    "in"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "end on a high note = kết thúc thật đẹp",
+   "n": "2/3",
+   "start": 21.0,
+   "pal": "candy",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 11.5,
+   "explainAt": 13.0,
+   "beats": 16.5,
+   "flash": [
+    11.5
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "My English has come a long ___ this year.",
+   "options": [
+    "way",
+    "road"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "come a long way = tiến bộ nhiều",
+   "n": "3/3",
+   "start": 37.5,
+   "pal": "navy",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 11.5,
+   "explainAt": 13.0,
+   "beats": 16.5,
+   "flash": [
+    11.5
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Năm nay của bạn thế nào?",
+    "👇 Comment bằng 1 trong 5 câu trên!"
+   ],
+   "start": 54.0,
+   "pal": "sunset",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Tháng 12 rồi – cùng tổng kết năm bằng tiếng Anh 🎉 5 câu nói tự nhiên, dùng được ngay cho Speaking và khi nhắn tin với bạn bè.\nNăm nay của bạn thế nào? Comment bằng 1 trong 5 câu trên nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nIt's been a rollercoaster of a year. → một năm nhiều thăng trầm • I've come a long way. → mình đã tiến bộ rất nhiều • I'm wrapping up the semester. → đang hoàn tất học kỳ • I'm counting down to the holidays. → đang đếm ngược tới kỳ nghỉ • I want to end the year on a high note. → muốn kết thúc năm thật trọn vẹn\n• I want to end the year on a high note.\n• My English has come a long way this year.\n🔥 Kể 1 điều bạn “have come a long way” trong năm nay!",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 60.0,
+ "audio": "v2/v2-2027-12-01-top5-tong-ket-nam.mp3"
+}

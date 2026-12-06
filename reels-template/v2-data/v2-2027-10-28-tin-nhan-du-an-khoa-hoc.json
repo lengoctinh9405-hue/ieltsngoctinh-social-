@@ -1,0 +1,220 @@
+{
+ "id": "v2-2027-10-28-tin-nhan-du-an-khoa-hoc",
+ "date": "2027-10-28",
+ "slug": "tin-nhan-du-an-khoa-hoc",
+ "series": "convo",
+ "level": "Mind Boost",
+ "title": "Học qua tin nhắn: làm dự án Khoa học & mua đồ second-hand",
+ "bpm": 116,
+ "style": "citypop",
+ "key": "G",
+ "seed": 637,
+ "palettes": [
+  "graph",
+  "peach",
+  "lime",
+  "candy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Học qua tin nhắn",
+    "dự án Khoa học",
+    "& đồ second-hand"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "💬",
+   "sub": "Cụm từ tự nhiên cho Speaking",
+   "start": 0.0,
+   "pal": "graph",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "convo",
+   "name": "Nhóm dự án Khoa học",
+   "avatar": "🔬",
+   "msgs": [
+    {
+     "side": "l",
+     "text": "Our science project is due next Monday!"
+    },
+    {
+     "side": "r",
+     "text": "I know. Let's divide up the tasks to save time.",
+     "hl": [
+      "divide up the tasks"
+     ]
+    },
+    {
+     "side": "l",
+     "text": "OK, I'll carry out the experiment.",
+     "hl": [
+      "carry out the experiment"
+     ]
+    },
+    {
+     "side": "r",
+     "text": "Great – I'll write up the results.",
+     "hl": [
+      "write up the results"
+     ]
+    }
+   ],
+   "notes": [
+    "divide up the tasks = chia việc",
+    "carry out an experiment = tiến hành thí nghiệm",
+    "write up = viết thành báo cáo"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "peach",
+   "msgAt": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "notesAt": [
+    8.25,
+    10.0,
+    11.75
+   ],
+   "beats": 16.0,
+   "flash": [
+    8.25
+   ]
+  },
+  {
+   "type": "convo",
+   "name": "Bạn thân",
+   "avatar": "🧥",
+   "msgs": [
+    {
+     "side": "l",
+     "text": "Is that jacket new? It looks great!"
+    },
+    {
+     "side": "r",
+     "text": "Thanks! I got it second-hand for next to nothing.",
+     "hl": [
+      "second-hand",
+      "for next to nothing"
+     ]
+    },
+    {
+     "side": "l",
+     "text": "Nice! Buying used clothes is so eco-friendly.",
+     "hl": [
+      "eco-friendly"
+     ]
+    },
+    {
+     "side": "r",
+     "text": "Exactly. It's good for my wallet and the planet.",
+     "hl": [
+      "good for my wallet and the planet"
+     ]
+    }
+   ],
+   "notes": [
+    "second-hand = đồ cũ, đồ si",
+    "for next to nothing = rẻ như cho"
+   ],
+   "n": "2/3",
+   "start": 21.5,
+   "pal": "lime",
+   "msgAt": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "notesAt": [
+    8.25,
+    10.0
+   ],
+   "beats": 14.25,
+   "flash": [
+    8.25
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "The students ___ an experiment to test the water quality.",
+   "options": [
+    "carried out",
+    "made"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "carry out an experiment (không nói “make an experiment”)",
+   "n": "3/3",
+   "start": 35.75,
+   "pal": "candy",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 11.5,
+   "explainAt": 13.0,
+   "beats": 16.5,
+   "flash": [
+    11.5
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "divide up the tasks",
+    "carry out an experiment",
+    "get something second-hand",
+    "for next to nothing"
+   ],
+   "hl": [
+    "divide up",
+    "carry out",
+    "second-hand",
+    "next to nothing"
+   ],
+   "title": "Lưu lại 4 cụm 🔬",
+   "start": 52.25,
+   "pal": "candy",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn có hay mua đồ si không?",
+    "👇 Comment bằng tiếng Anh nhé!"
+   ],
+   "start": 61.25,
+   "pal": "graph",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Học tiếng Anh qua tin nhắn 💬 2 tình huống quen thuộc: chia việc làm dự án Khoa học và khoe chiếc áo second-hand mua “rẻ như cho”.\nBạn có hay mua đồ si không? Comment bằng tiếng Anh nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\ndivide up the tasks = chia việc • carry out an experiment = tiến hành thí nghiệm • write up = viết thành báo cáo\nsecond-hand = đồ cũ, đồ si • for next to nothing = rẻ như cho\n• The students carried out an experiment to test the water quality.\n🔥 Trả lời: “Do you like buying second-hand things?” bằng 2 câu!",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 67.25,
+ "audio": "v2/v2-2027-10-28-tin-nhan-du-an-khoa-hoc.mp3"
+}

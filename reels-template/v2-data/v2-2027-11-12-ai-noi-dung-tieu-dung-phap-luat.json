@@ -1,0 +1,162 @@
+{
+ "id": "v2-2027-11-12-ai-noi-dung-tieu-dung-phap-luat",
+ "date": "2027-11-12",
+ "slug": "ai-noi-dung-tieu-dung-phap-luat",
+ "series": "versus",
+ "level": "Mind Boost",
+ "title": "Ai nói chuẩn hơn? avoid + V-ing, persuade sb to, be fined",
+ "bpm": 120,
+ "style": "latin",
+ "key": "B",
+ "seed": 963,
+ "palettes": [
+  "lime",
+  "sky",
+  "peach",
+  "forest"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Ai nói",
+    "chuẩn hơn?",
+    "tiêu dùng & pháp luật"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "⚔️",
+   "sub": "3 cấu trúc hay sai",
+   "start": 0.0,
+   "pal": "lime",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "versus",
+   "q": "Nói về thói quen mua sắm",
+   "a": {
+    "name": "Khôi",
+    "emoji": "👦",
+    "text": "I try to avoid buying things on impulse."
+   },
+   "b": {
+    "name": "Hằng",
+    "emoji": "👧",
+    "text": "I try to avoid to buy things on impulse."
+   },
+   "answer": "a",
+   "explain": "avoid + V-ing",
+   "ex": "Make a list to avoid overspending.",
+   "exHl": [
+    "avoid overspending"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "sky",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 13.5,
+   "beats": 19.5,
+   "flash": [
+    13.5
+   ],
+   "explainAt": 15.0,
+   "exAt": 17.0
+  },
+  {
+   "type": "versus",
+   "q": "Nói về quảng cáo",
+   "a": {
+    "name": "Phong",
+    "emoji": "🧑",
+    "text": "Adverts persuade people buying more."
+   },
+   "b": {
+    "name": "Ly",
+    "emoji": "👩",
+    "text": "Adverts persuade people to buy more."
+   },
+   "answer": "b",
+   "explain": "persuade somebody to + V",
+   "n": "2/3",
+   "start": 25.0,
+   "pal": "peach",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 13.5,
+   "beats": 18.0,
+   "flash": [
+    13.5
+   ],
+   "explainAt": 15.0,
+   "exAt": 17.0
+  },
+  {
+   "type": "versus",
+   "q": "Nói về luật chống xả rác",
+   "a": {
+    "name": "Sơn",
+    "emoji": "👦",
+    "text": "People who litter should be fined."
+   },
+   "b": {
+    "name": "Quỳnh",
+    "emoji": "👧",
+    "text": "People who litter should be fine."
+   },
+   "answer": "a",
+   "explain": "be fined = bị phạt tiền (bị động)",
+   "ex": "He was fined for speeding.",
+   "exHl": [
+    "was fined"
+   ],
+   "n": "3/3",
+   "start": 43.0,
+   "pal": "forest",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 13.5,
+   "beats": 19.5,
+   "flash": [
+    13.5
+   ],
+   "explainAt": 15.0,
+   "exAt": 17.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn chọn đúng mấy câu?",
+    "👇 Comment đáp án nhé!"
+   ],
+   "start": 62.5,
+   "pal": "lime",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Ai nói chuẩn hơn? ⚔️ 3 cấu trúc hay sai khi nói về mua sắm, quảng cáo và luật pháp – đúng chủ đề Writing Task 2.\nComment đáp án của bạn nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• Đúng: Khôi – “I try to avoid buying things on impulse.” (avoid + V-ing)\n• Đúng: Ly – “Adverts persuade people to buy more.” (persuade somebody to + V)\n• Đúng: Sơn – “People who litter should be fined.” (be fined = bị phạt tiền (bị động))\n🔥 Viết 1 câu với “persuade somebody to”!",
+ "tags": "#IELTSWriting #NguPhapIELTS",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-11-12-ai-noi-dung-tieu-dung-phap-luat.mp3"
+}

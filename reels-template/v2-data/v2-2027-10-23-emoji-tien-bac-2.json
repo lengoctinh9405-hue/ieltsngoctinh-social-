@@ -1,0 +1,171 @@
+{
+ "id": "v2-2027-10-23-emoji-tien-bac-2",
+ "date": "2027-10-23",
+ "slug": "emoji-tien-bac-2",
+ "series": "emoji",
+ "level": "Mind Boost",
+ "title": "Đoán cụm từ qua emoji – tiền bạc: break the bank, save for a rainy day, pay through the nose",
+ "bpm": 120,
+ "style": "afro",
+ "key": "A",
+ "seed": 922,
+ "palettes": [
+  "sunset",
+  "lemon",
+  "ocean",
+  "grape"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Đoán cụm từ",
+    "qua EMOJI",
+    "chủ đề tiền bạc 💰"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🤑",
+   "sub": "3 cụm nói chuyện chi tiêu",
+   "start": 0.0,
+   "pal": "sunset",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🔨",
+    "🏦",
+    "💥"
+   ],
+   "answer": "break the bank",
+   "hint": "3 từ",
+   "think": 4,
+   "vi": "tốn quá nhiều tiền, vượt ngân sách",
+   "ex": "A good pair of trainers doesn't have to break the bank.",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "lemon",
+   "emojiAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "thinkAt": 2,
+   "revealAt": 11.0,
+   "meaningAt": 12.5,
+   "exAt": 14.0,
+   "beats": 20.0,
+   "flash": [
+    11.0
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "🐷",
+    "💰",
+    "🌧️"
+   ],
+   "answer": "save for a rainy day",
+   "hint": "5 từ",
+   "think": 4.5,
+   "vi": "để dành phòng khi khó khăn",
+   "ex": "I try to save a little for a rainy day.",
+   "exHl": "for a rainy day",
+   "n": "2/3",
+   "start": 25.5,
+   "pal": "ocean",
+   "emojiAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "thinkAt": 2,
+   "revealAt": 12.0,
+   "meaningAt": 13.5,
+   "exAt": 15.0,
+   "beats": 21.0,
+   "flash": [
+    12.0
+   ]
+  },
+  {
+   "type": "emoji",
+   "emojis": [
+    "💸",
+    "👃"
+   ],
+   "answer": "pay through the nose",
+   "hint": "4 từ",
+   "think": 4.5,
+   "vi": "trả giá cắt cổ",
+   "ex": "We paid through the nose for concert tickets.",
+   "exHl": "paid through the nose",
+   "n": "3/3",
+   "start": 46.5,
+   "pal": "grape",
+   "emojiAt": [
+    0.0,
+    0.5
+   ],
+   "thinkAt": 2,
+   "revealAt": 12.0,
+   "meaningAt": 13.5,
+   "exAt": 15.0,
+   "beats": 21.0,
+   "flash": [
+    12.0
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "break the bank = tốn quá nhiều tiền, vượt ngân sách",
+    "save for a rainy day = để dành phòng khi khó khăn",
+    "pay through the nose = trả giá cắt cổ"
+   ],
+   "hl": [
+    "break the bank",
+    "save for a rainy day",
+    "pay through the nose"
+   ],
+   "title": "Lưu lại 3 cụm",
+   "sub": "Dùng cho Speaking, tránh Writing Task 2",
+   "start": 67.5,
+   "pal": "grape",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5
+   ],
+   "beats": 8.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn có hay “save for a rainy day”? 🐷",
+    "👇 Comment số câu đoán đúng!"
+   ],
+   "start": 75.5,
+   "pal": "sunset",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Đoán cụm từ qua EMOJI – chủ đề tiền bạc 🤑 3 cụm cực hợp khi nói về chi tiêu, tiết kiệm trong Speaking.\nComment số câu bạn đoán đúng nhé 👇 (Dùng cho Speaking, tránh Writing Task 2.)",
+ "comment": "✅ Đáp án / tóm tắt:\n🔨🏦💥 break the bank – tốn quá nhiều tiền, vượt ngân sách\n🐷💰🌧️ save for a rainy day – để dành phòng khi khó khăn\n💸👃 pay through the nose – trả giá cắt cổ\n🔥 Kể 1 món đồ bạn từng “pay through the nose” bằng 1 câu tiếng Anh!",
+ "tags": "#IELTSSpeaking #Idioms",
+ "totalBeats": 81.5,
+ "audio": "v2/v2-2027-10-23-emoji-tien-bac-2.mp3"
+}

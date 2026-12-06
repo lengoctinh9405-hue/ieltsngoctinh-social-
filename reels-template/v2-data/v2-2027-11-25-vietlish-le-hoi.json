@@ -1,0 +1,193 @@
+{
+ "id": "v2-2027-11-25-vietlish-le-hoi",
+ "date": "2027-11-25",
+ "slug": "vietlish-le-hoi",
+ "series": "vietlish",
+ "level": "Mind Solid",
+ "title": "Người Việt nói vs bản xứ nói – kể về lễ hội",
+ "bpm": 118,
+ "style": "pop",
+ "key": "B",
+ "seed": 866,
+ "palettes": [
+  "ocean",
+  "cream",
+  "blush",
+  "lemon"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Kể về lễ hội",
+    "bằng tiếng Anh",
+    "4 lỗi hay gặp"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🏮",
+   "sub": "Speaking Part 1 – Festivals",
+   "start": 0.0,
+   "pal": "ocean",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "chat",
+   "bad": "Festivals make me feel happily.",
+   "good": "Festivals make me feel happy.",
+   "hl": [
+    "feel happy"
+   ],
+   "note": "feel + TÍNH TỪ (không dùng trạng từ)",
+   "ex": "The music made everyone feel relaxed.",
+   "exHl": [
+    "feel relaxed"
+   ],
+   "n": "1/4",
+   "start": 5.5,
+   "pal": "cream",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "Everyone wear new clothes.",
+   "good": "Everyone wears new clothes.",
+   "hl": [
+    "Everyone wears"
+   ],
+   "note": "Everyone → động từ số ít",
+   "ex": "Everybody loves the fireworks.",
+   "exHl": [
+    "Everybody loves"
+   ],
+   "n": "2/4",
+   "start": 17.5,
+   "pal": "blush",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "We decorate the house by lanterns.",
+   "good": "We decorate the house with lanterns.",
+   "hl": [
+    "with lanterns"
+   ],
+   "note": "decorate something WITH something",
+   "ex": "The streets are decorated with colourful lights.",
+   "exHl": [
+    "decorated with"
+   ],
+   "n": "3/4",
+   "start": 29.5,
+   "pal": "lemon",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "chat",
+   "bad": "We visit our relatives in the first day.",
+   "good": "We visit our relatives on the first day.",
+   "hl": [
+    "on the first day"
+   ],
+   "note": "on + ngày cụ thể: on the first day",
+   "ex": "Shops close on the first day of the new year.",
+   "exHl": [
+    "on the first day"
+   ],
+   "n": "4/4",
+   "start": 41.5,
+   "pal": "cream",
+   "typingAt": 0,
+   "badAt": 0.75,
+   "xAt": 2.5,
+   "goodAt": 4,
+   "pulseAt": 5,
+   "noteAt": 6.5,
+   "exAt": 8.5,
+   "beats": 12,
+   "flash": [
+    4
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Festivals make me feel happy.",
+    "Everyone wears new clothes.",
+    "We decorate the house with lanterns.",
+    "We visit our relatives on the first day."
+   ],
+   "hl": [
+    "feel happy",
+    "Everyone wears",
+    "with lanterns",
+    "on the first day"
+   ],
+   "start": 53.5,
+   "pal": "lemon",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5,
+    4.5
+   ],
+   "beats": 9.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn thích lễ hội nào nhất?",
+    "👇 Comment bằng tiếng Anh nhé!"
+   ],
+   "start": 62.5,
+   "pal": "ocean",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Kể về lễ hội bằng tiếng Anh 🏮 4 lỗi cơ bản rất hay gặp ở Speaking Part 1 chủ đề Festivals.\nBạn thích lễ hội nào nhất? Comment bằng tiếng Anh nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• Festivals make me feel happily. ❌ → Festivals make me feel happy. ✅\n• Everyone wear new clothes. ❌ → Everyone wears new clothes. ✅\n• We decorate the house by lanterns. ❌ → We decorate the house with lanterns. ✅\n• We visit our relatives in the first day. ❌ → We visit our relatives on the first day. ✅\n🔥 Sửa câu: “In Christmas, everyone exchange gifts.”",
+ "tags": "#IELTSSpeaking #TiengAnhGiaoTiep",
+ "totalBeats": 68.5,
+ "audio": "v2/v2-2027-11-25-vietlish-le-hoi.mp3"
+}

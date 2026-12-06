@@ -1,0 +1,166 @@
+{
+ "id": "v2-2027-11-26-black-friday-ai-noi-dung",
+ "date": "2027-11-26",
+ "slug": "black-friday-ai-noi-dung",
+ "series": "versus",
+ "level": "Mind Boost",
+ "title": "Black Friday: ai nói chuẩn hơn? bargain hunting, 50% off, just because",
+ "bpm": 124,
+ "style": "dance",
+ "key": "G",
+ "seed": 841,
+ "palettes": [
+  "neon",
+  "lemon",
+  "candy",
+  "navy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Black Friday 🛍️",
+    "săn sale thông minh",
+    "ai nói chuẩn hơn?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🏷️",
+   "sub": "3 câu dùng ngay hôm nay",
+   "start": 0.0,
+   "pal": "neon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "versus",
+   "q": "Rủ bạn đi săn sale",
+   "a": {
+    "name": "Minh",
+    "emoji": "👦",
+    "text": "Let's go bargain hunting on Black Friday!"
+   },
+   "b": {
+    "name": "Trâm",
+    "emoji": "👧",
+    "text": "Let's go hunting bargain on Black Friday!"
+   },
+   "answer": "a",
+   "explain": "go bargain hunting = đi săn hàng giảm giá",
+   "ex": "Is this jacket really a bargain?",
+   "exHl": [
+    "a bargain"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "lemon",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 14.0,
+   "beats": 20.0,
+   "flash": [
+    14.0
+   ],
+   "explainAt": 15.5,
+   "exAt": 17.5
+  },
+  {
+   "type": "versus",
+   "q": "Nói về mức giảm giá",
+   "a": {
+    "name": "Hoà",
+    "emoji": "🧑",
+    "text": "Everything is sale 50% today."
+   },
+   "b": {
+    "name": "Ngọc",
+    "emoji": "👩",
+    "text": "Everything is 50% off today."
+   },
+   "answer": "b",
+   "explain": "X% off = giảm X%",
+   "ex": "I got these trainers at 30% off.",
+   "exHl": [
+    "30% off"
+   ],
+   "n": "2/3",
+   "start": 25.5,
+   "pal": "candy",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 14.0,
+   "beats": 20.0,
+   "flash": [
+    14.0
+   ],
+   "explainAt": 15.5,
+   "exAt": 17.5
+  },
+  {
+   "type": "versus",
+   "q": "Nhắc bạn mua sắm thông minh",
+   "a": {
+    "name": "Đạt",
+    "emoji": "👦",
+    "text": "Don't buy something just because it's cheap."
+   },
+   "b": {
+    "name": "Uyên",
+    "emoji": "👧",
+    "text": "Don't buy something just because cheap."
+   },
+   "answer": "a",
+   "explain": "because + mệnh đề đầy đủ (it's cheap)",
+   "ex": "Compare prices before you check out.",
+   "exHl": [
+    "Compare prices"
+   ],
+   "n": "3/3",
+   "start": 45.5,
+   "pal": "navy",
+   "sayAt": [
+    0.75,
+    2.25
+   ],
+   "thinkAt": 3.5,
+   "revealAt": 14.0,
+   "beats": 20.0,
+   "flash": [
+    14.0
+   ],
+   "explainAt": 15.5,
+   "exAt": 17.5
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Black Friday này bạn có săn sale? 🛍️",
+    "👇 Comment món bạn muốn mua!"
+   ],
+   "start": 65.5,
+   "pal": "neon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Black Friday – săn sale thông minh, nói tiếng Anh cũng phải chuẩn 🛍️ 3 câu dùng ngay hôm nay: rủ bạn săn sale, nói mức giảm giá và nhắc nhau đừng mua vì rẻ.\nComment món bạn muốn mua bằng tiếng Anh nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• Đúng: Minh – “Let's go bargain hunting on Black Friday!” (go bargain hunting = đi săn hàng giảm giá)\n• Đúng: Ngọc – “Everything is 50% off today.” (X% off = giảm X%)\n• Đúng: Đạt – “Don't buy something just because it's cheap.” (because + mệnh đề đầy đủ (it's cheap))\n🔥 Nói “Áo này đang giảm 40%” bằng tiếng Anh!",
+ "tags": "#BlackFriday #TiengAnhGiaoTiep",
+ "totalBeats": 71.5,
+ "audio": "v2/v2-2027-11-26-black-friday-ai-noi-dung.mp3"
+}

@@ -1,0 +1,148 @@
+{
+ "id": "v2-2027-11-22-sai-o-dau-gioi-tu-task2",
+ "date": "2027-11-22",
+ "slug": "sai-o-dau-gioi-tu-task2",
+ "series": "spot",
+ "level": "Mind Boost",
+ "title": "Sai ở đâu? responsible for, aware of, prevent … from",
+ "bpm": 118,
+ "style": "funk",
+ "key": "G",
+ "seed": 481,
+ "palettes": [
+  "sky",
+  "sunset",
+  "mint",
+  "lemon"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Sai giới từ",
+    "mất điểm oan",
+    "trong Task 2"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🕵️",
+   "sub": "Mỗi câu 1 lỗi – 4 giây",
+   "start": 0.0,
+   "pal": "sky",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "spot",
+   "context": "Writing Task 2",
+   "sentence": "Factories should be held [responsible_to|responsible_for] the pollution they cause.",
+   "bad": "responsible to",
+   "good": "responsible for",
+   "explain": "be held responsible for = phải chịu trách nhiệm về",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "sunset",
+   "wordAt": [
+    0.5,
+    0.7,
+    0.9,
+    1.1,
+    1.3,
+    1.5,
+    1.7000000000000002,
+    1.9000000000000001,
+    2.1
+   ],
+   "thinkAt": 2.85,
+   "revealAt": 12.85,
+   "beats": 19.85,
+   "flash": [
+    12.85
+   ],
+   "fixAt": 13.85,
+   "explainAt": 15.35
+  },
+  {
+   "type": "spot",
+   "context": "Writing Task 2",
+   "sentence": "Consumers should be [aware_about|aware_of] the environmental impact of their purchases.",
+   "bad": "aware about",
+   "good": "aware of",
+   "explain": "be aware of + N = nhận thức được",
+   "n": "2/3",
+   "start": 25.35,
+   "pal": "mint",
+   "wordAt": [
+    0.5,
+    0.7,
+    0.9,
+    1.1,
+    1.3,
+    1.5,
+    1.7000000000000002,
+    1.9000000000000001,
+    2.1,
+    2.3
+   ],
+   "thinkAt": 3.05,
+   "revealAt": 13.05,
+   "beats": 20.05,
+   "flash": [
+    13.05
+   ],
+   "fixAt": 14.05,
+   "explainAt": 15.55
+  },
+  {
+   "type": "spot",
+   "context": "Writing Task 2",
+   "sentence": "Stricter laws could [prevent_people_to_commit|prevent_people_from_committing] crimes.",
+   "bad": "prevent people to commit",
+   "good": "prevent people from committing",
+   "explain": "prevent somebody from + V-ing",
+   "n": "3/3",
+   "start": 45.400000000000006,
+   "pal": "lemon",
+   "wordAt": [
+    0.5,
+    0.7,
+    0.9,
+    1.1,
+    1.3
+   ],
+   "thinkAt": 2.05,
+   "revealAt": 12.05,
+   "beats": 19.05,
+   "flash": [
+    12.05
+   ],
+   "fixAt": 13.05,
+   "explainAt": 14.55
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn tìm đúng mấy lỗi?",
+    "👇 Comment 1/3, 2/3 hay 3/3!"
+   ],
+   "start": 64.45,
+   "pal": "sky",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Sai giới từ – lỗi “mất điểm oan” trong Writing Task 2 🕵️ 3 câu về môi trường, tiêu dùng và tội phạm, mỗi câu 1 lỗi.\nComment số lỗi bạn tìm được nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• responsible to ❌ → responsible for ✅ (be held responsible for = phải chịu trách nhiệm về)\n• aware about ❌ → aware of ✅ (be aware of + N = nhận thức được)\n• prevent people to commit ❌ → prevent people from committing ✅ (prevent somebody from + V-ing)\n🔥 Viết 1 câu với “prevent … from + V-ing”!",
+ "tags": "#IELTSWriting #HocIELTS",
+ "totalBeats": 70.45,
+ "audio": "v2/v2-2027-11-22-sai-o-dau-gioi-tu-task2.mp3"
+}

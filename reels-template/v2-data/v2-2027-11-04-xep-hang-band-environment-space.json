@@ -1,0 +1,152 @@
+{
+ "id": "v2-2027-11-04-xep-hang-band-environment-space",
+ "date": "2027-11-04",
+ "slug": "xep-hang-band-environment-space",
+ "series": "rank",
+ "level": "Mind Master",
+ "title": "Xếp hạng Band: mở bài Task 2 Environment & Speaking Part 3 Science",
+ "bpm": 108,
+ "style": "pop",
+ "key": "C",
+ "seed": 211,
+ "palettes": [
+  "navy",
+  "peach",
+  "graph",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Xếp hạng Band",
+    "câu nào lên được",
+    "Band 7.5?"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "🏅",
+   "sub": "Environment & Science",
+   "start": 0.0,
+   "pal": "navy",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "rank",
+   "question": "Câu mở bài Task 2 – xếp từ thấp → cao",
+   "items": [
+    {
+     "t": "Nowadays, environment is a big problem.",
+     "band": "5",
+     "why": "thiếu mạo từ, chung chung"
+    },
+    {
+     "t": "Environmental pollution has become a serious problem in many countries.",
+     "band": "6.5",
+     "why": "đúng, rõ nhưng quen thuộc"
+    },
+    {
+     "t": "Environmental degradation is widely regarded as one of the defining challenges of this century.",
+     "band": "7.5",
+     "why": "từ chính xác, giọng học thuật",
+     "hl": [
+      "Environmental degradation",
+      "widely regarded as",
+      "defining challenges"
+     ]
+    }
+   ],
+   "order": [
+    2,
+    0,
+    1
+   ],
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "peach",
+   "itemAt": [
+    1.25,
+    2.0,
+    2.75
+   ],
+   "thinkAt": 3.75,
+   "revealAt": 13.75,
+   "beats": 22.25,
+   "flash": [
+    13.75
+   ],
+   "whyAt": 15.25
+  },
+  {
+   "type": "rank",
+   "question": "“Should governments fund space research?”",
+   "items": [
+    {
+     "t": "Yes, because space is very interesting.",
+     "band": "5",
+     "why": "lý do hời hợt"
+    },
+    {
+     "t": "I think yes, because space research can bring new technology.",
+     "band": "6",
+     "why": "có ý, diễn đạt đơn giản"
+    },
+    {
+     "t": "To some extent, yes – everyday technologies such as satellite navigation originated in space programmes.",
+     "band": "7.5",
+     "why": "hedging + ví dụ cụ thể",
+     "hl": [
+      "To some extent",
+      "originated in"
+     ]
+    }
+   ],
+   "order": [
+    1,
+    2,
+    0
+   ],
+   "n": "2/2",
+   "start": 27.75,
+   "pal": "graph",
+   "itemAt": [
+    1.25,
+    2.0,
+    2.75
+   ],
+   "thinkAt": 3.75,
+   "revealAt": 13.75,
+   "beats": 22.25,
+   "flash": [
+    13.75
+   ],
+   "whyAt": 15.25
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn xếp đúng không?",
+    "👇 Comment thứ tự của bạn!"
+   ],
+   "start": 50.0,
+   "pal": "navy",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Xếp hạng Band – câu nào lên được Band 7.5? 🏅 1 câu mở bài Task 2 Environment và 1 câu trả lời Speaking Part 3 về nghiên cứu vũ trụ.\nComment thứ tự bạn đoán nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nBand 5: Nowadays, environment is a big problem. → Band 6.5: Environmental pollution has become a serious problem in many countries. → Band 7.5: Environmental degradation is widely regarded as one of the defining challenges of this century.\nBand 5: Yes, because space is very interesting. → Band 6: I think yes, because space research can bring new technology. → Band 7.5: To some extent, yes – everyday technologies such as satellite navigation originated in space programmes.\n🔥 Viết câu mở bài cho đề “Should plastic bags be banned?”!",
+ "tags": "#IELTSWriting #IELTSSpeaking",
+ "totalBeats": 56.0,
+ "audio": "v2/v2-2027-11-04-xep-hang-band-environment-space.mp3"
+}

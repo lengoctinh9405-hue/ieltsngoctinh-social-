@@ -1,0 +1,156 @@
+{
+ "id": "v2-2027-11-08-reading-tfng-microplastics",
+ "date": "2027-11-08",
+ "slug": "reading-tfng-microplastics",
+ "series": "reading",
+ "level": "Mind Boost",
+ "title": "Giải nhanh Reading True/False/Not Given – vi nhựa (microplastics)",
+ "bpm": 124,
+ "style": "dance",
+ "key": "A",
+ "seed": 957,
+ "palettes": [
+  "ocean",
+  "cream",
+  "mint",
+  "sky"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Reading",
+    "True / False / Not Given",
+    "chủ đề khoa học"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "📖",
+   "sub": "3 câu – bạn đúng mấy câu?",
+   "start": 0.0,
+   "pal": "ocean",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "evidence",
+   "label": "READING • TFNG",
+   "mode": "passage",
+   "passage": "Microplastics, tiny fragments less than 5 millimetres long, have been found in almost every environment on Earth. While their effects on marine life are well documented, scientists are still debating how much harm they cause to human health. Some researchers believe that washing synthetic clothes is one of the largest sources.",
+   "question": "Microplastics are smaller than 5 millimetres.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": 0,
+   "evidence": "less than 5 millimetres long",
+   "explain": "Paraphrase: smaller than = less than → TRUE.",
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "cream",
+   "qAt": 3.5,
+   "optAt": [
+    4.25,
+    4.65,
+    5.05
+   ],
+   "thinkAt": 5.5,
+   "revealAt": 16.0,
+   "explainAt": 17.5,
+   "beats": 23.0,
+   "flash": [
+    16.0
+   ]
+  },
+  {
+   "type": "evidence",
+   "label": "READING • TFNG",
+   "mode": "passage",
+   "passage": "Microplastics, tiny fragments less than 5 millimetres long, have been found in almost every environment on Earth. While their effects on marine life are well documented, scientists are still debating how much harm they cause to human health. Some researchers believe that washing synthetic clothes is one of the largest sources.",
+   "question": "Scientists agree that microplastics are seriously harmful to humans.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": 1,
+   "evidence": "scientists are still debating",
+   "trap": "well documented",
+   "explain": "“still debating” (vẫn tranh luận) ngược với “agree” → FALSE.",
+   "n": "2/3",
+   "start": 28.5,
+   "pal": "mint",
+   "qAt": 3.5,
+   "optAt": [
+    4.25,
+    4.65,
+    5.05
+   ],
+   "thinkAt": 5.5,
+   "revealAt": 16.0,
+   "explainAt": 17.5,
+   "beats": 23.0,
+   "flash": [
+    16.0
+   ]
+  },
+  {
+   "type": "evidence",
+   "label": "READING • TFNG",
+   "mode": "passage",
+   "passage": "Microplastics, tiny fragments less than 5 millimetres long, have been found in almost every environment on Earth. While their effects on marine life are well documented, scientists are still debating how much harm they cause to human health. Some researchers believe that washing synthetic clothes is one of the largest sources.",
+   "question": "Synthetic clothes are the single biggest source of microplastics.",
+   "options": [
+    "TRUE",
+    "FALSE",
+    "NOT GIVEN"
+   ],
+   "answer": 2,
+   "evidence": "one of the largest sources",
+   "trap": "Some researchers believe",
+   "explain": "“one of the largest” ≠ “the single biggest”; bài không khẳng định hay phủ nhận → NOT GIVEN.",
+   "n": "3/3",
+   "start": 51.5,
+   "pal": "sky",
+   "qAt": 3.5,
+   "optAt": [
+    4.25,
+    4.65,
+    5.05
+   ],
+   "thinkAt": 5.5,
+   "revealAt": 16.0,
+   "explainAt": 17.5,
+   "beats": 23.0,
+   "flash": [
+    16.0
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đúng mấy câu?",
+    "👇 Comment 1/3, 2/3 hay 3/3 nhé!"
+   ],
+   "start": 74.5,
+   "pal": "ocean",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Cùng thầy giải nhanh 3 câu True / False / Not Given chủ đề khoa học 📖 Xem cách tìm “bằng chứng” và cách phân biệt FALSE với NOT GIVEN.\nBạn đúng mấy câu? Comment 1/3, 2/3 hay 3/3 nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• Microplastics are smaller than 5 millimetres. → TRUE (Paraphrase: smaller than = less than → TRUE.)\n• Scientists agree that microplastics are seriously harmful to humans. → FALSE (“still debating” (vẫn tranh luận) ngược với “agree” → FALSE.)\n• Synthetic clothes are the single biggest source of microplastics. → NOT GIVEN (“one of the largest” ≠ “the single biggest”; bài không khẳng định hay phủ nhận → NOT GIVEN.)\n🔥 “one of the largest” và “the largest” khác nhau thế nào? Comment giải thích của bạn!",
+ "tags": "#IELTSReading #HocIELTS",
+ "totalBeats": 80.5,
+ "audio": "v2/v2-2027-11-08-reading-tfng-microplastics.mp3"
+}

@@ -1,0 +1,133 @@
+{
+ "id": "v2-2027-11-30-myth-fact-part2-overall",
+ "date": "2027-11-30",
+ "slug": "myth-fact-part2-overall",
+ "series": "myth",
+ "level": "Mind Solid",
+ "title": "Myth hay Fact: Speaking Part 2 nói 5 phút? Overall làm tròn thế nào?",
+ "bpm": 120,
+ "style": "latin",
+ "key": "E",
+ "seed": 606,
+ "palettes": [
+  "lemon",
+  "navy",
+  "blush",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "MYTH",
+    "hay FACT?",
+    "2 điều về bài thi IELTS"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🤔",
+   "sub": "Đoán trước rồi xem đáp án",
+   "start": 0.0,
+   "pal": "lemon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "myth",
+   "claim": "Ở Speaking Part 2, bạn phải nói liên tục 5 phút.",
+   "answer": "MYTH",
+   "explain": [
+    "Bạn nói khoảng 1–2 phút về chủ đề trên thẻ.",
+    "Trước đó có 1 phút chuẩn bị.",
+    "Sau đó giám khảo có thể hỏi thêm 1–2 câu ngắn."
+   ],
+   "source": "ielts.org – Speaking test format",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "navy",
+   "btnAt": 2,
+   "thinkAt": 2.5,
+   "revealAt": 12.5,
+   "explainAt": [
+    14.0,
+    15.5,
+    17.0
+   ],
+   "sourceAt": 18.5,
+   "beats": 22.0,
+   "flash": [
+    12.5
+   ]
+  },
+  {
+   "type": "myth",
+   "claim": "Điểm Overall là trung bình cộng 4 kỹ năng, làm tròn tới band nguyên hoặc nửa band gần nhất.",
+   "answer": "FACT",
+   "explain": [
+    "Overall = (L + R + W + S) ÷ 4.",
+    "Trung bình lẻ .25 → làm tròn lên .5; lẻ .75 → lên band nguyên kế tiếp.",
+    "Ví dụ: 6.5 + 6 + 6 + 6.5 → 6.25 → Overall 6.5."
+   ],
+   "source": "ielts.org – How IELTS is scored",
+   "n": "2/2",
+   "start": 27.5,
+   "pal": "blush",
+   "btnAt": 2,
+   "thinkAt": 2.5,
+   "revealAt": 12.5,
+   "explainAt": [
+    14.0,
+    15.5,
+    17.0
+   ],
+   "sourceAt": 18.5,
+   "beats": 22.0,
+   "flash": [
+    12.5
+   ]
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Part 2: nói 1–2 phút, chuẩn bị 1 phút",
+    "Overall: trung bình 4 kỹ năng, làm tròn .0 / .5"
+   ],
+   "hl": [
+    "1–2 phút",
+    "trung bình 4 kỹ năng"
+   ],
+   "start": 49.5,
+   "pal": "mint",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đoán đúng cả 2 không?",
+    "👇 Comment MYTH/FACT của bạn!"
+   ],
+   "start": 56.5,
+   "pal": "lemon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "MYTH hay FACT? 🤔 “Speaking Part 2 phải nói 5 phút” và “Overall là trung bình 4 kỹ năng” – câu nào đúng?\nĐoán trước rồi comment nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• “Ở Speaking Part 2, bạn phải nói liên tục 5 phút.” → MYTH\n• “Điểm Overall là trung bình cộng 4 kỹ năng, làm tròn tới band nguyên hoặc nửa band gần nhất.” → FACT\n🔥 Tính Overall: L 7 • R 6.5 • W 6 • S 6 = ? Comment đáp án nhé!",
+ "tags": "#HocIELTS #IELTS",
+ "totalBeats": 62.5,
+ "audio": "v2/v2-2027-11-30-myth-fact-part2-overall.mp3"
+}

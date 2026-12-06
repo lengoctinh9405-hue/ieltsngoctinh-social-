@@ -1,0 +1,155 @@
+{
+ "id": "v2-2027-11-09-top5-nguyen-nhan-ket-qua",
+ "date": "2027-11-09",
+ "slug": "top5-nguyen-nhan-ket-qua",
+ "series": "top5",
+ "level": "Mind Master",
+ "title": "Top 5 cụm nguyên nhân – kết quả Band 7+ cho Writing Task 2",
+ "bpm": 120,
+ "style": "disco",
+ "key": "E",
+ "seed": 951,
+ "palettes": [
+  "retro",
+  "cream",
+  "forest"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "5 cụm",
+    "nguyên nhân – kết quả",
+    "thay cho “cause”"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "⛓️",
+   "sub": "Writing Task 2 – Band 7+",
+   "start": 0.0,
+   "pal": "retro",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "top5",
+   "title": "5 cụm nguyên nhân – kết quả",
+   "items": [
+    {
+     "t": "stem from",
+     "sub": "→ bắt nguồn từ"
+    },
+    {
+     "t": "be attributable to",
+     "sub": "→ có thể quy cho (nguyên nhân)"
+    },
+    {
+     "t": "fuel",
+     "sub": "→ thúc đẩy, làm trầm trọng thêm"
+    },
+    {
+     "t": "spark",
+     "sub": "→ châm ngòi, làm bùng lên (tranh cãi, lo ngại)"
+    },
+    {
+     "t": "have a knock-on effect on",
+     "sub": "→ gây hiệu ứng dây chuyền lên"
+    }
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "cream",
+   "itemAt": [
+    1.5,
+    4.0,
+    6.5,
+    9.0,
+    11.5
+   ],
+   "beats": 15.5,
+   "flash": [
+    11.5
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Many health problems stem ___ poor diet.",
+   "options": [
+    "from",
+    "of"
+   ],
+   "answer": 0,
+   "think": 4,
+   "explain": "stem from + N = bắt nguồn từ",
+   "n": "2/3",
+   "start": 21.0,
+   "pal": "forest",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 12.0,
+   "explainAt": 13.5,
+   "beats": 17.0,
+   "flash": [
+    12.0
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Many traffic accidents are attributable ___ speeding.",
+   "options": [
+    "to",
+    "for"
+   ],
+   "answer": 0,
+   "think": 4.5,
+   "explain": "be attributable to + N = do … gây ra",
+   "ex": "Social media has fuelled the demand for fast fashion.",
+   "exHl": [
+    "fuelled the demand for"
+   ],
+   "n": "3/3",
+   "start": 38.0,
+   "pal": "cream",
+   "optAt": [
+    1.5,
+    2.0
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 13.0,
+   "explainAt": 14.5,
+   "exAt": 16.5,
+   "beats": 20.0,
+   "flash": [
+    13.0
+   ]
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Lưu lại cho Writing Task 2",
+    "👇 Comment 1 câu với “stem from”"
+   ],
+   "start": 58.0,
+   "pal": "retro",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Đừng chỉ viết “cause” mãi nữa ⛓️ 5 cụm nguyên nhân – kết quả giúp bài Writing Task 2 chặt chẽ và học thuật hơn hẳn.\nComment 1 câu với “stem from” nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nstem from → bắt nguồn từ • be attributable to → có thể quy cho (nguyên nhân) • fuel → thúc đẩy, làm trầm trọng thêm • spark → châm ngòi, làm bùng lên (tranh cãi, lo ngại) • have a knock-on effect on → gây hiệu ứng dây chuyền lên\n• Many health problems stem from poor diet.\n• Many traffic accidents are attributable to speeding.\n🔥 Viết 1 câu về tội phạm với “be attributable to”!",
+ "tags": "#IELTSWriting #HocIELTS",
+ "totalBeats": 64.0,
+ "audio": "v2/v2-2027-11-09-top5-nguyen-nhan-ket-qua.mp3"
+}

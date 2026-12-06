@@ -1,0 +1,136 @@
+{
+ "id": "v2-2027-10-27-wordle-waste-toxic",
+ "date": "2027-10-27",
+ "slug": "wordle-waste-toxic",
+ "series": "wordle",
+ "level": "Mind Boost",
+ "title": "Đoán từ 5 chữ kiểu Wordle: waste & toxic",
+ "bpm": 122,
+ "style": "chip",
+ "key": "E",
+ "seed": 615,
+ "palettes": [
+  "lime",
+  "forest",
+  "peach",
+  "sky"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Wordle IELTS",
+    "chủ đề môi trường",
+    "đoán từ 5 chữ!"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🟩",
+   "sub": "2 từ ngắn mà “đắt” trong Writing",
+   "start": 0.0,
+   "pal": "lime",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "wordle",
+   "answer": "WASTE",
+   "guesses": [
+    "PASTE",
+    "WAIST"
+   ],
+   "hint": "rác thải; lãng phí (danh từ / động từ)",
+   "vi": "rác thải; lãng phí",
+   "ex": "Many cities now require households to sort their waste.",
+   "exHl": "sort their waste",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "forest",
+   "rowAt": [
+    0.75,
+    2.75
+   ],
+   "hintAt": 4.75,
+   "thinkAt": 5.5,
+   "revealAt": 15.5,
+   "beats": 23.75,
+   "flash": [
+    15.5
+   ],
+   "viAt": 17.75,
+   "exAt": 19.5
+  },
+  {
+   "type": "wordle",
+   "answer": "TOXIC",
+   "guesses": [
+    "TONIC",
+    "TOPIC"
+   ],
+   "hint": "độc hại (tính từ)",
+   "vi": "độc hại",
+   "ex": "Factories must not release toxic chemicals into rivers.",
+   "exHl": "toxic chemicals",
+   "n": "2/2",
+   "start": 29.25,
+   "pal": "peach",
+   "rowAt": [
+    0.75,
+    2.75
+   ],
+   "hintAt": 4.75,
+   "thinkAt": 5.5,
+   "revealAt": 15.5,
+   "beats": 23.75,
+   "flash": [
+    15.5
+   ],
+   "viAt": 17.75,
+   "exAt": 19.5
+  },
+  {
+   "type": "recap",
+   "items": [
+    "sort your waste / food waste",
+    "toxic chemicals / toxic fumes"
+   ],
+   "hl": [
+    "sort your waste",
+    "toxic chemicals"
+   ],
+   "title": "Lưu lại 2 từ",
+   "start": 53.0,
+   "pal": "sky",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đoán ra ở lượt mấy?",
+    "👇 Comment đáp án nhé!"
+   ],
+   "start": 60.0,
+   "pal": "lime",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Wordle IELTS – chủ đề môi trường 🟩 2 từ 5 chữ dùng cực nhiều trong Writing Task 2 Environment.\nBạn đoán ra ở lượt mấy? Comment nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n🟩 WASTE – rác thải; lãng phí\n🟩 TOXIC – độc hại\n🔥 Viết 1 câu Task 2 với “toxic fumes”!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 66.0,
+ "audio": "v2/v2-2027-10-27-wordle-waste-toxic.mp3"
+}

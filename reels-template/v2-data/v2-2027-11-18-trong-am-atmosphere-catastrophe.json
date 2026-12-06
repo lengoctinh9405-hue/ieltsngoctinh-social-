@@ -1,0 +1,181 @@
+{
+ "id": "v2-2027-11-18-trong-am-atmosphere-catastrophe",
+ "date": "2027-11-18",
+ "slug": "trong-am-atmosphere-catastrophe",
+ "series": "stress",
+ "level": "Mind Boost",
+ "title": "Trọng âm: atmosphere, catastrophe, develop",
+ "bpm": 122,
+ "style": "kpop",
+ "key": "E",
+ "seed": 729,
+ "palettes": [
+  "peach",
+  "graph",
+  "retro",
+  "mint"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "3 từ khoa học",
+    "người Việt hay",
+    "nhấn sai trọng âm"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "🎵",
+   "sub": "Pronunciation",
+   "start": 0.0,
+   "pal": "peach",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "stress",
+   "think": 4,
+   "word": "atmosphere",
+   "vi": "bầu khí quyển; bầu không khí",
+   "syll": [
+    "at",
+    "mos",
+    "phere"
+   ],
+   "stress": 0,
+   "tip": "AT-mos-phere, không phải at-mos-PHERE",
+   "tipHl": [
+    "AT-mos-phere"
+   ],
+   "n": "1/3",
+   "start": 5.5,
+   "pal": "graph",
+   "syllAt": [
+    0.75,
+    1.25,
+    1.75
+   ],
+   "thinkAt": 2.5,
+   "revealAt": 11.5,
+   "beats": 18.5,
+   "flash": [
+    11.5
+   ],
+   "readAt": 12.5,
+   "tipAt": 14.5
+  },
+  {
+   "type": "stress",
+   "think": 4,
+   "word": "catastrophe",
+   "vi": "thảm hoạ",
+   "syll": [
+    "ca",
+    "tas",
+    "tro",
+    "phe"
+   ],
+   "stress": 1,
+   "tip": "ca-TAS-tro-phe: 4 âm tiết, “e” cuối đọc /i/",
+   "tipHl": [
+    "ca-TAS-tro-phe"
+   ],
+   "n": "2/3",
+   "start": 24.0,
+   "pal": "retro",
+   "syllAt": [
+    0.75,
+    1.25,
+    1.75,
+    2.25
+   ],
+   "thinkAt": 3.0,
+   "revealAt": 12.0,
+   "beats": 19.5,
+   "flash": [
+    12.0
+   ],
+   "readAt": 13.0,
+   "tipAt": 15.5
+  },
+  {
+   "type": "stress",
+   "think": 4,
+   "word": "develop",
+   "vi": "phát triển",
+   "syll": [
+    "de",
+    "vel",
+    "op"
+   ],
+   "stress": 1,
+   "tip": "de-VEL-op, không phải DE-vel-op",
+   "tipHl": [
+    "de-VEL-op"
+   ],
+   "n": "3/3",
+   "start": 43.5,
+   "pal": "mint",
+   "syllAt": [
+    0.75,
+    1.25,
+    1.75
+   ],
+   "thinkAt": 2.5,
+   "revealAt": 11.5,
+   "beats": 18.5,
+   "flash": [
+    11.5
+   ],
+   "readAt": 12.5,
+   "tipAt": 14.5
+  },
+  {
+   "type": "recap",
+   "items": [
+    "AT-mos-phere  (atmosphere)",
+    "ca-TAS-tro-phe  (catastrophe)",
+    "de-VEL-op  (develop)"
+   ],
+   "hl": [
+    "AT",
+    "TAS",
+    "VEL"
+   ],
+   "title": "Nhớ trọng âm",
+   "start": 62.0,
+   "pal": "mint",
+   "itemAt": [
+    1.5,
+    2.5,
+    3.5
+   ],
+   "beats": 8.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đọc đúng mấy từ?",
+    "👇 Comment từ bạn hay đọc sai nhất!"
+   ],
+   "start": 70.0,
+   "pal": "peach",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "3 từ chủ đề khoa học – môi trường mà người Việt hay nhấn sai 🎵 atmosphere, catastrophe, develop – bạn đọc đúng chưa?\nComment từ bạn hay đọc sai nhất nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n• atmosphere: AT-mos-phere\n• catastrophe: ca-TAS-tro-phe\n• develop: de-VEL-op\n🔥 Trọng âm của “photosynthesis” rơi vào âm tiết nào?",
+ "tags": "#IELTSSpeaking #PhatAm",
+ "totalBeats": 76.0,
+ "audio": "v2/v2-2027-11-18-trong-am-atmosphere-catastrophe.mp3"
+}

@@ -1,0 +1,174 @@
+{
+ "id": "v2-2027-11-16-noi-toi-pham-cam-xuc",
+ "date": "2027-11-16",
+ "slug": "noi-toi-pham-cam-xuc",
+ "series": "match",
+ "level": "Mind Boost",
+ "title": "Nối cụm từ: Crime & Law và tính từ cảm xúc",
+ "bpm": 108,
+ "style": "amapiano",
+ "key": "A",
+ "seed": 832,
+ "palettes": [
+  "sky",
+  "candy",
+  "forest"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Nối cụm từ",
+    "trong 4 giây",
+    "Crime + Cảm xúc"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🧩",
+   "sub": "Writing Task 2 & Speaking",
+   "start": 0.0,
+   "pal": "sky",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "match",
+   "title": "Crime & Law (Writing Task 2)",
+   "pairs": [
+    [
+     "commit a crime",
+     "phạm tội"
+    ],
+    [
+     "serve a sentence",
+     "chịu án tù"
+    ],
+    [
+     "reoffend",
+     "tái phạm"
+    ],
+    [
+     "law-abiding citizens",
+     "công dân tuân thủ pháp luật"
+    ]
+   ],
+   "order": [
+    3,
+    0,
+    2,
+    1
+   ],
+   "note": "Education in prison may stop people from reoffending.",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "candy",
+   "leftAt": [
+    0.75,
+    1.15,
+    1.55,
+    1.9500000000000002
+   ],
+   "rightAt": [
+    2.55,
+    2.95,
+    3.35,
+    3.7500000000000004
+   ],
+   "thinkAt": 4.5,
+   "revealAt": 13.5,
+   "beats": 22.5,
+   "flash": [
+    13.5
+   ],
+   "lineAt": [
+    13.5,
+    14.25,
+    15.0,
+    15.75
+   ],
+   "noteAt": 17.25
+  },
+  {
+   "type": "match",
+   "title": "Tính từ cảm xúc (Speaking)",
+   "pairs": [
+    [
+     "thrilled",
+     "cực kỳ phấn khích"
+    ],
+    [
+     "frustrated",
+     "bực bội, nản"
+    ],
+    [
+     "overwhelmed",
+     "choáng ngợp"
+    ],
+    [
+     "content",
+     "hài lòng, mãn nguyện"
+    ]
+   ],
+   "order": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "note": "content (tính từ) đọc là con-TENT",
+   "n": "2/2",
+   "start": 28.0,
+   "pal": "forest",
+   "leftAt": [
+    0.75,
+    1.15,
+    1.55,
+    1.9500000000000002
+   ],
+   "rightAt": [
+    2.55,
+    2.95,
+    3.35,
+    3.7500000000000004
+   ],
+   "thinkAt": 4.5,
+   "revealAt": 13.5,
+   "beats": 22.5,
+   "flash": [
+    13.5
+   ],
+   "lineAt": [
+    13.5,
+    14.25,
+    15.0,
+    15.75
+   ],
+   "noteAt": 17.25
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn nối đúng mấy cặp?",
+    "👇 Comment số cặp đúng!"
+   ],
+   "start": 50.5,
+   "pal": "sky",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Nối cụm từ trong 4 giây 🧩 4 cụm Crime & Law cho Writing Task 2 và 4 tính từ cảm xúc “xịn” hơn happy/sad cho Speaking.\nComment số cặp bạn nối đúng nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\ncommit a crime = phạm tội • serve a sentence = chịu án tù • reoffend = tái phạm • law-abiding citizens = công dân tuân thủ pháp luật\nthrilled = cực kỳ phấn khích • frustrated = bực bội, nản • overwhelmed = choáng ngợp • content = hài lòng, mãn nguyện\n🔥 Kể 1 lần bạn thấy “overwhelmed” bằng 1 câu tiếng Anh!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 56.5,
+ "audio": "v2/v2-2027-11-16-noi-toi-pham-cam-xuc.mp3"
+}

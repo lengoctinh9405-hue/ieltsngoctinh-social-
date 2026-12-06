@@ -1,0 +1,153 @@
+{
+ "id": "v2-2027-11-29-xep-hang-band-tieu-dung-toi-pham",
+ "date": "2027-11-29",
+ "slug": "xep-hang-band-tieu-dung-toi-pham",
+ "series": "rank",
+ "level": "Mind Master",
+ "title": "Xếp hạng Band: Speaking Part 3 Consumerism & kết luận Task 2 Crime",
+ "bpm": 108,
+ "style": "funk",
+ "key": "A",
+ "seed": 153,
+ "palettes": [
+  "peach",
+  "graph",
+  "mint",
+  "navy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Xếp hạng Band",
+    "câu nào",
+    "lên Band 7.5?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🏅",
+   "sub": "Consumerism & Crime",
+   "start": 0.0,
+   "pal": "peach",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "rank",
+   "question": "“Why do people buy things they don't need?”",
+   "items": [
+    {
+     "t": "Because they like shopping.",
+     "band": "5",
+     "why": "quá chung chung"
+    },
+    {
+     "t": "Because advertisements make them want to buy more things.",
+     "band": "6",
+     "why": "có ý, từ vựng cơ bản"
+    },
+    {
+     "t": "Largely because of clever marketing – ads create a sense of urgency that prompts impulse purchases.",
+     "band": "7.5",
+     "why": "hedging + collocation chính xác",
+     "hl": [
+      "Largely",
+      "a sense of urgency",
+      "impulse purchases"
+     ]
+    }
+   ],
+   "order": [
+    2,
+    0,
+    1
+   ],
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "graph",
+   "itemAt": [
+    1.25,
+    2.0,
+    2.75
+   ],
+   "thinkAt": 3.75,
+   "revealAt": 13.75,
+   "beats": 22.25,
+   "flash": [
+    13.75
+   ],
+   "whyAt": 15.25
+  },
+  {
+   "type": "rank",
+   "question": "Câu kết luận Task 2 (Crime) – xếp thấp → cao",
+   "items": [
+    {
+     "t": "In conclusion, crime is bad and we must stop it.",
+     "band": "5",
+     "why": "chung chung, không trả lời đề"
+    },
+    {
+     "t": "In conclusion, the government should punish criminals more strictly.",
+     "band": "6",
+     "why": "rõ ý nhưng một chiều"
+    },
+    {
+     "t": "In conclusion, while tougher sentences may discourage some offenders, tackling the root causes of crime would arguably be more effective.",
+     "band": "7.5",
+     "why": "cân bằng + hedging",
+     "hl": [
+      "discourage some offenders",
+      "root causes",
+      "arguably"
+     ]
+    }
+   ],
+   "order": [
+    1,
+    2,
+    0
+   ],
+   "n": "2/2",
+   "start": 27.75,
+   "pal": "mint",
+   "itemAt": [
+    1.25,
+    2.0,
+    2.75
+   ],
+   "thinkAt": 3.75,
+   "revealAt": 13.75,
+   "beats": 22.25,
+   "flash": [
+    13.75
+   ],
+   "whyAt": 15.25
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn xếp đúng không?",
+    "👇 Comment thứ tự của bạn!"
+   ],
+   "start": 50.0,
+   "pal": "peach",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Xếp hạng Band – câu nào lên Band 7.5? 🏅 1 câu trả lời Speaking Part 3 về tiêu dùng và 1 câu kết luận Task 2 về tội phạm.\nComment thứ tự bạn đoán nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\nBand 5: Because they like shopping. → Band 6: Because advertisements make them want to buy more things. → Band 7.5: Largely because of clever marketing – ads create a sense of urgency that prompts impulse purchases.\nBand 5: In conclusion, crime is bad and we must stop it. → Band 6: In conclusion, the government should punish criminals more strictly. → Band 7.5: In conclusion, while tougher sentences may discourage some offenders, tackling the root causes of crime would arguably be more effective.\n🔥 Viết câu kết luận cho đề “Should prison sentences be longer?”!",
+ "tags": "#IELTSWriting #IELTSSpeaking",
+ "totalBeats": 56.0,
+ "audio": "v2/v2-2027-11-29-xep-hang-band-tieu-dung-toi-pham.mp3"
+}

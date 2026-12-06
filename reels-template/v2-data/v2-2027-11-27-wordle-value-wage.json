@@ -1,0 +1,136 @@
+{
+ "id": "v2-2027-11-27-wordle-value-wage",
+ "date": "2027-11-27",
+ "slug": "wordle-value-wage",
+ "series": "wordle",
+ "level": "Mind Boost",
+ "title": "Đoán từ kiểu Wordle: value & wage",
+ "bpm": 122,
+ "style": "chip",
+ "key": "D",
+ "seed": 139,
+ "palettes": [
+  "lime",
+  "navy",
+  "peach",
+  "candy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Wordle IELTS",
+    "chủ đề tiền bạc",
+    "1 từ 5 chữ + 1 từ 4 chữ"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🟩",
+   "sub": "Đoán từ qua ô màu",
+   "start": 0.0,
+   "pal": "lime",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "wordle",
+   "answer": "VALUE",
+   "guesses": [
+    "VAGUE",
+    "VALVE"
+   ],
+   "hint": "giá trị (danh từ); coi trọng (động từ)",
+   "vi": "giá trị; coi trọng",
+   "ex": "A cheap phone is not always good value for money.",
+   "exHl": "good value for money",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "navy",
+   "rowAt": [
+    0.75,
+    2.75
+   ],
+   "hintAt": 4.75,
+   "thinkAt": 5.5,
+   "revealAt": 15.5,
+   "beats": 23.75,
+   "flash": [
+    15.5
+   ],
+   "viAt": 17.75,
+   "exAt": 19.5
+  },
+  {
+   "type": "wordle",
+   "answer": "WAGE",
+   "guesses": [
+    "PAGE",
+    "WAKE"
+   ],
+   "hint": "tiền công (theo giờ/tuần)",
+   "vi": "tiền công, tiền lương",
+   "ex": "Many students work part-time for an hourly wage.",
+   "exHl": "an hourly wage",
+   "n": "2/2",
+   "start": 29.25,
+   "pal": "peach",
+   "rowAt": [
+    0.75,
+    2.5
+   ],
+   "hintAt": 4.25,
+   "thinkAt": 5.0,
+   "revealAt": 15.0,
+   "beats": 23.0,
+   "flash": [
+    15.0
+   ],
+   "viAt": 17.0,
+   "exAt": 18.75
+  },
+  {
+   "type": "recap",
+   "items": [
+    "good value for money = đáng đồng tiền",
+    "an hourly wage • the minimum wage"
+   ],
+   "hl": [
+    "value for money",
+    "wage"
+   ],
+   "title": "Lưu lại 2 từ",
+   "start": 52.25,
+   "pal": "candy",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đoán ra ở lượt mấy?",
+    "👇 Comment đáp án nhé!"
+   ],
+   "start": 59.25,
+   "pal": "lime",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Wordle IELTS – chủ đề tiền bạc 🟩 value và wage: 2 từ ngắn mà dùng được cả Speaking lẫn Writing.\nBạn đoán ra ở lượt mấy? Comment nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n🟩 VALUE – giá trị; coi trọng\n🟩 WAGE – tiền công, tiền lương\n🔥 Món đồ nào bạn thấy “good value for money”? Trả lời bằng 1 câu!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 65.25,
+ "audio": "v2/v2-2027-11-27-wordle-value-wage.mp3"
+}

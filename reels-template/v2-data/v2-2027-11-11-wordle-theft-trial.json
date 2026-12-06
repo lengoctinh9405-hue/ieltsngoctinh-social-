@@ -1,0 +1,136 @@
+{
+ "id": "v2-2027-11-11-wordle-theft-trial",
+ "date": "2027-11-11",
+ "slug": "wordle-theft-trial",
+ "series": "wordle",
+ "level": "Mind Boost",
+ "title": "Đoán từ 5 chữ kiểu Wordle: theft & trial",
+ "bpm": 112,
+ "style": "synthwave",
+ "key": "G",
+ "seed": 447,
+ "palettes": [
+  "neon",
+  "navy",
+  "lime",
+  "candy"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Wordle IELTS",
+    "chủ đề Crime",
+    "đoán từ 5 chữ!"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🟩",
+   "sub": "2 từ cho Writing Task 2",
+   "start": 0.0,
+   "pal": "neon",
+   "lineAt": [
+    0.0,
+    0.5,
+    1.0
+   ],
+   "subAt": 2.0,
+   "beats": 5.5
+  },
+  {
+   "type": "wordle",
+   "answer": "THEFT",
+   "guesses": [
+    "THEME",
+    "CHEST"
+   ],
+   "hint": "tội trộm cắp (danh từ)",
+   "vi": "sự trộm cắp",
+   "ex": "Phone theft has risen sharply in some big cities.",
+   "exHl": "Phone theft",
+   "n": "1/2",
+   "start": 5.5,
+   "pal": "navy",
+   "rowAt": [
+    0.75,
+    2.75
+   ],
+   "hintAt": 4.75,
+   "thinkAt": 5.5,
+   "revealAt": 15.0,
+   "beats": 23.25,
+   "flash": [
+    15.0
+   ],
+   "viAt": 17.25,
+   "exAt": 19.0
+  },
+  {
+   "type": "wordle",
+   "answer": "TRIAL",
+   "guesses": [
+    "TRAIL",
+    "TRIBE"
+   ],
+   "hint": "phiên toà; thử nghiệm (danh từ)",
+   "vi": "phiên toà; thử nghiệm",
+   "ex": "The new drug is still in clinical trials.",
+   "exHl": "clinical trials",
+   "n": "2/2",
+   "start": 28.75,
+   "pal": "lime",
+   "rowAt": [
+    0.75,
+    2.75
+   ],
+   "hintAt": 4.75,
+   "thinkAt": 5.5,
+   "revealAt": 15.0,
+   "beats": 23.25,
+   "flash": [
+    15.0
+   ],
+   "viAt": 17.25,
+   "exAt": 19.0
+  },
+  {
+   "type": "recap",
+   "items": [
+    "phone theft / car theft",
+    "go on trial • clinical trials"
+   ],
+   "hl": [
+    "theft",
+    "trial"
+   ],
+   "title": "Lưu lại 2 từ",
+   "start": 52.0,
+   "pal": "candy",
+   "itemAt": [
+    1.5,
+    2.5
+   ],
+   "beats": 7.0
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Bạn đoán ra ở lượt mấy?",
+    "👇 Comment đáp án nhé!"
+   ],
+   "start": 59.0,
+   "pal": "neon",
+   "beats": 6,
+   "lineAt": [
+    0.5,
+    1.25
+   ]
+  }
+ ],
+ "caption": "Wordle IELTS – chủ đề Crime 🟩 theft và trial: 2 từ 5 chữ cực hay gặp trong Writing Task 2 và Reading.\nBạn đoán ra ở lượt mấy? Comment nhé 👇",
+ "comment": "✅ Đáp án / tóm tắt:\n🟩 THEFT – sự trộm cắp\n🟩 TRIAL – phiên toà; thử nghiệm\n🔥 Viết 1 câu với “go on trial”!",
+ "tags": "#TuVungIELTS #HocIELTS",
+ "totalBeats": 65.0,
+ "audio": "v2/v2-2027-11-11-wordle-theft-trial.mp3"
+}
