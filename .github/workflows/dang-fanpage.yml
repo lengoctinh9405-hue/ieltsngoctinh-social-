@@ -1,0 +1,55 @@
+name: Tu dong dang Fanpage
+
+on:
+  schedule:
+    - cron: "7 0 * * *"    # 07:07 giờ VN: hẹn bài ảnh 11:30 + Reel 19:00 của hôm nay
+    - cron: "47 4 * * *"   # 11:47 giờ VN: bình luận đầu tiên cho bài ảnh
+    - cron: "17 12 * * *"  # 19:17 giờ VN: bình luận đầu tiên cho Reel
+  workflow_dispatch:
+    inputs:
+      lenh:
+        description: "kiem-tra / len-lich / binh-luan"
+        default: "kiem-tra"
+      ngay:
+        description: "Ngày YYYY-MM-DD (để trống = hôm nay)"
+        default: ""
+      dry_run:
+        description: "1 = chạy thử, không đăng"
+        default: "0"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dang-fanpage
+  cancel-in-progress: false
+
+jobs:
+  dang:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: tu-dong-dang
+      - name: Chạy
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          BAT_DAU: ${{ vars.BAT_DAU }}
+          CHI_ANH: ${{ vars.CHI_ANH }}
+          NGAY: ${{ github.event.inputs.ngay }}
+          DRY_RUN: ${{ github.event.inputs.dry_run }}
+        run: |
+          LENH="${{ github.event.inputs.lenh }}"
+          if [ -z "$LENH" ]; then
+            if [ "${{ github.event.schedule }}" = "7 0 * * *" ]; then LENH=len-lich; else LENH=binh-luan; fi
+          fi
+          python3 tu-dong-dang/dang_bai.py "$LENH"
+      - name: Lưu trạng thái
+        if: always()
+        run: |
+          git config user.name "fanpage-bot"
+          git config user.email "fanpage-bot@users.noreply.github.com"
+          git add tu-dong-dang/da-dang.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Cap nhat trang thai dang bai" && git pull --rebase -q && git push -q)
