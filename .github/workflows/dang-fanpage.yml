@@ -2,13 +2,11 @@ name: Tu dong dang Fanpage
 
 on:
   schedule:
-    - cron: "7 0 * * *"    # 07:07 giờ VN: hẹn bài ảnh 11:30 + Reel 19:00 của hôm nay
-    - cron: "47 4 * * *"   # 11:47 giờ VN: bình luận đầu tiên cho bài ảnh
-    - cron: "17 12 * * *"  # 19:17 giờ VN: bình luận đầu tiên cho Reel
+    - cron: "23 */2 * * *"  # 2 giờ/lần: hẹn trước bài 3 ngày tới + bình luận đầu tiên (GitHub hay chạy trễ)
   workflow_dispatch:
     inputs:
       lenh:
-        description: "kiem-tra / len-lich / binh-luan"
+        description: "kiem-tra / tu-dong"
         default: "kiem-tra"
       ngay:
         description: "Ngày YYYY-MM-DD (để trống = hôm nay)"
@@ -42,9 +40,7 @@ jobs:
           DRY_RUN: ${{ github.event.inputs.dry_run }}
         run: |
           LENH="${{ github.event.inputs.lenh }}"
-          if [ -z "$LENH" ]; then
-            if [ "${{ github.event.schedule }}" = "7 0 * * *" ]; then LENH=len-lich; else LENH=binh-luan; fi
-          fi
+          if [ -z "$LENH" ]; then LENH=tu-dong; fi
           python3 tu-dong-dang/dang_bai.py "$LENH"
       - name: Lưu trạng thái
         if: always()

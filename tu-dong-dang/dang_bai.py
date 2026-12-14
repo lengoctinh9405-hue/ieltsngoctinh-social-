@@ -111,7 +111,7 @@ def len_lich_reel(day, item, st):
 
 
 def main():
-    cmd = sys.argv[1] if len(sys.argv) > 1 else "len-lich"
+    cmd = sys.argv[1] if len(sys.argv) > 1 else "tu-dong"
     if not PAGE or not TOKEN:
         raise SystemExit("Thiếu FB_PAGE_ID hoặc FB_PAGE_TOKEN trong GitHub Secrets.")
     if cmd == "kiem-tra":
@@ -120,35 +120,52 @@ def main():
         return
     lich = load(os.path.join(HERE, "lich.json"), {})
     state = load(STATE, {})
-    today = dt.date.fromisoformat(os.environ["NGAY"]) if os.environ.get("NGAY") else dt.datetime.now(VN).date()
-    key = today.isoformat()
-    if cmd == "len-lich":
+    now = int(time.time())
+    today = dt.datetime.now(VN).date()
+    loi = []
+
+    # 1) Hẹn giờ trước các bài của hôm nay và 2 ngày tới (GitHub có thể chạy trễ vài giờ,
+    #    nên hẹn sớm để không bao giờ lỡ giờ đăng). Bài đã quá giờ thì bỏ qua, không đăng muộn.
+    days = [dt.date.fromisoformat(os.environ["NGAY"])] if os.environ.get("NGAY") else [today + dt.timedelta(d) for d in range(3)]
+    for day in days:
+        key = day.isoformat()
         if key < BAT_DAU or key not in lich:
-            print("Không có bài cần hẹn cho", key)
-            return
+            continue
         st = state.setdefault(key, {})
         item = lich[key]
-        print("Ngày", key)
-        if "anh" in item and "anh" not in st:
-            len_lich_anh(today, item["anh"], st)
+        for kind, hh, mm, fn in (("anh", 11, 30, len_lich_anh), ("reel", 19, 0, len_lich_reel)):
+            if kind not in item or kind in st or (kind == "reel" and CHI_ANH):
+                continue
+            if ts(day, hh, mm) < now + 15 * 60:
+                print(f"  - bỏ qua {kind} {key}: đã quá giờ hẹn")
+                st[kind] = {"bo_qua": True, "luc": ts(day, hh, mm), "da_binh_luan": True}
+                save_state(state)
+                continue
+            try:
+                print("Ngày", key)
+                fn(day, item[kind], st)
+            except SystemExit as e:
+                loi.append(f"{key} {kind}: {e}")
             save_state(state)
-        if "reel" in item and "reel" not in st and not CHI_ANH:
-            len_lich_reel(today, item["reel"], st)
-            save_state(state)
-    elif cmd == "binh-luan":
-        now = int(time.time())
-        for k, st in sorted(state.items()):
-            for kind in ("anh", "reel"):
-                s = st.get(kind)
-                if not s or s.get("da_binh_luan") or now < s["luc"] + 120:
-                    continue
-                target = s.get("post_id") or s.get("video_id")
-                msg = lich.get(k, {}).get(kind, {}).get("binh_luan")
+
+    # 2) Bình luận đầu tiên cho các bài đã lên.
+    for k, st in sorted(state.items()):
+        for kind in ("anh", "reel"):
+            s = st.get(kind)
+            if not s or s.get("da_binh_luan") or now < s["luc"] + 120:
+                continue
+            target = s.get("post_id") or s.get("video_id")
+            msg = lich.get(k, {}).get(kind, {}).get("binh_luan")
+            try:
                 if msg and not DRY:
                     call(f"{target}/comments", {"message": msg})
                 s["da_binh_luan"] = True
                 print("  ✓ bình luận đầu tiên:", k, kind)
-        save_state(state)
+            except SystemExit as e:
+                loi.append(f"{k} {kind} bình luận: {e}")
+    save_state(state)
+    if loi:
+        raise SystemExit("\n".join(loi))
 
 
 if __name__ == "__main__":
