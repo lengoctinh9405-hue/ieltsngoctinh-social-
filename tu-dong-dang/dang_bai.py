@@ -115,9 +115,16 @@ def main():
     if not PAGE or not TOKEN:
         raise SystemExit("Thiếu FB_PAGE_ID hoặc FB_PAGE_TOKEN trong GitHub Secrets.")
     if cmd == "kiem-tra":
-        me = call(PAGE, {"fields": "name,id"}, method="GET")
-        print("Token hợp lệ cho Fanpage:", me.get("name"), me.get("id"))
+        me = call("me", {"fields": "name,id"}, method="GET")
+        if str(me.get("id")) == PAGE:
+            print("✓ Mã đúng loại Trang (Page) của Fanpage:", me.get("name"), me.get("id"))
+        else:
+            raise SystemExit(f"✗ Mã đang là mã NGƯỜI DÙNG ({me.get('name')}), không phải mã Trang. "
+                             "Cần dán access_token lấy từ truy vấn <ID Fanpage>?fields=access_token vào secret FB_PAGE_TOKEN.")
         return
+    me = call("me", {"fields": "id"}, method="GET")
+    if str(me.get("id")) != PAGE:
+        raise SystemExit("✗ FB_PAGE_TOKEN đang là mã NGƯỜI DÙNG, không phải mã Trang – xem HUONG-DAN-CAI-DAT.md bước 2.")
     lich = load(os.path.join(HERE, "lich.json"), {})
     state = load(STATE, {})
     now = int(time.time())
