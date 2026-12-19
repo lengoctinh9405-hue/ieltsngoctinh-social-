@@ -211,3 +211,4 @@ ngay_dang,khung,chuyen_muc,tieu_de,post_id,anh
 2026-12-19,faq,19/12/2026 S5: them FAQ 3 cau,,3525,
 2026-12-19,faq,19/12/2026 S5: them FAQ 3 cau,,3528,
 2026-12-19,faq,19/12/2026 S5: them FAQ 3 cau (lan sau tiep tu 3534),,3533,
+2026-12-19,ghi-chu,"19/12/2026 S5: luu y khi chen FAQ bang wp_alter_post regex: tham chieu $1 lan nay tra ve rong, lam mat H2 Tom tat nhanh (da khoi phuc ca 8 bai). Lan sau ghi thang khoi H2 Tom tat nhanh vao replace thay vi $1, va doc lai bai sau khi chen",,,
